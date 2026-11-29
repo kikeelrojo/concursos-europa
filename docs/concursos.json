@@ -32990,8 +32990,8 @@
 "title": "Contrato administrativo de Servicios de redacción del proyecto básico y de ejecución y dirección facultativa de las obras del nuevo parque central de bomberos de Córdoba en la parcela situada en la avenida de Menéndez Pi",
 "buyer": "Presidencia del Consejo Rector de la Gerencia Municipal de Urbanismo del Ayuntamiento de Córdoba",
 "country": "ESP",
-"pub": "2026-11-17",
-"deadline": "2027-01-31 23:59",
+"pub": "2026-11-29",
+"deadline": "2027-02-15 23:59",
 "place": "Córdoba",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cJE8rNfqma%2BP%2Bo96UAV7cQ%3D%3D",
 "source": "PLACE",
@@ -49249,5 +49249,57 @@
 "first_seen": "2026-11-29",
 "title_es": "LEGTA Les Vaseix - EPLEFPA de Limoges et du Nord de la Haute Vienne Acondicionamiento de una nueva porqueriza y demoliciones de edificios de la explotación agrícola - Concurso de Dirección de obra - fase",
 "desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "PLACE-AYAL-2026000234",
+"title": "servicios para la Redacción de Proyecto de Ejecución y Dirección de Obra de Espacio Dotacional Público en Antiguo Solar de Correos y Urbanización de su Entorno (Almería)",
+"buyer": "Comisión Ejecutiva de la Gerencia Municipal de Urbanismo del Ayuntamiento de Almería",
+"country": "ESP",
+"pub": "2026-11-29",
+"deadline": "2026-12-28 23:59",
+"place": "Almería",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZQaXKabRuUTmnwcj%2BxbdTg%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "307487",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ab%2B8Mp%2BBS3Adgunz3Tpf5xgzumWPqOLeVGp5cabWl8X0fRwiMqpkhMD0qhNQyBHGpaUsdTAc2quwtaJV4em0xIT/q3UB%2BPfPurdrwxMcVEg//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=S4Vi5H37N7otQd3P8nyzXdIlBvyok2K5ltbE7X3nzZo1CoAPj0guuvFi7ew2krn/DpGmDYQDwA8TiVEM2zpHezFmKN5bICLsnRkQ88J6utF45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yMp6h3aBXBDBpe7d4VkfNN8BUyVSIhC87iccHKjuLL4XHRfAzoYWCWdm4gsxNIYZVJf5922g1miNBp4wNg5rw6EV9qVmCgC31d07in0KuHBt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rWKwxkPweB4Kr0aUJuTzh2xoAQ0fRsinKYc54gdyZmyP/U5y2%2BwibDZPxPSxU9z8sQ84kr27%2BtSmkWdFrGvwR9f09oE/Dtq1WSGiB44fhcXDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=S66w0IGm1Q873%2BXgoqHm8VH92tzBoznM9ZnyJVXGcwQ%2BXjUCAFid/Rpkuz5lNP51iswg%2Bhwd2kemrb2131sEG57QMPQOFmm8aJAD5zGW/1BJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IXkQu8Qs7og3ARiGokDGaRvBMpIY4dAFWxF5/03Y/b1MicxlTc8SPE7pePd6thEaJImTsBdCKT5OtJeL6Uk7BHaoTry6WL5hb3f2BCBtTBX3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TPiauPpJSnzwrx8Ti/3zG6dfaKb4PQDbtbX/O/Y8%2ByxDNzzp7t1QShBD6LPAgD2PpuugkZqwdFljtniGQrl1aflBL7oRBNnBjAn/D5Rb8wmCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Xnm6Bpt25R1sKtarcKIkYuNyrHtsrpckgv9ld4fYzONJKSZgsRhZOA0AiLUm620y8Ts3%2B2lXssyaHEcmhGSmXI9/6GAdEp79QcNt7E1U9NLfdyQgZAdTm3EfcUAC7CJ6"
+],
+"desc": "Abierto · Servicios · CPV 71000000",
+"first_seen": "2026-11-29"
+},
+{
+"num": "PLACE-15694/2026",
+"title": "Segundo Contrato de Concesión de Obras para la Redacción del Proyecto, Dirección, Construcción y Explotación de las Obras del Centro Deportivo con Piscina Cubierta en el Municipio de Camas.",
+"buyer": "Pleno del Ayuntamiento de Camas",
+"country": "ESP",
+"pub": "2026-11-29",
+"deadline": "2027-01-05 23:59",
+"place": "Sevilla",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nVNPObpfwuYS7pcxhTeWOg%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "7500000",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=w8RjTZ0/Xv%2BQZWtZ1WtzWv0Ee2YbnluIfxnzb2mNNuYSNclyp03mUUdYPv8hZGYy4I17cY9smYeJDStBCuvypCXzGYhriz/x8NiCuflnddOB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ixFSWV94cKKU3FFcmaZQU%2BUqsQCcsNDjZhJL/n32DLqf3WtRCRtDM5yAGpS2/3cvZ4N0nTxTBmO/JF6wXeOSmv%2BtdSuIuKhZwx9qU%2Bj2QF545ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pnMhrFMxpftw50SXT6BAR7uBg4Wulvc4nXelMvN5v4YHU24Du0iamQ%2BqEZjBJ3b%2B0tQu5Qn85EXURYpctSmuRXniyIb%2BlPxWertmSPuG8pI//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pxm8J/k8dfCP/7zpAqIEvBrJt21oh%2BQd3k%2BmiKTw7mBJzWOsl2hkvtKjW2ilNuxBf8QcmhurLJBX3D%2Bmtl%2BRVrRagx%2Bx2KEdoddCiFQZQ1ffdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QLxQnQlwlGe6Fh4lLHYBPBegQmwLCG6RF9dJE6AhcowjlrVhTMKqHEVWUPz8rYjl0dzSUUlrEdx/hdfpdR4jchCUqq85ILzrXJwJl3ioOZX3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BGOr8FsHKdWWQ77MyDrR7HIb/MObpmTNzsuTadjipVNpXY72E7JP9EJTbTwSRsUTSrapfj7dEmgXwKkV/RTO2c//mS5bxpj6U8yafng1O4nDdQD9RyhUmzT4jZ2In4zL"
+],
+"desc": "Abierto · Concesión de servicios · CPV 45212200, 45212220, 92620000, 45212212",
+"first_seen": "2026-11-29"
 }
 ]
