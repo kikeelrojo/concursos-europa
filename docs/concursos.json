@@ -49209,7 +49209,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EZp8h%2BBTf%2BGlXMlcQM6/W4hEXB8P/Js4ZaSYBrUA0janWk5jj9uwdCEqJFNMlhq9dXxFc4MHXp17CAih4tatEkK1swTuOLlW/nKu6ntg92B7QB3HKyQaFUExmUVQCerk"
 ],
 "desc": "Concurso de proyectos · Servicios · CPV 71000000",
-"first_seen": "2026-11-28"
+"first_seen": "2026-11-28",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261871ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261871ES",
+"num": "COAVN-20261871ES"
+}
+]
 },
 {
 "num": "PLACE-2026CONTRA000099",
@@ -49301,5 +49309,129 @@
 ],
 "desc": "Abierto · Concesión de servicios · CPV 45212200, 45212220, 92620000, 45212212",
 "first_seen": "2026-11-29"
+},
+{
+"num": "830819-2026",
+"title": "Francia – Servicios de arquitectura para edificios – Maîtrise d'oeuvre pour la construction de l'unité opérationnelle de Boulay-Moselle (57220)",
+"buyer": "SDIS DE LA MOSELLE",
+"country": "FRA",
+"pub": "2026-11-30",
+"deadline": "2026-12-28T15:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Les missions de base confiées au maitre d'oeuvre sont les suivantes : - Etudes d'esquisses (ESQ). - Etudes d'avant-projet sommaire (APS). - Etudes d'avant-projet définitif (APD). - Etudes de projet (PRO). - Assistance à la passation des Marchés de Travaux (AMT). - Etudes d'exécution complètes (EXE). - Direction d'Exécution des contrats de Travaux (DET). - Assistance aux Opérations de Réception et pendant l'année de garantie de parfait achèvement (AOR). Trois prestations supplémentaires éventuelles obligatoires sont prévues : - PSE : Ordonnancement, Pilotage et Coordination (OPC). - Mission complémentaire 1 : Coût entretien maintenance (CEM). - Mission complémentaire 2 : Mission de SSI et Coordination du Système de Sécurité Incendie",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/830819-2026",
+"source": "TED",
+"first_seen": "2026-11-30",
+"title_es": "Francia – Servicios de arquitectura para edificios – Dirección de obra para la construcción de la unidad operacional de Boulay-Moselle (57220)",
+"desc_es": "Las misiones básicas confiadas al director de obra son las siguientes: - Estudios de anteproyecto (ESQ). - Estudios de anteproyecto sumario (APS). - Estudios de anteproyecto definitivo (APD). - Estudios de proyecto (PRO). - Asistencia en la tramitación de Contratos de Obras (AMT). - Estudios de ejecución completos (EXE). - Dirección de Ejecución de los contratos de Obras"
+},
+{
+"num": "829620-2026",
+"title": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – Architekturwettbewerb: Grenzübergänge der Zukunft, Flugdächer für Grenzübergänge Kittsee, Suben, Thörl-Maglern, Nickelsdorf",
+"buyer": "Autobahnen- und Schnellstraßen- Finanzierungs-Aktiengesellschaft",
+"country": "AUT",
+"pub": "2026-11-30",
+"deadline": "2026-12-11T23:59",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "open",
+"desc": "Ausschreibung eines offenen, anonymen Realisierungswettbewerbs für die architektonische Gestaltung der Flugdächer und Fassaden der Grenzübergänge der Zukunft in Kittsee, Suben, Thörl-Maglern, Nickelsdorf",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/829620-2026",
+"source": "TED",
+"first_seen": "2026-11-30",
+"title_es": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso de arquitectura: Pasos fronterizos del futuro, Techos volados para pasos fronterizos Kittsee, Suben, Thörl-Maglern, Nickelsdorf",
+"desc_es": "Convocatoria de un concurso de realización abierto y anónimo para el diseño arquitectónico de los techos volados y fachadas de los pasos fronterizos del futuro en Kittsee, Suben, Thörl-Maglern, Nickelsdorf"
+},
+{
+"num": "829062-2026",
+"title": "Francia – Servicios de arquitectura y servicios conexos – Concours restreint de maîtrise d'œuvre, CRFA Charleville‑Mézières, Projet PHOENIX",
+"buyer": "UGECAM Nord‑Est",
+"country": "FRA",
+"pub": "2026-11-30",
+"deadline": "2027-01-06T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Concours restreint de maîtrise d'œuvre sur esquisse (ESQ) pour le regroupement du site adulte du CRFA de Charleville‑Mézières et du sanitaire du site enfant du CRFME de Warnécourt sur le seul site du CRFA (Projet PHOENIX). L’opération comprend notamment : 1. la construction d’une balnéothérapie mixte adulte et enfant ; 2. la construction de l’hébergement d’hospitalisation complète enfant, de l’hôpital de jour enfant et du plateau technique enfant, comprenant une zone d’appareillage mutualisée avec l’adulte ; 3. l’extension de 20 lits d’hospitalisation complète adulte (nutrition et SMR polyvalent) ; 4. la restructuration du hall d’accueil, du plateau de rééducation adulte et de l’ancienne balnéothérapie, pressentie pour accueillir l’extension de l’hôpital de jour adulte. Les travaux sont réalisés par phases, en site occupé, sans interruption des activités de soins. Le programme représente environ 2 800 m² de surfaces utiles (environ 3720 m² dans œuvre), dont environ 1 921 m² pour le secteur enfant, balnéothérapie mixte comprise. Le maître d'ouvrage est assisté d'un AMO. Le concours se déroule en deux phases : phase candidatures et phrase projet. Le concours sera suivi d'une procédure négociée sans publicité ni mise en concurrence préalables (art. R.2122‑6 du CCP et R. 2172-2) avec le lauréat ou l'un des lauréats.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/829062-2026",
+"source": "TED",
+"first_seen": "2026-11-30",
+"title_es": "Francia – Servicios de arquitectura y servicios conexos – concours restreint de dirección de obra, CRFA Charleville-Mézières, Proyecto PHOENIX",
+"desc_es": "concours restreint de dirección de obra sobre anteproyecto (ESQ) para la agrupación del sitio para adultos del CRFA de Charleville-Mézières y de las instalaciones sanitarias del sitio infantil del CRFME de Warnécourt en el único sitio del CRFA (Proyecto PHOENIX). La operación comprende en particular: 1. la construcción de una balneoterpia mixta para adultos e infantes; 2. la construcción de alojamiento"
+},
+{
+"num": "831738-2026",
+"title": "España – Servicios de arquitectura, construcción, ingeniería e inspección – Contrato administrativo de Servicios de redacción del proyecto básico y de ejecución y dirección facultativa de las obras del nuevo parque central de bomberos de Córdoba en la parcela situada en la avenida de Menéndez Pidal, paraje Alameda del Obispo, parcela 91 del polígono 109 (subparcela A).",
+"buyer": "Presidencia del Consejo Rector de la Gerencia Municipal de Urbanismo del Ayuntamiento de Córdoba",
+"country": "ESP",
+"pub": "2026-11-30",
+"deadline": "2026-12-15T23:59",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Concurso de proyectos con intervención de jurado.",
+"place": "Córdoba",
+"url": "https://ted.europa.eu/es/notice/-/detail/831738-2026",
+"source": "TED",
+"first_seen": "2026-11-30"
+},
+{
+"num": "OAG2621",
+"title": "Renovatie neerhof Geografisch Arboretum Tervuren (Oproep aan geïnteresseerden)",
+"buyer": "Vlaams Bouwmeester",
+"country": "BEL",
+"pub": "",
+"deadline": "2026-12-11 11:00",
+"place": "Vlaanderen",
+"url": "https://www.vlaamsbouwmeester.be/nl/projecten/oag2621-tervuren-renovatie-neerhof-geografisch-arboretum",
+"source": "bouwmeester",
+"first_seen": "2026-11-30",
+"title_es": "Renovación neerhof Arboretum Geográfico Tervuren (Convocatoria a interesados)"
+},
+{
+"num": "KO-planerwahlverfahren-neubau-sporthalle-muhlbach-grabs",
+"title": "Planerwahlverfahren Neubau Sporthalle Mühlbach, Grabs (Planerwahlverfahren, selektives Verfahren)",
+"buyer": "Politische Gemeinde Grabs",
+"country": "CHE",
+"pub": "2026-11-30",
+"deadline": "2027-01-14",
+"place": "9472 Grabs",
+"url": "https://konkurado.ch/de/planerwahlverfahren-neubau-sporthalle-muhlbach-grabs",
+"source": "konkurado",
+"proc": "seleccion",
+"desc": "Restricción regional: WTO/GPA · Die Politische Gemeinde Grabs plant den Neubau der Sporthalle Mühlbach und beabsichtigt, die Architektur- und Baumanagementleistungen im Rahmen eines selektiven Planerwahlverfahrens zu vergeben. Im Rahmen der Präqualifikation sind Architektur- und Baumanagementbüros eingeladen, sich zu einem Team zusammenzuschliessen und sich für die Teilnahme am Planerwahlverfahren zu bewerben. Ort",
+"first_seen": "2026-11-30",
+"title_es": "Planerwahlverfahren Construcción nueva pabellón deportivo Mühlbach, Grabs (Planerwahlverfahren, procedimiento selectivo)",
+"desc_es": "Restricción regional: OMC/APPG · El Municipio Político de Grabs planea la construcción nueva del pabellón deportivo Mühlbach e intenta adjudicar los servicios de arquitectura y gestión de construcción en el marco de un Planerwahlverfahren selectivo. En el marco de la precalificación, se invita a oficinas de arquitectura y gestión de construcción a formar equipo"
+},
+{
+"num": "PLACE-2026.241.0.7104",
+"title": "Subministrament, configuració i posada en funcionament de dos routers Firewall Next-Generation (NGFW) Fortinet FortiGate 121G en arquitectura d'Alta Disponibilitat (HA Active-Passive) i support Hardware plus 3 Year Forti",
+"buyer": "Institut Municipal d'Ocupació Salvador Seguí",
+"country": "ESP",
+"pub": "2026-11-29",
+"deadline": "2026-12-08 22:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c12295ca-806e-45d0-a929-d597ab3006c4/300954560",
+"source": "PLACE (CCAA)",
+"proc": "",
+"kind": "licitación",
+"value": "23000",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302854606/B12422920C633E596A62DD53F79ECE64",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302854605/30393208B8E5667E3EFE33997FC021FA"
+],
+"desc": "999 · Suministros · CPV 32422000",
+"first_seen": "2026-11-30"
 }
 ]
