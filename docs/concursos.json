@@ -45007,12 +45007,23 @@
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260384A",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260384A",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "154502",
 "cur": "EUR",
 "desc": "Presupuesto: 154.502,21 euros (IVA excluido) · Publicado en: www.euskadi.eus (23/11/2026)",
-"first_seen": "2026-11-23"
+"first_seen": "2026-11-23",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14030195&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14030198&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765542/es_doc/index.html",
+"num": "PLACE-01/2026 Armentia"
+}
+]
 },
 {
 "num": "COAVN-20260385B",
@@ -46364,7 +46375,7 @@
 "country": "ESP",
 "pub": "2026-11-24",
 "deadline": "2026-12-10 14:00",
-"place": "",
+"place": "lbelda de Iregua (La Rioja)",
 "url": "https://www.larioja.org/contratacion-publica/es/licitaciones/consulta-expedientes?homepage=?p_colateral%3D19-7-2.01-0008%2F2026%26p_dia_ini%3D24%26p_mes_ini%3D11%26p_ano_ini%3D2026%26p_dia_fin%3D24%26p_mes_fin%3D11%26p_ano_fin%3D2026%26p_todas%3DN",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -46373,7 +46384,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71240000, 71242000, 71000000",
-"first_seen": "2026-11-26"
+"first_seen": "2026-11-26",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261878ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261878ES",
+"num": "COAVN-20261878ES"
+}
+]
 },
 {
 "num": "PLACE-AS 32/2026",
@@ -48982,7 +49001,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5LwZqZ3hZPkFZ4OLLFc4ocayy5aTcHKQSJatElb9yruF9vaut5cuwOwW4candLlHNhPmg6qSws4NN0p7INgOzt70IenB0u%2BBOP5wY7BFZ2l45ClyWkoJ44mKM70IFcOu"
 ],
 "desc": "100 · Servicios · CPV 71242000",
-"first_seen": "2026-11-27"
+"first_seen": "2026-11-27",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260394B",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260394B",
+"num": "COAVN-20260394B"
+}
+]
 },
 {
 "num": "PLACE-5464/2026",
@@ -49872,5 +49899,185 @@
 "docs": [],
 "desc": "Abierto · Servicios · CPV 80500000",
 "first_seen": "2026-12-01"
+},
+{
+"num": "835531-2026",
+"title": "Francia – Servicios de arquitectura, construcción, ingeniería e inspección – Concours de maîtrise d'oeuvre pour la construction d'un centre aquatique à Saint-Pierre - Saint-Pierre et Miquelon",
+"buyer": "SPL ARCHIPEL AMENAGEMENT",
+"country": "FRA",
+"pub": "2026-12-02",
+"deadline": "2026-01-12T16:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "oth-mult",
+"desc": "Concours de maîtrise d'oeuvre pour la construction d'un centre aquatique à Saint-Pierre - Saint-Pierre et Miquelon",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/835531-2026",
+"source": "TED",
+"first_seen": "2026-12-02",
+"title_es": "Francia – Servicios de arquitectura, construcción, ingeniería e inspección – Concours de maîtrise d'oeuvre para la construcción de un centro acuático en Saint-Pierre - Saint-Pierre et Miquelon",
+"desc_es": "Concours de maîtrise d'oeuvre para la construcción de un centro acuático en Saint-Pierre - Saint-Pierre et Miquelon"
+},
+{
+"num": "836879-2026",
+"title": "España – Servicios de arquitectura para edificios – Concurso de proyectos con intervención de Jurado para la contratación de los servicios de redacción del proyecto básico y de ejecución, dirección facultativa y coordinación de seguridad y salud del edificio de la Junta General del Principado de Asturias, situado en la calle Principado nº 3 de Oviedo, incluida la obtención de la certificación ambiental.",
+"buyer": "Mesa de la Cámara de la Junta General del Principado de Asturias",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2027-01-08T15:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "open",
+"desc": "Concurso de proyectos con intervención de Jurado para la contratación de los servicios de redacción del proyecto básico y de ejecución, dirección facultativa y coordinación de seguridad y salud del edificio de la Junta General del Principado de Asturias, situado en la calle Principado nº 3 de Oviedo, incluida la obtención de la certificación ambiental.",
+"place": "Asturias",
+"url": "https://ted.europa.eu/es/notice/-/detail/836879-2026",
+"source": "TED",
+"first_seen": "2026-12-02"
+},
+{
+"num": "835767-2026",
+"title": "Austria – Servicios de arquitectura, ingeniería y planificación – Andrea Kdolsky Maggie's Centre - EU-weiter, einstufiger, offener, anonymer GP-Realisierungswettbewerb",
+"buyer": "Burgenländische Krankenanstalten-Gesellschaft m.b.H.",
+"country": "AUT",
+"pub": "2026-12-02",
+"deadline": "2027-01-13T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "open",
+"desc": "Am Standort der Klinik Oberwart soll im Umfeld der onkologischen Versorgung ein Maggie’s Centre als eigenständiger Ort der psychosozialen Unterstützung für Menschen mit einer Krebserkrankung sowie deren Angehörige geschaffen werden. Ziel des Projektes ist die Entwicklung eines architektonisch hochwertigen, funktionalen und wirtschaftlichen realisierbaren Neubaus, der eine angenehme, wohnliche und angstfreie Atmosphäre vermittelt. Im Wettbewerb sollen die ersten Entwurfsideen vorgelegt werden.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/835767-2026",
+"source": "TED",
+"first_seen": "2026-12-02",
+"title_es": "Austria – Servicios de arquitectura, ingeniería y planificación – Andrea Kdolsky Maggie's Centre - Concurso de realización abierto, monoetápico, anónimo a nivel europeo",
+"desc_es": "En la ubicación de la clínica Oberwart se debe crear un Maggie's Centre como lugar independiente de apoyo psicosocial para personas con cáncer y sus familiares en el contexto de la atención oncológica. El objetivo del proyecto es el desarrollo de un centro arquitectónicamente de alta calidad, funcional y económicamente viable"
+},
+{
+"num": "835495-2026",
+"title": "Alemania – Servicios de arquitectura y servicios conexos – Nichtoffener zweiphasiger hochbaulicher und freiraumplanerischer Realisierungswettbewerb mit Ideenteil \"Bildungscampus - Grundschule und KiTa\"",
+"buyer": "Stadt Kaiserslautern",
+"country": "DEU",
+"pub": "2026-12-02",
+"deadline": "2026-12-02T10:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Das Verfahren wird als nichtoffener zweiphasiger hochbaulich-freiraumplanerischer Realisierungs-wettbewerb mit Ideenteil durchgeführt. Eine maximale Teilnehmerzahl in der ersten Phase von 40 und in der 2. Phase von 8 wird angestrebt. Der Durchführung des Wettbewerbs liegen die RPW 2013 in der aktuellen Fassung, eingeführt in Rheinland-Pfalz durch den Erlass des Ministeriums der Finanzen vom 22. Mai 2013 sowie durch die Verwaltungsvorschrift vom 01. Juni 2014, zugrunde. Die Anwendung und Anerkennung der RPW 2013 ist für die Ausloberin und Teilnehmer sowie alle übrigen Beteiligten verbindlich, soweit diese Auslobung nicht ausdrücklich davon abweicht. Ausloberin, Teilnehmer sowie alle am Verfahren Beteiligten erkennen den Inhalt dieser Auslobung an. An der Vorbereitung dieses Wettbewerbs hat der Ausschuss Wettbewerb und Vergabe der Architektenkammer Rheinland-Pfalz beratend mitgewirkt. Die Auslobung wurde dort unter der Nummer 4/09/26 registriert. Das Wettbewerbsverfahren ist bis zum Abschluss der Preisgerichtssitzung anonym. Eine Aufhebung der Anonymität erfolgt ausschließlich im Rahmen der Benachrichtigung der Teilnehmer der 2. Phase / Absagen an die Teilnehmer der 1. Phase durch die Verfahrensbetreuung zur Wahrung der Anonymität.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/835495-2026",
+"source": "TED",
+"first_seen": "2026-12-02",
+"title_es": "Alemania – Servicios de arquitectura y servicios conexos – Concurso de realización no abierto, bietápico, de construcción y planificación de espacios libres con fase de ideas «Campus Educativo - Escuela Primaria y Guardería»",
+"desc_es": "El procedimiento se realiza como concurso de realización no abierto, bietápico, de construcción y planificación de espacios libres con fase de ideas. Se aspira a un número máximo de participantes de 40 en la primera fase y 8 en la segunda fase. La realización del concurso se basa en las RPW 2013 en su versión actual, introducidas en Renania-Palatinado a través de"
+},
+{
+"num": "837687-2026",
+"title": "Francia – Servicios de arquitectura, ingeniería y planificación – Concours restreint de maîtrise d'oeuvre pour la restructuration de la médiathèque municipale de Saint-Priest",
+"buyer": "Ville de Saint-Priest",
+"country": "FRA",
+"pub": "2026-12-02",
+"deadline": "2027-02-01T16:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Concours restreint de maîtrise d'oeuvre pour la restructuration de la médiathèque municipale de Saint-Priest. Le projet vise à constituer un véritable pôle culturel, intégrant aux côtés du nouveau cinéma la médiathèque, les archives municipales, l'artothèque, ainsi que des espaces permettant une offre d'animation pluridisciplinaire renforcée, grâce à la récupération des deux salles de l'ancien cinéma municipal. Cette restructuration complète de l'équipement « médiathèque » contribuera à insuffler une nouvelle dynamique à ce quartier de centre-ville, tout en répondant aux besoins d'une population en croissance. Concours restreint sur ESQUISSE. La procédure est décomposée en 2 phases (phase candidature et phase offre). Le détail des missions confiées au titulaire figure dans le règlement de concours. Les candidats admis à remettre un projet recevront un règlement de consultation phase offre qui détaillera les documents à fournir. La présente consultation est passée en application des articles L 2172-1 et R 2172-1 du Code de la commande publique. Conformément aux dispositions de l'article R 2122-6 du Code de la commande publique, à l'issue du concours, le maître d'ouvrage pourra procéder à la passation d'un marché sans publicité ni mise en concurrence préalables avec le lauréat. Le nombre de candidats ou groupements admis en deuxième phase est de 4. Il est rappelé que la mission de maîtrise d'oeuvre est incompatible avec toute mission de mandat de maîtrise d'ouvrage, d'assistanc",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/837687-2026",
+"source": "TED",
+"first_seen": "2026-12-02",
+"title_es": "Francia – Servicios de arquitectura, ingeniería y planificación – Concours restreint de maîtrise d'oeuvre para la restructuración de la mediateca municipal de Saint-Priest",
+"desc_es": "Concours restreint de maîtrise d'oeuvre para la restructuración de la mediateca municipal de Saint-Priest. El proyecto tiene como objetivo constituir un verdadero polo cultural que integre junto al nuevo cine la mediateca, los archivos municipales, la artoteca, así como espacios que permitan una oferta de animación multidisciplinaria reforzada"
+},
+{
+"num": "837933-2026",
+"title": "Francia – Servicios de arquitectura y servicios conexos – Concours restreint de maîtrise d'œuvre, CRFA Charleville‑Mézières, Projet PHOENIX",
+"buyer": "UGECAM Nord‑Est",
+"country": "FRA",
+"pub": "2026-12-02",
+"deadline": "2027-01-06T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Concours restreint de maîtrise d'œuvre sur esquisse (ESQ) pour le regroupement du site adulte du CRFA de Charleville‑Mézières et du sanitaire du site enfant du CRFME de Warnécourt sur le seul site du CRFA (Projet PHOENIX). L’opération comprend notamment : 1. la construction d’une balnéothérapie mixte adulte et enfant ; 2. la construction de l’hébergement d’hospitalisation complète enfant, de l’hôpital de jour enfant et du plateau technique enfant, comprenant une zone d’appareillage mutualisée avec l’adulte ; 3. l’extension de 20 lits d’hospitalisation complète adulte (nutrition et SMR polyvalent) ; 4. la restructuration du hall d’accueil, du plateau de rééducation adulte et de l’ancienne balnéothérapie, pressentie pour accueillir l’extension de l’hôpital de jour adulte. Les travaux sont réalisés par phases, en site occupé, sans interruption des activités de soins. Le programme représente environ 2 800 m² de surfaces utiles (environ 3720 m² dans œuvre), dont environ 1 921 m² pour le secteur enfant, balnéothérapie mixte comprise. Le maître d'ouvrage est assisté d'un AMO. Le concours se déroule en deux phases : phase candidatures et phrase projet. Le concours sera suivi d'une procédure négociée sans publicité ni mise en concurrence préalables (art. R.2122‑6 du CCP et R. 2172-2) avec le lauréat ou l'un des lauréats.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/837933-2026",
+"source": "TED",
+"first_seen": "2026-12-02",
+"title_es": "Francia – Servicios de arquitectura y servicios conexos – Concours restreint de maîtrise d'œuvre, CRFA Charleville-Mézières, Proyecto PHOENIX",
+"desc_es": "Concours restreint de maîtrise d'œuvre en esquema (ESQ) para la agrupación del sitio adulto del CRFA de Charleville-Mézières y del sanitario del sitio infantil del CRFME de Warnécourt en el único sitio del CRFA (Proyecto PHOENIX). La operación incluye en particular: 1. la construcción de una balneoterpia mixta adulta e infantil; 2. la construcción del alojamiento"
+},
+{
+"num": "COAVN-20260392B",
+"title": "Servicio de dirección y dirección de ejecución de las obras de los nuevos vestuarios de Tabira y obras de urbanización de San Roke parkea",
+"buyer": "Durango Ayuntamiento",
+"country": "ESP",
+"pub": "2026-11-27",
+"deadline": "2026-12-14 15:00",
+"place": "Durango",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260392B",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260392B",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "71633",
+"cur": "EUR",
+"desc": "Presupuesto: 71.633,88 euros (IVA excluido) · Publicado en: www.euskadi.eus (27/11/2026)",
+"first_seen": "2026-12-02"
+},
+{
+"num": "COAVN-20260393G",
+"title": "Contratación, por lotes, de los servicios de asistencia técnica en los ámbitos de obras y arquitectura, ingeniería energética y de instalaciones, e ingeniería en telecomunicaciones en actividades de gestión y mantenimien",
+"buyer": "Sociedad Fomento de San Sebastián, SA",
+"country": "ESP",
+"pub": "2026-11-30",
+"deadline": "2026-12-15 23:59",
+"place": "Donostia-San Sebastian",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260393G",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260393G",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "107654",
+"cur": "EUR",
+"desc": "Presupuesto: 107.654,38 euros (IVA excluido) · Publicado en: www.euskadi.eus (30/11/2026)",
+"first_seen": "2026-12-02"
+},
+{
+"num": "KO-aufwertung-dorfplatz-und-alte-landstrasse-planerwahlverfahre",
+"title": "Aufwertung Dorfplatz und Alte Landstrasse - Planerwahlverfahren (Planerwahlverfahren, offenes Verfahren)",
+"buyer": "Planwerkstadt AG, Gemeinde Zollikon, Bauabteilung",
+"country": "CHE",
+"pub": "2026-12-01",
+"deadline": "2027-02-04",
+"place": "8702 Zollikon",
+"url": "https://konkurado.ch/de/aufwertung-dorfplatz-und-alte-landstrasse-planerwahlverfahren",
+"source": "konkurado",
+"proc": "abierto",
+"desc": "Restricción regional: WTO/GPA · Im Zuge des geplanten Fernwärmeausbaus sollen die Alte Landstrasse zwischen dem Schulhausplatz «Chirchhof» und der Rotfluhstrasse sowie der Dorfplatz im historischen Ortskern aufgewertet werden. Ziel ist ein zusammenhängender öffentlicher Raum mit höherer Aufenthaltsqualität. Dazu gehören ein abgestimmtes Verkehrs- und Nutzungskonzept, mehr Grün und Beschattung sowie angemessene und wirtschaftliche Lösungen. Der engere Projektperimeter umfasst rund den Abschnitt der Alten Landstrasse zwischen dem Schulhausplatz «Chirchhof» und dem Verkehrsknoten an der Rotfluhstrasse. Dieser Bereich umfasst ru",
+"first_seen": "2026-12-02",
+"title_es": "Mejora de la Plaza de la Aldea y Antigua Carretera - Planerwahlverfahren (Planerwahlverfahren, procedimiento abierto)",
+"desc_es": "Restricción regional: OMC/TLCAN · En el marco de la expansión de calefacción a distancia prevista, se debe mejorar la Antigua Carretera entre la plaza de la escuela «Chirchhof» y la calle Rotfluh, así como la plaza de la aldea en el centro histórico del pueblo. El objetivo es un espacio público coherente con mayor calidad de estancia. Esto incluye un tráfico coordinado"
+},
+{
+"num": "KO-offener-einstufiger-projektwettbewerb-schulhaus-mauensee",
+"title": "Offener einstufiger Projektwettbewerb Schulhaus Mauensee (Projektwettbewerb, offenes Verfahren)",
+"buyer": "Gemeinde Mauensee",
+"country": "CHE",
+"pub": "2026-12-01",
+"deadline": "2027-05-21",
+"place": "6216 Mauensee",
+"url": "https://konkurado.ch/de/offener-einstufiger-projektwettbewerb-schulhaus-mauensee",
+"source": "konkurado",
+"proc": "abierto",
+"desc": "Restricción regional: WTO/GPA · anónimo · Die Gemeinde Mauensee betreibt einen Schulstandort mit Basisstufe und Primarschule. Im Schuljahr 2026/2027 werden insgesamt vier Basisstufenklassen mit rund 65 Kindern sowie vier Primarschulklassen mit ebenfalls rund 65 Kindern geführt. Die Schüler- und Klassenprognose für die kommenden zehn Jahre prognostiziert einen leichten Anstieg der Schülerzahlen, welcher sich voraussichtlich in einer zusätzlichen Primarschulklasse niederschlagen wird. Der Schulunterricht findet heute in der alten Kanzlei, im Schulhaus 93a sowie in zwei provisorischen Pavillons statt. Mit der baulichen Weiterentwicklung ",
+"first_seen": "2026-12-02",
+"title_es": "Concurso de proyectos abierto, monoetápico, Escuela Mauensee (Concurso de proyectos, procedimiento abierto)",
+"desc_es": "Restricción regional: OMC/TLCAN · anónimo · La comuna de Mauensee gestiona una escuela con nivel básico y primaria. En el año escolar 2026/2027 se dirigirán cuatro clases de nivel básico con aproximadamente 65 niños y cuatro clases de primaria también con aproximadamente 65 niños. El pronóstico de estudiantes y clases para los próximos diez años pronostica"
 }
 ]
