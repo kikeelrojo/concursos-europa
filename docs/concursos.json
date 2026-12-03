@@ -2694,7 +2694,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/dokken-soer/vinner-kaaret-paa-dokken/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Vinner kåret på Dokken",
+"desc": "Vinner kåret på Dokken Bjørbekk & Lindheim, med Vill arkitektur, Spacescape og House of Telle vinner på Dokken.",
 "first_seen": "2026-09-12",
 "title_es": "Dokken Sur",
 "desc_es": "Concurso de planificación y diseño para espacio público y paisaje en Dokken Sør"
@@ -50398,7 +50398,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/sild-maritimt-museum/lyser-snartt-ut-museumskonkurranse-i-haugesund/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Lyser ut museumskonkurranse i Haugesund Om kort tid lyser Haugalandmuseet ut en arkitektkonkurranse for det planlagte havmuseet på Bakarøy i Haugesund.",
+"desc": "Lyser ut museumskonkurranse i Haugesund",
 "first_seen": "2026-12-03",
 "title_es": "Museo marítimo Sild",
 "desc_es": "Convoca concurso de museos en Haugesund. En breve, el Haugalandmuseet convoca un concurso de arquitectura para el museo marítimo proyectado en Bakarøy en Haugesund."
@@ -50590,5 +50590,22 @@
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71541000",
 "first_seen": "2026-12-03"
+},
+{
+"num": "PA-34644",
+"title": "The Next House USA 2027: ripensare la casa suburbana americana oltre il «più grande è meglio»",
+"buyer": "",
+"country": "INT",
+"pub": "2026-12-03",
+"deadline": "2027-01-13",
+"place": "",
+"url": "https://www.professionearchitetto.it/concorsi/notizie/34644/the-next-house-2027-rimodulare-la-casa-americana",
+"source": "professionearchitetto.it",
+"proc": "",
+"kind": "concurso",
+"desc": "concorso di idee · Concorso di idee · Montepremi: 50.000 euro · Iscrizioni early bird entro il 13 gennaio 2027 | Consegna entro il 12 luglio 2027 · Buildner lancia la seconda edizione di The Next House: USA 2027, concorso di idee che mette in discussione la villetta dei sobborghi, simbolo del sogno americano. Si chiede un prototipo per due adulti e un bambino entro i 140 mq, che privilegi la qualità degli spazi sulla loro estensione.",
+"first_seen": "2026-12-03",
+"title_es": "The Next House USA 2027: repensar la casa suburbana americana más allá del «más grande es mejor»",
+"desc_es": "concurso de ideas · Concurso de ideas · Premio en metálico: 50.000 euros · Inscripciones early bird hasta el 13 de enero de 2027 | Entrega hasta el 12 de julio de 2027 · Buildner lanza la segunda edición de The Next House: USA 2027, concurso de ideas que cuestiona el chalé de los suburbios, símbolo del sueño americano. Se solicita un prototipo para dos adultos y"
 }
 ]
