@@ -2694,7 +2694,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/dokken-soer/vinner-kaaret-paa-dokken/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Vinner kåret på Dokken Bjørbekk & Lindheim, med Vill arkitektur, Spacescape og House of Telle vinner på Dokken.",
+"desc": "Vinner kåret på Dokken",
 "first_seen": "2026-09-12",
 "title_es": "Dokken Sur",
 "desc_es": "Concurso de planificación y diseño para espacio público y paisaje en Dokken Sør"
@@ -43883,20 +43883,20 @@
 "title": "L'objecte del contracte és la prestació d’un servei d’assistència tècnica per a la realització d’una diagnosi integral i Pla d’acció de millora de la qualitat dels polígons d’activitat econòmica del Bages",
 "buyer": "Consell Comarcal del Bages",
 "country": "ESP",
-"pub": "2026-11-19",
+"pub": "2026-12-02",
 "deadline": "2026-12-04 14:00",
 "place": "",
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/05d3452e-8f25-442b-8760-157e29aa5d1e/300944306",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/05d3452e-8f25-442b-8760-157e29aa5d1e/300958693",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
 "kind": "licitación",
 "value": "37930",
 "cur": "EUR",
 "docs": [
-"https://contractaciopublica.cat/portal-api/descarrega-document/302817691/061B0A4A7C4776B9374FBA108DC82481",
-"https://contractaciopublica.cat/portal-api/descarrega-document/302817563/141F7CB9AFEB0F8FD4AD92F77D538D66"
+"https://contractaciopublica.cat/portal-api/descarrega-document/302868838/061B0A4A7C4776B9374FBA108DC82481",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302868839/141F7CB9AFEB0F8FD4AD92F77D538D66"
 ],
-"desc": "Abierto simplificado · Servicios · CPV 71241000, 71354000, 79311000, 71410000",
+"desc": "Abierto simplificado · Servicios · CPV 71241000, 71410000, 79311000, 71354000",
 "first_seen": "2026-11-20"
 },
 {
@@ -45687,12 +45687,20 @@
 "cur": "",
 "proc": "restricted",
 "desc": "Le présent concours porte sur la désignation d'une équipe de maîtrise d'oeuvre pour la requalification de l'ancien collège situé place Allègre, dans le centre-ville de La Londe-les-Maures",
-"place": "",
+"place": "La Londe Les Maures (Francia)",
 "url": "https://ted.europa.eu/es/notice/-/detail/818235-2026",
 "source": "TED",
 "first_seen": "2026-11-24",
 "title_es": "Francia – Servicios de organización de concursos de proyectos de arquitectura – Concours de maîtrise d'oeuvre para la requalificación del antiguo colegio, Place Allègre en La Londe Les Maures",
-"desc_es": "El presente concurso trata sobre la designación de un equipo de maîtrise d'oeuvre para la requalificación del antiguo colegio ubicado en place Allègre, en el centro de La Londe-les-Maures"
+"desc_es": "El presente concurso trata sobre la designación de un equipo de maîtrise d'oeuvre para la requalificación del antiguo colegio ubicado en place Allègre, en el centro de La Londe-les-Maures",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261899IN",
+"alt": [
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261899IN",
+"num": "COAVN-20261899IN"
+}
+]
 },
 {
 "num": "817852-2026",
@@ -45711,7 +45719,19 @@
 "source": "TED",
 "first_seen": "2026-11-24",
 "title_es": "Polonia – Servicios de arquitectura, construcción, ingeniería e inspección – Konkurs ograniczony, etapa de dos fases para la elaboración de concepto arquitectónico de la sede de la Fiscalía de Distrito y Fiscalía de Circunscripción en Ostrołęka junto con la ordenación del terreno",
-"desc_es": "El concurso es un konkurs realizacyjny, es decir, aquel en el que el Premio consiste en una recompensa económica e invitación del autor (Participante del concurso) del Trabajo seleccionado a negociaciones en procedimiento de contratación directa, para la ejecución del servicio basado en el Trabajo concursante. El objeto del servicio se describe preliminarmente en las Estipulaciones esenciales del contrato"
+"desc_es": "El concurso es un konkurs realizacyjny, es decir, aquel en el que el Premio consiste en una recompensa económica e invitación del autor (Participante del concurso) del Trabajo seleccionado a negociaciones en procedimiento de contratación directa, para la ejecución del servicio basado en el Trabajo concursante. El objeto del servicio se describe preliminarmente en las Estipulaciones esenciales del contrato",
+"alt": [
+{
+"source": "architektura.info",
+"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/konkurs_ograniczony_dwuetapowy_na_opracowanie_koncepcji_architektonicznej_siedziby_prokuratury_okregowej_i_prokuratury_rejonowej_w_ostrolece_wraz_z_zagospodarowaniem_terenu",
+"num": "PL-konkurs_ograniczony_dwuetapowy_na_opracowanie_konc"
+},
+{
+"source": "sarp.warszawa.pl",
+"url": "https://sarp.warszawa.pl/sarp_konkurs/konkurs-ograniczony-dwuetapowy-na-opracowanie-koncepcji-architektonicznej-siedziby-prokuratury-okregowej-i-prokuratury-rejonowej-w-ostrolece-wraz-z-zagospodarowaniem-terenu/",
+"num": "SARP-konkurs-ograniczony-dwuetapowy-na-opraco"
+}
+]
 },
 {
 "num": "818499-2026",
@@ -50325,5 +50345,250 @@
 ],
 "desc": "Abierto · Servicios · CPV 71520000, 71320000",
 "first_seen": "2026-12-02"
+},
+{
+"num": "BOAMP-26-116761",
+"title": "Concours de maîtrise d'oeuvre pour la construction d'un centre aquatique à Saint-Pierre - Saint-Pierre et Miquelon",
+"buyer": "SPL ARCHIPEL AMENAGEMENT",
+"country": "FRA",
+"pub": "2026-12-03",
+"deadline": "2027-01-12T16:00",
+"place": "dép. 975",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116761",
+"source": "BOAMP",
+"proc": "oth-mult",
+"desc": "Procédure NC · Maîtrise d'oeuvre",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/839348-2026",
+"num": "839348-2026"
+}
+],
+"first_seen": "2026-12-03",
+"title_es": "Concurso de dirección de obra para la construcción de un centro acuático en Saint-Pierre - Saint-Pierre y Miquelón",
+"desc_es": "Procedimiento NC · Dirección de obra"
+},
+{
+"num": "840766-2026",
+"title": "España – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso de proyectos, con intervención de jurado, para la contratación de los servicios de redacción del proyecto de edificación y dirección de obra de una promoción de 30 viviendas protegidas en régimen de alquiler asequible y garajes, en Renedo de Cabuérniga (Cantabria).",
+"buyer": "Consejo de Administración de Gestión de Viviendas e Infraestructuras en Cantabria S.L. (GESVICAN, S.L.)",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-09T18:30",
+"kind": "licitación con concurso",
+"value": "243420.45",
+"cur": "EUR",
+"proc": "open",
+"desc": "El objeto del presente concurso es la selección de la propuesta arquitectónica de mayor calidad para la promoción descrita, a ejecutar en la parcela sita en la U.E. EL SOLAR, Carretera CA-280 Carretera CA-816, Renedo de Cabuérniga, municipio de Cabuérniga (Cantabria).",
+"place": "Cantabria",
+"url": "https://ted.europa.eu/es/notice/-/detail/840766-2026",
+"source": "TED",
+"first_seen": "2026-12-03"
+},
+{
+"num": "NO-sild-maritimt-museum",
+"title": "Sild maritimt museum",
+"buyer": "",
+"country": "NOR",
+"pub": "2026-12-02",
+"deadline": "",
+"place": "",
+"url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/sild-maritimt-museum/lyser-snartt-ut-museumskonkurranse-i-haugesund/",
+"source": "arkitektforbundet.no",
+"proc": "",
+"desc": "Lyser ut museumskonkurranse i Haugesund Om kort tid lyser Haugalandmuseet ut en arkitektkonkurranse for det planlagte havmuseet på Bakarøy i Haugesund.",
+"first_seen": "2026-12-03",
+"title_es": "Museo marítimo Sild",
+"desc_es": "Convoca concurso de museos en Haugesund. En breve, el Haugalandmuseet convoca un concurso de arquitectura para el museo marítimo proyectado en Bakarøy en Haugesund."
+},
+{
+"num": "BOAMP-26-116438",
+"title": "Concours restreint de maîtrise d'oeuvre pour la construction d'une plateforme pharmaco-logistique pour les besoins du Centre hospitalier de Valenciennes",
+"buyer": "Centre hospitalier de Valenciennes",
+"country": "FRA",
+"pub": "2026-12-03",
+"deadline": "",
+"place": "dép. 59",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116438",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-03",
+"title_es": "Concours restreint de dirección de obra para la construcción de una plataforma farmacolóxica para las necesidades del Centro hospitalario de Valenciennes",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-116629",
+"title": "Concours de maîtrise d'oeuvre pour la construction du bâtiment 11 Learning commons et réhabilitation du bâtiment 17 de l'INSA de Toulouse",
+"buyer": "INSA de Toulouse",
+"country": "FRA",
+"pub": "2026-12-03",
+"deadline": "",
+"place": "dép. 31",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116629",
+"source": "BOAMP",
+"proc": "",
+"desc": "Procédure Négociée · Maîtrise d'oeuvre",
+"first_seen": "2026-12-03",
+"title_es": "Concurso de dirección de obra para la construcción del edificio 11 Learning commons y rehabilitación del edificio 17 del INSA de Toulouse",
+"desc_es": "Procedimiento Negociado · Dirección de obra"
+},
+{
+"num": "BOAMP-26-116703",
+"title": "Lauréats Concours Marché de maîtrise d'oeuvre pour la construction du bâtiment BRIFFAUT COMMUN et la réhabilitation partielle des bâtiments BRIFFAUT A et B à Valence (26)",
+"buyer": "Soderec - Université Grenoble Alpes (38)",
+"country": "FRA",
+"pub": "2026-12-03",
+"deadline": "",
+"place": "dép. 26",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116703",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-03",
+"title_es": "Ganadores Concurso Mercado de dirección de obra para la construcción del edificio BRIFFAUT COMMUN y rehabilitación parcial de los edificios BRIFFAUT A y B en Valence (26)",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "TN-451985",
+"title": "Architectenselectie  Zwembad de Hullen in Roden",
+"buyer": "Gemeente Noordenveld",
+"country": "NLD",
+"pub": "2026-12-03",
+"deadline": "2027-01-18 10:00",
+"place": "",
+"url": "https://www.tenderned.nl/aankondigingen/overzicht/451985",
+"source": "TenderNed",
+"proc": "seleccion",
+"kind": "licitación con concurso",
+"desc": "Aankondiging opdracht · Concurrentiegerichte dialoog · De gemeente Noordenveld heeft de ambitie om zwembad de Hullen in Roden te realiseren aan Ceintuurbaan Zuid 6, 9301 HX, in Roden. Het nieuwe zwembad wordt gerealiseerd binnen Sportcentrum De Hullen in Roden. De totale perceeloppervlakte bedraagt circa 7000m2. Het doel is om een duurzaam en functionee",
+"first_seen": "2026-12-03",
+"title_es": "architectenselectie Piscina de Hullen en Roden",
+"desc_es": "Anuncio de contratación · Diálogo competitivo · El municipio de Noordenveld tiene la ambición de realizar la piscina de Hullen en Roden en Ceintuurbaan Zuid 6, 9301 HX, en Roden. La nueva piscina se realizará dentro del Centro deportivo De Hullen en Roden. La superficie total de la parcela es aproximadamente 7000m2. El objetivo es realizar una piscina sostenible y funcional"
+},
+{
+"num": "PLACE-2026SCO20005",
+"title": "Servicio de control y vigilancia vectorial del término municipal de Ordizia y de los edificios de titularidad municipal (plagas).",
+"buyer": "Ayuntamiento de Ordizia-Alcaldía",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-17 23:59",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768139/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "",
+"kind": "licitación",
+"value": "12000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14071464&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14071465&R01HNoPortal=true"
+],
+"desc": "999 · Servicios · CPV 90923000",
+"first_seen": "2026-12-03"
+},
+{
+"num": "PLACE-B047-2026-00003",
+"title": "Contrato de servicios del equipo redactor del PGOU de Gizaburuaga",
+"buyer": "Ayuntamiento de Gizaburuaga-Pleno",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-17 23:59",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3755391/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "148760",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14069316&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14069318&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71410000",
+"first_seen": "2026-12-03"
+},
+{
+"num": "PLACE-8102280001-2025-0006226",
+"title": "L’objecte del contracte és la contractació del servei per a la redacció del Projecte constructiu de l’EDAR i col·lectors del Poblenou del Delta (TM Amposta), CV24000795, inclosos el Pla d’Execució BIM (PEB), la modelitza",
+"buyer": "Consell Comarcal del Montsià",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-18 14:30",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/ea418a61-c449-4339-8b14-1462e01b89ab/300958109",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "42708",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302866744/C08320077A273E9AC4DCDDBFBDF101AE",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302866778/0A342161D5541A781370C20CE2FBE0A8"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71356200",
+"first_seen": "2026-12-03"
+},
+{
+"num": "PLACE-3023_270681X",
+"title": "Redacción Proyecto y Dirección Obra de la Restauración y puesta en valor de la Muralla de la Judería Nueva de Estella-Lizarra",
+"buyer": "ALCALDIA",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-17 23:59",
+"place": "",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612021138583EEFBBD6",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "42657",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71247000, 71351914, 71242000",
+"first_seen": "2026-12-03"
+},
+{
+"num": "PLACE-2026/5387",
+"title": "Servicio de redacción de proyecto de ejecución de rehabilitación y mejora del bosque, de los caminos, del edificio de La Atalaya y de las infraestructuras del parque Lamuza y su entorno.",
+"buyer": "Ayuntamiento de Llodio-Junta de Gobierno Local",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-17 23:59",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765147/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "",
+"kind": "licitación",
+"value": "47000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14068382&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14068383&R01HNoPortal=true"
+],
+"desc": "999 · Servicios · CPV 71242000",
+"first_seen": "2026-12-03"
+},
+{
+"num": "PLACE-2026SASI0004",
+"title": "Contratación del servicio de dirección facultativa y coordinación de seguridad y salud de las obras de refuerzo y consolidación del muro medianero de la calle Enperadore 37.",
+"buyer": "Ayuntamiento de Tolosa-Alcalde",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-28 12:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767921/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "19963",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14065631&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14065632&R01HNoPortal=true"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71541000",
+"first_seen": "2026-12-03"
 }
 ]
