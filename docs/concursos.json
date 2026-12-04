@@ -891,7 +891,7 @@
 "buyer": "Diputación de Barcelona",
 "country": "ESP",
 "pub": "2026-09-04",
-"deadline": "",
+"deadline": "2027-02-02T14:00",
 "place": "Barcelona",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261347ES",
 "source": "COAVN estatal",
@@ -901,7 +901,14 @@
 "cur": "EUR",
 "desc": "Presupuesto: 255.130,47 euros (IVA excluido) · Publicado en: Plataforma de contratación de Cataluña",
 "first_seen": "2026-09-12",
-"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261347ES"
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261347ES",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/843439-2026",
+"num": "843439-2026"
+}
+]
 },
 {
 "num": "COAVN-20261348ES",
@@ -2694,7 +2701,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/dokken-soer/vinner-kaaret-paa-dokken/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Vinner kåret på Dokken Bjørbekk & Lindheim, med Vill arkitektur, Spacescape og House of Telle vinner på Dokken.",
+"desc": "Vinner kåret på Dokken",
 "first_seen": "2026-09-12",
 "title_es": "Dokken Sur",
 "desc_es": "Concurso de planificación y diseño para espacio público y paisaje en Dokken Sør"
@@ -3044,7 +3051,13 @@
 "desc": "Presupuesto: 37.190,08 euros (IVA excluido) · Publicado en: Plataforma Contratación del Estado (07/09/2026)",
 "first_seen": "2026-09-12",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261865ES",
-"alt": []
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261919ES",
+"num": "COAVN-20261919ES"
+}
+]
 },
 {
 "num": "BOAMP-26-87885",
@@ -6691,7 +6704,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CPDVB48xB2rtg4/mI/hhtrageZFWURuExkGK/iHkOBNfLOZ8y%2BeVWux9y3vNBpQl3PAAIn/VbgEM/bWkM9q%2BypGJpi%2BYe0NwpGbiYjqDEruCx2e6p7hqtlp2aFupgHMr"
 ],
 "desc": "Abierto · Servicios · CPV 71000000, 71420000, 71242000, 71315300",
-"first_seen": "2026-09-18"
+"first_seen": "2026-09-18",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261902ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261902ES",
+"num": "COAVN-20261902ES"
+}
+]
 },
 {
 "num": "PLACE-11/2026",
@@ -19365,6 +19386,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261753ES",
 "num": "COAVN-20261753ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261924ES",
+"num": "COAVN-20261924ES"
 }
 ]
 },
@@ -26872,7 +26898,7 @@
 "title": "Redacción del proyecto de ejecución y dirección facultativa de la urbanización del recinto ferial de la institución ferial de canarias, INFECAR",
 "buyer": "Vicepresidencia 2ª del Consejo Directivo de Institución Ferial de Canarias (INFECAR)",
 "country": "ESP",
-"pub": "2026-11-06",
+"pub": "2026-11-30",
 "deadline": "2026-12-19 00:59",
 "place": "Canarias",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=smfJG7Yz7NDgL1BHd3qjQA%3D%3D",
@@ -26884,22 +26910,22 @@
 "docs": [
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=PV8Ed5jJhwpDV5Pw8JenJ5xr0PrL46HaGaIP4Nk9uv8q54pAWbB7YSqL6R7wKWK3Fkpwrb0gH8vwghVXCZtCt%2BajrYb4h5i/8d0SXjBhSJPfdyQgZAdTm3EfcUAC7CJ6",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2XUsAwKMa6y3uWVk7iy8BjHgyHRXpn2eGtgn6nno5gPZCabU5QGXUPHJwul3jowpLJy%2BYyOxEn1kpqTYBH8mGaBTL7uY%2BiUylJScDXJ7D0wC1/zDIE0Kw/PWNnLS0Z0z",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gy85dVkJ/UnVPVuT6joMp5k2ABpHsisBKFSXhSoERg8sRTCtTsH7/wXRRqOS0M5fTr9Q%2BPY1D2ZNHClOr7BQ9Ndg%2B87nzsfbQHnGm7qiOnmB0nvVKRzfe4rpHcnlPhSZ",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QWinW4sPPGO2yN5vJThk04/wPOJ6cVE9dFKArHx5p2lmCiP4%2B8Jjrv3dZTp3fKTOaHSWSuMBqZuyyrCUumRpnhuJKLuK0BYYN3/ZBKDgn%2Bm1aXEvq3KHa/AEHgtDrQw0",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bogzmcYGE25439jJi7qlTnWccGTnKV2TEM4qHgs3vxKwnzZ93DRjqt0i1x0CGdjvSE8Vo3dXZj9o2Ha9zi7c%2BRcyB06JUWFGkxQk2GJY%2B276CYyL7SIrUOBFfNf52ZqA",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rpbqrahzMzjblEIgMfujTNOgYzDhIS4Pqi/Rlr5e%2BuRt/KURBuav0Bmvd%2B4WE/fAUTDfARTUOfa79aNfitF2fE87ejttdeqh3KgogBM9MJ6B0nvVKRzfe4rpHcnlPhSZ",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6wt7Qk80iJWpGySgRvVZcBHgAHU51hIexVrMabRICqIa%2BTf6ZPESrgoSyd346uco3Cre3pu7yyotISlJZ8slY1yvuhv%2Bf5MGW9YCuy0zj5xJOVDbGCDM%2BMigrvuVS7Rv",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=STMfD2dNx3wkavZHr5LB8XrrWyyz6kVGK2kYyLEblm7hda9ijvLbdoKKFdd1rB6rTkVA6V7fvwlmfqUvQqOmibKTO73ZGE7XMhvVuIQIs8XVTD3T98KC0nSgQFM0q%2B5s",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XxPxuqC%2BqmhRid3b5h5z61u4INX8eK4nJC%2B5pOgiAoUpby/tkjNutLbl/3p9OOkxPa5YhIUeamjI%2BDvbTkCal/9LD0B8GKEsDYDMDnA%2BqZF45ClyWkoJ44mKM70IFcOu"
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yEnyWBl1KCtq70%2BKmuWlX3rJsVE0ohKbWtOEwhpbL3/MtPvAC4y2Vyvyc//7JXjOfqNnHyjuNpr587bqPcCsYpw8N9WdEzPx5lWDOTdInFNt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/Brt4uPO9POEkPOh1S7xViWsN8XqGhSLYfL0cBirq1wvX3Q7Pgdv5lW16H6HaaH6P1GRSyg5eMkrzUAM9aBOU4ARXqhRUNaxKS1JCYcFJorDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NWKHvlZJ9qxSoktALbkzEmfK6I7Woa9nVJyUmkcpO36wX8j7bbgAJBYElPMGZuO3n3YyqMkQLiFXx9LrEc7ukwbtdonlfpeDYkOh3GyGz1eHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BKjbxm1uNCICfBm6Um/0DHcLxCdburb0vVszlJyHdo4/QhLtFLUNfsqZQKI8LZPKecbFekJ75Qq%2B3Tgd6T6cnPQ80eXCkhpFKuAtAQjtzqfVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6zjIcdQy3GKSvq3poJfnE/xFg/R6aTKzkVWJ/NIwc76hltYmGVhGFqQnHR%2B4eIGvm2NKsgGGimv2J2JSN/n2Dezcbrl4WWHX0Pks2GDLksfDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fiw2FvXDQpZPDUTXLlUOpm8f8kcQ82vYMPM8K/m9q1Ib%2BmkqgkI7pqcyC9WKFAuOEg5MB454wOXQZxTmgdLkbFgecPUE0y9zbSCTUgyGSzRJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lMyknkRcJR2DCMvXOSnLPjfRG6xHhoklZ95XHW9JoRseZpbqNM/gJ3jY%2BUdCR/U3ggmUAecNBFoO/oZ%2BqiztqyI5147qNaGMmyd4MYYqUWAZyAJWGsSt0OzTSTyw9JAs"
 ],
-"desc": "Abierto · Servicios · CPV 71000000, 71520000, 71242000",
+"desc": "Abierto · Servicios · CPV 71000000, 71242000, 71520000",
 "first_seen": "2026-10-22",
-"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261690ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261917ES",
 "alt": [
 {
 "source": "COAVN estatal",
-"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261690ES",
-"num": "COAVN-20261690ES"
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261917ES",
+"num": "COAVN-20261917ES"
 }
 ]
 },
@@ -31856,6 +31882,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261671ES",
 "num": "COAVN-20261671ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261934ES",
+"num": "COAVN-20261934ES"
 }
 ],
 "first_seen": "2026-10-30"
@@ -32496,6 +32527,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261871ES",
 "num": "COAVN-20261871ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261906ES",
+"num": "COAVN-20261906ES"
 }
 ]
 },
@@ -32925,6 +32961,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261697ES",
 "num": "COAVN-20261697ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261903ES",
+"num": "COAVN-20261903ES"
 }
 ]
 },
@@ -34454,6 +34495,11 @@
 "source": "PLACE",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Nq%2BZC7erWbVxseVhcqrkhw%3D%3D",
 "num": "PLACE-2026/304/B5104"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261927ES",
+"num": "COAVN-20261927ES"
 }
 ],
 "docs": [
@@ -35864,20 +35910,20 @@
 "title": "El servicio de atención a las personas sin hogar, es el eje vertebrador de la atención a esta problemática en la ciudad de Granollers. El servicio se organiza en diferentes fases de intervención y pivota alrededor de un ",
 "buyer": "Ajuntament de Granollers",
 "country": "ESP",
-"pub": "2026-11-27",
+"pub": "2026-12-03",
 "deadline": "2026-12-11 14:00",
 "place": "",
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/adc189aa-4975-4829-a19a-4791a89b779d/300951844",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/adc189aa-4975-4829-a19a-4791a89b779d/300960038",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
 "kind": "licitación",
 "value": "423762",
 "cur": "EUR",
 "docs": [
-"https://contractaciopublica.cat/portal-api/descarrega-document/302844336/520259FC44487B2D318E2E5AB02DA7B4",
-"https://contractaciopublica.cat/portal-api/descarrega-document/302844337/9E41B6A0A86425346E5281E7A8E8674E"
+"https://contractaciopublica.cat/portal-api/descarrega-document/302873888/520259FC44487B2D318E2E5AB02DA7B4",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302873889/9E41B6A0A86425346E5281E7A8E8674E"
 ],
-"desc": "Abierto · Servicios · CPV 98341120, 85320000, 85311000, 85312000",
+"desc": "Abierto · Servicios · CPV 85320000, 85312000, 98341120, 85311000",
 "first_seen": "2026-11-06"
 },
 {
@@ -36297,7 +36343,7 @@
 "title": "Redacción del proyecto de ejecución y Dirección facultativa de las obras necesarias, para la cubrición de dos pistas de pádel ubicadas en el complejo deportivo de Gamarra.",
 "buyer": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Gobierno Abierto",
 "country": "ESP",
-"pub": "2026-11-06",
+"pub": "2026-12-03",
 "deadline": "2026-12-04 14:00",
 "place": "",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758994/es_doc/index.html",
@@ -36307,8 +36353,8 @@
 "value": "15000",
 "cur": "EUR",
 "docs": [
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13802185&R01HNoPortal=true",
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13802186&R01HNoPortal=true"
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14077804&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14077805&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71200000",
 "first_seen": "2026-11-07"
@@ -36705,6 +36751,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261755ES",
 "num": "COAVN-20261755ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261915ES",
+"num": "COAVN-20261915ES"
 }
 ]
 },
@@ -45920,12 +45971,20 @@
 "cur": "",
 "proc": "open",
 "desc": "Ausschreibung eines offenen, anonymen Realisierungswettbewerbs für die architektonische Gestaltung der Flugdächer und Fassaden der Grenzübergänge der Zukunft in Kittsee, Suben, Thörl-Maglern, Nickelsdorf",
-"place": "",
+"place": "Wien (Austria)",
 "url": "https://ted.europa.eu/es/notice/-/detail/820766-2026",
 "source": "TED",
 "first_seen": "2026-11-26",
 "title_es": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso de arquitectura: Pasos fronterizos del futuro, marquesinas para pasos fronterizos Kittsee, Suben, Thörl-Maglern, Nickelsdorf",
-"desc_es": "Convocatoria de concurso de realización abierto y anónimo para el diseño arquitectónico de las marquesinas y fachadas de los pasos fronterizos del futuro en Kittsee, Suben, Thörl-Maglern, Nickelsdorf"
+"desc_es": "Convocatoria de concurso de realización abierto y anónimo para el diseño arquitectónico de las marquesinas y fachadas de los pasos fronterizos del futuro en Kittsee, Suben, Thörl-Maglern, Nickelsdorf",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261905IN",
+"alt": [
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261905IN",
+"num": "COAVN-20261905IN"
+}
+]
 },
 {
 "num": "822799-2026",
@@ -46972,6 +47031,16 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261888ES",
 "num": "COAVN-20261888ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261935ES",
+"num": "COAVN-20261935ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261914ES",
+"num": "COAVN-20261914ES"
 }
 ]
 },
@@ -48722,7 +48791,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UZKfJ68W7IAvqiBGnCMXe0%2BfbzN2dcgvLddsnCZdtEiQA86HpYhrtl3RSgIafZetlSFuq/I4GVdxp0EAeBeFD5i30Rf/Z7ujWfUgy414mMB7QB3HKyQaFUExmUVQCerk"
 ],
 "desc": "Abierto · Servicios · CPV 71520000, 71248000, 71317210, 71247000",
-"first_seen": "2026-11-27"
+"first_seen": "2026-11-27",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261916ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261916ES",
+"num": "COAVN-20261916ES"
+}
+]
 },
 {
 "num": "PLACE-SEC/cma/043-2026",
@@ -48817,7 +48894,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=sRwPPgY4rinbj5tFRQSubaztw3jiihzFEzuLoiqqgNjbXW1%2BeqKi7hZUVpRdi5r1STLdmKxbjC06XGouEsxo6W/9LtjeImOcv9a3Vkt3hE0//q7NB2iMZvNyf0xrJmjt"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71000000, 71247000, 71317200, 71351800",
-"first_seen": "2026-11-27"
+"first_seen": "2026-11-27",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261901ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261901ES",
+"num": "COAVN-20261901ES"
+}
+]
 },
 {
 "num": "PLACE-11320/2026",
@@ -49143,7 +49228,7 @@
 "title": "Ampliación y mejora de la infraestructura de recarga de la flota de vehículos eléctricos públicos en edificios municipales",
 "buyer": "Ayuntamiento de Irun -Alcalde",
 "country": "ESP",
-"pub": "2026-11-27",
+"pub": "2026-12-03",
 "deadline": "2026-12-14 14:00",
 "place": "",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767176/es_doc/index.html",
@@ -49153,8 +49238,8 @@
 "value": "29583",
 "cur": "EUR",
 "docs": [
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14027951&R01HNoPortal=true",
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14027952&R01HNoPortal=true"
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14080096&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14080097&R01HNoPortal=true"
 ],
 "desc": "999 · Suministros · CPV 31158100",
 "first_seen": "2026-11-28"
@@ -49357,7 +49442,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Xnm6Bpt25R1sKtarcKIkYuNyrHtsrpckgv9ld4fYzONJKSZgsRhZOA0AiLUm620y8Ts3%2B2lXssyaHEcmhGSmXI9/6GAdEp79QcNt7E1U9NLfdyQgZAdTm3EfcUAC7CJ6"
 ],
 "desc": "Abierto · Servicios · CPV 71000000",
-"first_seen": "2026-11-29"
+"first_seen": "2026-11-29",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261909ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261909ES",
+"num": "COAVN-20261909ES"
+}
+]
 },
 {
 "num": "PLACE-15694/2026",
@@ -49622,7 +49715,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YsAMK8gDLr5LrO3F0ZjoDre6ie4XEisU32fGBSuYm5bfP0D6nDQh1qYKLbfCM84fWFf9z4pSDPVc8ZII3045Bitm69YmICK6XSM0g6s28jCHAj0WEJrB5sP7amrh2jBD"
 ],
 "desc": "Abierto · Servicios · CPV 71410000",
-"first_seen": "2026-12-01"
+"first_seen": "2026-12-01",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261911ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261911ES",
+"num": "COAVN-20261911ES"
+}
+]
 },
 {
 "num": "PLACE-SE2026/61",
@@ -49645,7 +49746,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A8R1Un2bE8%2BtIBP9DEd9ZxtG5O1gN9Hozr4Gu8yX9TjF7XMYiqSLCJ8Agc%2BlDBTWpPLVO%2BN%2BaK/ZYoVG04lzSqw/MnJRah8c1s5rqaYr2PpJOVDbGCDM%2BMigrvuVS7Rv"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71242000, 71247000, 71245000",
-"first_seen": "2026-12-01"
+"first_seen": "2026-12-01",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261910ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261910ES",
+"num": "COAVN-20261910ES"
+}
+]
 },
 {
 "num": "PLACE-1714/2026",
@@ -49670,12 +49779,12 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SeL%2BOm2Kd5OV8F1H6fXoB3wOvSuKjEK%2BahDsFrENVPPx%2BDqOEKKf641gP2QicGL4lTRtI0EYA8dZwo7asf4JJf8bAViWaXTg3f/5Oy3F1uKHAj0WEJrB5sP7amrh2jBD"
 ],
 "desc": "Abierto · Servicios · CPV 71240000, 71317210",
-"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261890ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261908ES",
 "alt": [
 {
 "source": "COAVN estatal",
-"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261890ES",
-"num": "COAVN-20261890ES"
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261908ES",
+"num": "COAVN-20261908ES"
 }
 ],
 "first_seen": "2026-12-01"
@@ -49804,7 +49913,7 @@
 "country": "ESP",
 "pub": "2026-11-30",
 "deadline": "2026-12-15 23:59",
-"place": "",
+"place": "Reus (Tarragona)",
 "url": "https://contractaciopublica.cat/ca/detall-publicacio/f74526f1-9409-44a8-bcee-ba1fbaa86ad8/300955220",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -49816,7 +49925,15 @@
 "https://contractaciopublica.cat/portal-api/descarrega-document/302857675/91565A2FC96A3085FF9B2F5C2600F955"
 ],
 "desc": "Abierto · Servicios · CPV 71242000, 71247000, 71000000",
-"first_seen": "2026-12-01"
+"first_seen": "2026-12-01",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261907ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261907ES",
+"num": "COAVN-20261907ES"
+}
+]
 },
 {
 "num": "PLACE-2026/010089",
@@ -49888,7 +50005,7 @@
 "country": "ESP",
 "pub": "2026-11-30",
 "deadline": "2027-01-15 12:00",
-"place": "",
+"place": "Barcelona",
 "url": "https://contractaciopublica.cat/ca/detall-publicacio/30917c7d-5b7d-49af-874d-cd3090550d6f/300954965",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -49900,7 +50017,15 @@
 "https://contractaciopublica.cat/portal-api/descarrega-document/302855543/14E7E3C351BE30FD2B3C6FC4E558425F"
 ],
 "desc": "Abierto · Servicios · CPV 71000000, 71410000",
-"first_seen": "2026-12-01"
+"first_seen": "2026-12-01",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261913ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261913ES",
+"num": "COAVN-20261913ES"
+}
+]
 },
 {
 "num": "PLACE-ADM1-2026-05250 / AHI-107/26-1300",
@@ -50352,7 +50477,7 @@
 "buyer": "SPL ARCHIPEL AMENAGEMENT",
 "country": "FRA",
 "pub": "2026-12-03",
-"deadline": "2027-01-12T16:00",
+"deadline": "2026-01-12T16:00",
 "place": "dép. 975",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116761",
 "source": "BOAMP",
@@ -50362,8 +50487,8 @@
 "alt": [
 {
 "source": "TED",
-"url": "https://ted.europa.eu/es/notice/-/detail/839348-2026",
-"num": "839348-2026"
+"url": "https://ted.europa.eu/es/notice/-/detail/835531-2026",
+"num": "835531-2026"
 }
 ],
 "first_seen": "2026-12-03",
@@ -50398,7 +50523,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/sild-maritimt-museum/lyser-snartt-ut-museumskonkurranse-i-haugesund/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Lyser ut museumskonkurranse i Haugesund",
+"desc": "Lyser ut museumskonkurranse i Haugesund Om kort tid lyser Haugalandmuseet ut en arkitektkonkurranse for det planlagte havmuseet på Bakarøy i Haugesund.",
 "first_seen": "2026-12-03",
 "title_es": "Museo marítimo Sild",
 "desc_es": "Convoca concurso de museos en Haugesund. En breve, el Haugalandmuseet convoca un concurso de arquitectura para el museo marítimo proyectado en Bakarøy en Haugesund."
@@ -50496,7 +50621,7 @@
 "country": "ESP",
 "pub": "2026-12-02",
 "deadline": "2026-12-17 23:59",
-"place": "",
+"place": "Gizaburuaga",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3755391/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -50508,7 +50633,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14069318&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71410000",
-"first_seen": "2026-12-03"
+"first_seen": "2026-12-03",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260398B",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260398B",
+"num": "COAVN-20260398B"
+}
+]
 },
 {
 "num": "PLACE-8102280001-2025-0006226",
@@ -50556,7 +50689,7 @@
 "country": "ESP",
 "pub": "2026-12-02",
 "deadline": "2026-12-17 23:59",
-"place": "",
+"place": "Llodio",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765147/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "",
@@ -50568,7 +50701,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14068383&R01HNoPortal=true"
 ],
 "desc": "999 · Servicios · CPV 71242000",
-"first_seen": "2026-12-03"
+"first_seen": "2026-12-03",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260399A",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260399A",
+"num": "COAVN-20260399A"
+}
+]
 },
 {
 "num": "PLACE-2026SASI0004",
@@ -50577,7 +50718,7 @@
 "country": "ESP",
 "pub": "2026-12-02",
 "deadline": "2026-12-28 12:00",
-"place": "",
+"place": "Tolosa",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767921/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -50589,11 +50730,19 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14065632&R01HNoPortal=true"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71541000",
-"first_seen": "2026-12-03"
+"first_seen": "2026-12-03",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260396G",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260396G",
+"num": "COAVN-20260396G"
+}
+]
 },
 {
 "num": "PA-34644",
-"title": "The Next House USA 2027: ripensare la casa suburbana americana oltre il «più grande è meglio»",
+"title": "The Next House USA 2027: ripensare la casa suburbana americana",
 "buyer": "",
 "country": "INT",
 "pub": "2026-12-03",
@@ -50607,5 +50756,1219 @@
 "first_seen": "2026-12-03",
 "title_es": "The Next House USA 2027: repensar la casa suburbana americana más allá del «más grande es mejor»",
 "desc_es": "concurso de ideas · Concurso de ideas · Premio en metálico: 50.000 euros · Inscripciones early bird hasta el 13 de enero de 2027 | Entrega hasta el 12 de julio de 2027 · Buildner lanza la segunda edición de The Next House: USA 2027, concurso de ideas que cuestiona el chalé de los suburbios, símbolo del sueño americano. Se solicita un prototipo para dos adultos y"
+},
+{
+"num": "846623-2026",
+"title": "Alemania – Servicios de arquitectura y servicios conexos – Nichtoffener Realisierungswettbewerb „Öffentliche Freianlagen im Segelflieger Quartier in Berlin“ – Objektplanung Freianlagen",
+"buyer": "WISTA.Plan GmbH, Entwicklungsträger als Treuhänder des Landes Berlin",
+"country": "DEU",
+"pub": "2026-12-04",
+"deadline": "2026-12-30T18:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Der Wettbewerb wird als anonymer, nicht-offener, einphasiger, freiraumplanerischer Realisierungswettbewerb mit vorgeschaltetem Teilnahmewettbewerb nach §§ 78-80 VgV und gemäß § 3 Abs. 3 der RPW 2013 für Landschaftsarchitekt*innen durchgeführt. Die Gesamtzahl der Teilnehmenden ist auf maximal 12 beschränkt. Im Anschluss an das Wettbewerbsverfahren wird gem. § 14 Abs. 4 Punkt 8 VgV ein Verhandlungsverfahren durchgeführt. Mit der Erteilung der Registriernummer AKB-2026-12 der Architektenkammer Berlin wird bestätigt, dass die Auslobungsbedingungen der RPW 2013 entsprechen. | Der Wettbewerb richtet sich an Landschaftsarchitekt*innen. | Die Kommunikation im Wettbewerb erfolgt ausschließlich über „wettbewerbe aktuell“. | Aufgabe: Das Segelflieger Quartier entsteht als neues, gemischt genutztes Stadtquartier im Südosten Berlins auf einem geschichtsträchtigen Konversionsstandort am ehemaligen 1909 errichteten ersten Motorflugplatz Deutschlands – in unmittelbarer Nachbarschaft zum Landschaftspark Johannisthal und zum Wissenschafts- und Technologiepark Adlershof. Die diesem Wettbewerb zugrundeliegenden vier Wettbewerbsflächen sollen zusammen das künftige öffentliche Freiraum-Grundgerüst des Segelflieger Quartiers bilden. Sie sollen das neue Wohngebiet strukturieren, alltagstaugliche Aufenthalts- und Spielangebote schaffen, das Quartier über klare Wegeverbindungen mit dem Landschaftspark Johannisthal verknüpfen und eine gestalterische Klammer bilden. Diese vier Flächen gilt es, in dem vo",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/846623-2026",
+"source": "TED",
+"first_seen": "2026-12-04",
+"title_es": "Alemania – Servicios de arquitectura y servicios conexos – Concurso de realización no abierto «Espacios libres públicos en el barrio Segelflieger en Berlín» – Planificación de espacios exteriores",
+"desc_es": "El concurso se realiza como concurso de realización anónimo, no abierto, de una fase, de planificación de espacios libres con concurso de participación previo según §§ 78-80 VgV y conforme a § 3 Abs. 3 de RPW 2013 para arquitectos paisajistas. El número total de participantes se limita a un máximo de 12. Tras la conclusión del procedimiento concursal"
+},
+{
+"num": "845645-2026",
+"title": "Alemania – Servicios de arquitectura paisajística – Berlin TXL - Planungsleistung Heckenstreifen Industrieband",
+"buyer": "Berlin TXL Management GmbH",
+"country": "DEU",
+"pub": "2026-12-04",
+"deadline": "2027-01-12T23:59",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "oth-mult",
+"desc": "Als nördliche Einfassung des Industriebandes (Industriepark West und Ost) wird ein artenreicher Heckenstreifen aus einer Baumreihe, freiwachsender, gestaffelter Wildhecke und einem Wiesenstreifen geplant. Ziel ist seine Entwicklung als charakterbildende Raumkante hoher ökologischer und gestalterischer Wirksamkeit im Übergang und in Abgrenzung zur Tegeler Stadtheide. Weitere Informationen entnehmen Sie der Leistungsbeschreibung.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/845645-2026",
+"source": "TED",
+"first_seen": "2026-12-04",
+"title_es": "Alemania – Servicios de arquitectura paisajística – Berlin TXL - Prestaciones de planificación franja de setos banda industrial",
+"desc_es": "Como límite norte de la banda industrial (Parque Industrial Oeste y Este) se proyecta una franja de setos de gran diversidad de especies compuesta por una fila de árboles, setos silvestres estratificados de crecimiento libre y una franja de pradera. El objetivo es su desarrollo como borde espacial caracterizador de alta eficacia ecológica y de diseño en la transición y delimitación hacia"
+},
+{
+"num": "COAVN-20261929IN",
+"title": "Dirección de obra para la construcción de un centro acuático en Saint-Pierre - San Pedro y Miquelón Francia.",
+"buyer": "SPL ARCHIPEL AMENAGEMENT",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "2027-01-12T16:00",
+"place": "Saint-pierre et miquelon (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261929IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261929IN",
+"source": "COAVN internacional",
+"proc": "oth-mult",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/839348-2026",
+"num": "839348-2026"
+}
+],
+"first_seen": "2026-12-04",
+"title_es": "Dirección de obra para la construcción de un centro acuático en Saint-Pierre - San Pedro y Miquelón Francia",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261921ES",
+"title": "Redacció del projecte, redacció de l''estudi de seguretat i salut, la direcció d''obra i coordinació de seguretat i salut per a la reforma de les Escoles Velles",
+"buyer": "Ajuntament de Sant Esteve de Palautordera",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Sant Esteve de Palautordera (Barcelona)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261921ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261921ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "30000",
+"cur": "EUR",
+"desc": "Presupuesto: 30.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación de Cataluña",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261922ES",
+"title": "Redacción del proyecto básico y de ejecución para la rehabilitación y ampliación de la Residencia de Mayores de Cofrentes",
+"buyer": "Ayuntamiento de Cofrentes",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Cofrentes (Valencia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261922ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261922ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "214000",
+"cur": "EUR",
+"desc": "Presupuesto: 214.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261923ES",
+"title": "Auditoria técnica, resolución de alegaciones, adaptación a la normativa vigente y tramitación hasta la aprobación definitiva del plan General de Ordenación Municipal (PXOM) del Ayuntamiento de Portomarin",
+"buyer": "Ayuntamiento de Portomarín",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Portomarín (Lugo)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261923ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261923ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "98369",
+"cur": "EUR",
+"desc": "Presupuesto: 98.369,10 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261930ES",
+"title": "Servicios profesionales necesarios para la redacción del proyecto básico y del proyecto de ejecución, los estudios complementarios, la dirección de obra, la dirección de ejecución y la coordinación de seguridad y salud d",
+"buyer": "Consejo de Administración de Avanza El Puerto MP, Gestión y Servicios de El Puerto de Santa María, Medio Propio S.A.",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "El Puerto de Santa María (Cádiz)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261930ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261930ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: Valor estimado, IVA excluido: 495 867,77 EUR · Publicado en: DOUE",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261931ES",
+"title": "Redacción del Plan Director del Mercado Central.",
+"buyer": "Ayuntamiento de Valencia",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Valencia",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261931ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261931ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "98000",
+"cur": "EUR",
+"desc": "Presupuesto: 98.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261932ES",
+"title": "Servicios prestación de un servicio de asistencia técnica especializada para la elaboración de los documentos necesarios para la activación, conservación y puesta en valor del Bien de Interés Cultural \"Castillo de Morón\"",
+"buyer": "Ayuntamiento de Morón de la Frontera",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Morón de la Frontera (Sevilla)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261932ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261932ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "70000",
+"cur": "EUR",
+"desc": "Presupuesto: 70.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261933ES",
+"title": "servicios de asistencia técnica para la dirección facultativa de la obra de \"acondicionamiento nuevo espacio cubierto para el Auditorio Municipal provisional\"",
+"buyer": "Ayuntamiento de Agost",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Agost (Alicante)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261933ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261933ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "19398",
+"cur": "EUR",
+"desc": "Presupuesto: 19.398,99 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261936ES",
+"title": "Servicio de asistencia técnica y coordinación de seguridad y salud durante la ejecución de las obras de ampliación y remodelación del campo de fútbol y vial exterior en La Cala de Mijas",
+"buyer": "Ayuntamiento de Mijas",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Mijas (Málaga)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261936ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261936ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "112890",
+"cur": "EUR",
+"desc": "Presupuesto: 112.890,04 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261938ES",
+"title": "SERVICIO DE DIRECCIÓN DE OBRA, DIRECCIÓN DE EJECUCIÓN DE OBRA Y COORDINACIÓN EN MATERIA DE SEGURIDAD Y SALUD DURANTE LA EJECUCIÓN DE LAS OBRAS DE CONSTRUCCIÓN DEL NUEVO EDIFICIO CENTRO DE REFERENCIA DE CALIDAD DE LOS ACE",
+"buyer": "JUNTA DE ANDALUCÍA",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Mengóbar (Jaén)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261938ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261938ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: Valor estimado, IVA excluido: 312 670,04 EUR · Publicado en: DOUE",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261939ES",
+"title": "Servicio de realización de auditorías energéticas y certificados energéticos, para las instalaciones y edificios del grupo de Ferrocarriles de la Generalitat de Cataluña",
+"buyer": "Ferrocarrils de la Generalitat de Catalunya",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Cataluña",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261939ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261939ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261940ES",
+"title": "Servicios de Asistencia Técnica Multidisciplinar para la Redacción de Planes Especiales de Adecuación Ambiental y Territorial de Agrupaciones de edificaciones irregulares -PEAAT-, en determinados ámbitos del término muni",
+"buyer": "Dirección de Chiclana Natural S.A.",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Chiclana de la Frontera (Cádiz)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261940ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261940ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: Valor estimado, IVA excluido: 999 000,00 EUR · Publicado en: DOUE",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261941ES",
+"title": "Contratación de los servicios de valoración catastral",
+"buyer": "Ayuntamiento de Burgos",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Burgos",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261941ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261941ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: Valor estimado, IVA excluido: 396 694,20 EUR · Publicado en: DOUE",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-X2026001817",
+"title": "La contractació té per objecte la redacció del projecte d’urbanització de la remodelació de la Plaça de la Coma del municipi de Cassà de la Selva, així com la resta de tasques descrites al Plec de prescripcions tècniques",
+"buyer": "Ajuntament de Cassà de la Selva",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-23 14:00",
+"place": "Cassà de la Selva (Girona)",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/5414bf6c-7d81-4de8-9752-eb5a9adc34a9/300958976",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "concurso",
+"value": "58282",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302869796/E85BED81A69DE39255612313BD12F066",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302869797/C84A729C7F9334AC3D7DA062EF1BE940"
+],
+"desc": "Concurso de proyectos · Servicios · CPV 71200000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261942ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261942ES",
+"num": "COAVN-20261942ES"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261943ES",
+"title": "Elaboración de las Normas Urbanísticas Municipales de Igüeña (León).",
+"buyer": "Ayuntamiento de Igüeña",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Igüeña (León)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261943ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261943ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "61983",
+"cur": "EUR",
+"desc": "Presupuesto: 61.983,47 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261944ES",
+"title": "Redacción del Proyecto básico y de ejecución para 12 Viviendas de Protección Oficial (VPO)",
+"buyer": "Ayuntamiento de Casariche",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Casariche (Sevilla)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261944ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261944ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "33470",
+"cur": "EUR",
+"desc": "Presupuesto: 33.470,08 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261945ES",
+"title": "Contrato de servicio para la elaboración del Plan Director de Instalaciones Deportivas de la Comunitat Valenciana 2027-2031",
+"buyer": "Vicepresidencia Segunda y Conselleria de Presidencia",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Valencia",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261945ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261945ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "120000",
+"cur": "EUR",
+"desc": "Presupuesto: 120.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261946ES",
+"title": "Contratación de los trabajos de redacción Modificación Puntual del PGOU, referida al Sistema general Viario 1.3. entre Acceso Sur y Sistema General Parque Urbano P.3.2.2. del PGOU de Algeciras.",
+"buyer": "Consorcio de la Zona Franca de Cádiz",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Algeciras (Cádiz)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261946ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261946ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "55000",
+"cur": "EUR",
+"desc": "Presupuesto: 55.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-COBS2026/041",
+"title": "L’objecte del contracte és la redacció del projecte bàsic i executiu que permeti la licitació de les obres de reforma i adequació de la part de l’edifici de l’Antic Hospital municipal destinada a Museu municipal.",
+"buyer": "Ajuntament de Sant Feliu de Guíxols",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 23:59",
+"place": "Sant Feliu de Guíxols (Girona)",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/9c8cc00f-3bd6-4d4c-a27a-c610ee28c983/300950518",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "131530",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302873763/9AEBECC6B5362501569D2338144D7F9D",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302839691/0BE74FE33F9D3085549DF722053E018B"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71242000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261947ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261947ES",
+"num": "COAVN-20261947ES"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-2026/0021640",
+"title": "Redacció dels Projectes executius de reurbanització de la plaça del Parc Infantil de Roda de Ter, de la plaça de Santa Maria de Sallent, del parc climàtic – parc de Can Bota – plaça del Pou Vedre de Sitges, de la plaça d",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-02-01 14:00",
+"place": "Barcelona",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/3c72a24e-ef56-4d6c-8f81-d9edcf75b128/300958524",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "157438",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302868341/0B9811411359A9CE7430FD15EAC32483",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302868342/64E680671EB174155400EF2898A5E1F6"
+],
+"desc": "Abierto · Servicios · CPV 71240000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261948ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261948ES",
+"num": "COAVN-20261948ES"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-2026/0021644",
+"title": "Redacció del Projecte executiu de reforma de l’edifici de l’ajuntament d’Avinyó i del Projecte executiu de reforma de l’edifici de l’ajuntament de Sant Joan de Vilatorrada, dividit en 2 lots",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-01-18 14:00",
+"place": "Sant Joan de Vilatorrada (Barcelona)",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c76e176c-986c-4ed0-b148-ce70faea4be5/300959497",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "74380",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302872245/504FC9A7E29350C745DA106D816CA244",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302872246/2D3D208CECD7AC2B9CC7ECE7E2683081"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261949ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261949ES",
+"num": "COAVN-20261949ES"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261950ES",
+"title": "Tramitación conjunta Redacción del Proyecto de Demolición, Estudio Técnico, Redacción Proyecto de Ejecución y Ejecución de la obra Centro de Dinamización.",
+"buyer": "Ayuntamiento de Manilva",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Manilva (Málaga)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261950ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261950ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "1450758",
+"cur": "EUR",
+"desc": "Presupuesto: 1.450.758,47 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261955ES",
+"title": "CONCURSO DE PROYECTOS CON INTERVENCIÓN DE JURADO PARA LA CONTRATACIÓN DEL ANTEPROYECTO DE AMPLIACIÓN DE LA CASA CONSISTORIAL DE SANT FRUITÓS DE BAGES",
+"buyer": "Diputación de Barcelona",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Sant Fritos de Bages (Barcelona)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261955ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261955ES",
+"source": "COAVN estatal",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261912ES",
+"title": "Redacción de Proyecto Básico y de Ejecución, Dirección Facultativa completa y Coordinación de Seguridad y Salud en fase de ejecución de las obras de mejora de espacios interiores de la Gerencia de Infraestructuras y Equi",
+"buyer": "Ministerio de Educación, Cultura y Deporte",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Madrid",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261912ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261912ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "139500",
+"cur": "EUR",
+"desc": "Presupuesto: 139.500,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261918ES",
+"title": "El objeto del contrato es la prestación del servicio de asistencia y asesoramiento técnico en materia urbanística al Ayuntamiento de Vinuesa, con el fin de atender las necesidades municipales de carácter técnico relacion",
+"buyer": "Ayuntamiento de Vinuesa",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Vinuesa (Soria)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261918ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261918ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "185123",
+"cur": "EUR",
+"desc": "Presupuesto: 185.123,97 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261920ES",
+"title": "Redacción proyecto, DF y CSS en obra adecuación planta segunda CT RTVE Andalucía Sevilla",
+"buyer": "Compras de la Corporación de Radio y Televisión Española S.A.",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Sevilla",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261920ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261920ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "39777",
+"cur": "EUR",
+"desc": "Presupuesto: 39.777,25 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20261928IN",
+"title": "Andrea Kdolsky Maggie''s Centre",
+"buyer": "Burgenländische Krankenanstalten-Gesellschaft m.b.H.",
+"country": "AUT",
+"pub": "2026-12-04",
+"deadline": "2027-01-13T12:00",
+"place": "Eisenstadt (Austria)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261928IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261928IN",
+"source": "COAVN internacional",
+"proc": "open",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/835767-2026",
+"num": "835767-2026"
+}
+],
+"first_seen": "2026-12-04",
+"title_es": "Centro Maggie's de Andrea Kdolsky",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261937IN",
+"title": "Ideas y servicios de diseño arquitectónico y urbanístico para la construcción de un edificio administrativo con anexos",
+"buyer": "Lietuvos architektų sąjungos Kauno skyrius (PV)",
+"country": "INT",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Kaunas (Lituania)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261937IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261937IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Ideas y servicios de diseño arquitectónico y urbanístico para la construcción de un edificio administrativo con anexos",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261951IN",
+"title": "Concurso de proyectos restringido «Espacios libres públicos en el barrio Segelflieger de Berlín» – Planificación de espacios exteriores",
+"buyer": "WISTA.Plan GmbH, Entwicklungsträger als Treuhänder des Landes Berlin",
+"country": "DEU",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Berlín (Alemania)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261951IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261951IN",
+"source": "COAVN internacional",
+"proc": "seleccion",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Concurso restringido de proyectos «Espacios libres públicos en el barrio Segelflieger de Berlín» – Planificación de espacios exteriores",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261904IN",
+"title": "Dirección de obra para la construcción de la unidad operativa de Boulay-Moselle",
+"buyer": "SDIS DE LA MOSELLE",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Metz (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261904IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261904IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Dirección de obra para la construcción de la unidad operativa de Boulay-Moselle",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261953IN",
+"title": "Concurso de diseño para el desarrollo de una propuesta conceptual de arquitectura y urbanismo para la intervención en la Plaza de los Defensores Croatas en Petrinja Croacia, condado de Sisak-Moslavina",
+"buyer": "GRAD PETRINJA",
+"country": "INT",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Petrinja (Croacia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261953IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261953IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Concurso de diseño para el desarrollo de una propuesta conceptual de arquitectura y urbanismo para la intervención en la Plaza de los Defensores Croatas en Petrinja Croacia, condado de Sisak-Moslavina",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261954IN",
+"title": "Concurso de diseño para la escuela de educación básica y el jardín de infancia de Pikaliiva",
+"buyer": "Tallinna Linnavaraamet",
+"country": "INT",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Pikaliiva (Estonia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261954IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261954IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Concurso de diseño para la escuela de educación básica y la guardería de Pikaliiva",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261925IN",
+"title": "Concurso restringido de dirección de obra, CRFA Charleville-Mézières, Proyecto PHOENIX",
+"buyer": "UGECAM Nord‑Est",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Nancy (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261925IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261925IN",
+"source": "COAVN internacional",
+"proc": "seleccion",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Concurso restringido de dirección de obra, CRFA Charleville-Mézières, Proyecto PHOENIX",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261926IN",
+"title": "Dirección de obra para la reestructuración de la mediateca municipal de Saint-Priest",
+"buyer": "Ville de Saint-Priest",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "Saint-Priest (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261926IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261926IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Dirección de obra para la reestructuración de la mediateca municipal de Saint-Priest",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261952IN",
+"title": "Conversión y finalización de la estación ferroviaria de mercancías de ´i¸kov",
+"buyer": "TRADE CENTRE PRAHA a.s.",
+"country": "INT",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "´i¸kov (Chequia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261952IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261952IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-04",
+"title_es": "Conversión y finalización de la estación ferroviaria de mercancías de Čikov",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20260395G",
+"title": "Realización de dos estudios de tráfico y movilidad en el municipio de Irún (por lotes)",
+"buyer": "Irun Ayuntamiento",
+"country": "ESP",
+"pub": "2026-12-01",
+"deadline": "2026-12-16 14:00",
+"place": "Irun",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260395G",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260395G",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "35537",
+"cur": "EUR",
+"desc": "Presupuesto: 35.537 euros (IVA excluido) · Publicado en: www.euskadi.eus (01/12/2026)",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20260397N",
+"title": "Redacción Proyecto y Dirección Obra de la Restauración y puesta en valor de la Muralla de la Judería Nueva de Estella-Lizarra",
+"buyer": "Estella Ayuntamiento",
+"country": "ESP",
+"pub": "2026-12-02",
+"deadline": "2026-12-17 23:59",
+"place": "Estella",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260397N",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260397N",
+"source": "COAVN Euskadi-Navarra",
+"proc": "abierto",
+"kind": "licitación",
+"value": "42657",
+"cur": "EUR",
+"desc": "Presupuesto: 42.657,72 Euros (IVA excluido) · Publicado en: www.navarra.es (02/12/2026)",
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612021138583EEFBBD6",
+"num": "PLACE-3023_270681X"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-033SV/2025",
+"title": "Redacción del proyecto básico, de ejecución y la dirección facultativa para la construcción de 40 viviendas de protección pública en las parcelas A.10.1.A.a/b/c de la U.E. 10.1 del sector 10 \"Txalon Erreka Este\" de Azkoi",
+"buyer": "Gobierno Vasco-Dirección de Servicios",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-01-15 10:00",
+"place": "Azkoitia",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso676738/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "440000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14072968&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14072970&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71221000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260400G",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260400G",
+"num": "COAVN-20260400G"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20260401N",
+"title": "Contratación de servicios de redacción deproyecto y Dirección de las obras deampliación y reforma del CPEIP Cerro de la Cruz e IESO Bardenas Reales de Cortes",
+"buyer": "Gobierno de Navarra",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "2027-02-01 23:59",
+"place": "Cortes",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260401N",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260401N",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: 167.919,83 Euros (IVA excluido) · Publicado en: www.navarra.es (04/12/2026)",
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20260402A",
+"title": "Contratación de los servicios de arquitecto/a para el desarrollo de los trabajos de asistencia técnica urbanística en los ayuntamientos de Ribera Alta y Valdegovía.",
+"buyer": "Cuadrilla de Añana",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "2027-03-15 09:00",
+"place": "Cuadrilla de Añana",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260402A",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260402A",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "49140",
+"cur": "EUR",
+"desc": "Presupuesto: 49.140 euros (IVA excluido9) · Publicado en: www.euskadi.eus (04/12/2026)",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-Artziniega/2026/ProyectoCasaValle",
+"title": "Redacción del proyecto, control arqueológico y dirección facultativa de las obras para la rehabilitación del edificio Casa de Valle, en Artekale 16 de Artziniega, con destino a viviendas sociales en alquiler.",
+"buyer": "Ayuntamiento de Artziniega-Alcalde",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-31 14:00",
+"place": "Artziniega",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768100/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "174280",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14082042&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14082043&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71242000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260403A",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260403A",
+"num": "COAVN-20260403A"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-2026K1150004",
+"title": "La dirección facultativa de las obras de rehabilitación y mejora del cementerio municipal de Hondarribia",
+"buyer": "Ayuntamiento de Hondarribia-Alcaldía",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-21 12:00",
+"place": "Hondarribia",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768175/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "12000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14081331&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14081332&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71247000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260404G",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260404G",
+"num": "COAVN-20260404G"
+}
+],
+"first_seen": "2026-12-04"
+},
+{
+"num": "COAVN-20260405A",
+"title": "Servicio para la redacción del proyecto técnico, dirección facultativa y coordinación de seguridad y salud de la obra de “Mejora de la accesibilidad en el entorno urbano de Ribabellosa-Fase II",
+"buyer": "Ribera Baja Ayuntamiento",
+"country": "ESP",
+"pub": "2026-12-04",
+"deadline": "2026-12-19 14:00",
+"place": "Ribera Baja",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260405A",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260405A",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "19000",
+"cur": "EUR",
+"desc": "Presupuesto: 19.000 euros (IVA excluido) · Publicado en: www.euskadi.eus (04/12/2026)",
+"first_seen": "2026-12-04"
+},
+{
+"num": "KO-Planerwahl_Schloss_Laufen_Besucherweg_Dachsen",
+"title": "Schloss Laufen am Rheinfall, Dachsen, Instandsetzung Besucherwege (Planerwahlverfahren, selektives Verfahren)",
+"buyer": "Kanton Zürich, Baudirektion, Hochbauamt, Baubereich A",
+"country": "CHE",
+"pub": "2026-12-04",
+"deadline": "2026-12-04",
+"place": "8447 Dachsen",
+"url": "https://konkurado.ch/de/Planerwahl_Schloss_Laufen_Besucherweg_Dachsen",
+"source": "konkurado",
+"proc": "seleccion",
+"desc": "Restricción regional: WTO/GPA · Ein historischer Ort. Ein einzigartiges Naturerlebnis. Zugänglich für alle. Das Schloss Laufen am Rheinfall ist ein einzigartiges Ensemble aus geschichtsträchtiger Architektur, historischem Landschaftsgarten und eindrücklichem Naturschauspiel. Die stetig steigenden Besucherzahlen und die intensive Ganzjahresnutzung stellen das historische Wegnetz vor neue Herausforderungen. Witterungseinflüsse und die anspruchsvolle Topografie haben zudem deutliche Spuren hinterlassen. Die Besucherwege müssen deshalb instandgesetzt und gezielt weiterentwickelt werden – sicher, barrierefrei und mit grösstmöglic",
+"first_seen": "2026-12-04",
+"title_es": "Castillo Laufen am Rheinfall, Dachsen, reparación caminos de acceso (Planerwahlverfahren, procedimiento selectivo)",
+"desc_es": "Restricción regional: WTO/GPA · Un lugar histórico. Una experiencia natural única. Accesible para todos. El Castillo Laufen am Rheinfall es un conjunto único de arquitectura cargada de historia, jardín histórico y espectáculo natural impresionante. El número continuamente creciente de visitantes y el uso intensivo durante todo el año"
+},
+{
+"num": "BOAMP-26-117116",
+"title": "Mission de maitrise d'oeuvre suite concours pour construction d'une cuisine centrale",
+"buyer": "Communauté d'agglomération Gaillac Graulhet",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "dép. 81",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117116",
+"source": "BOAMP",
+"proc": "",
+"desc": "Procédure NC · Cuisine (équipement)",
+"first_seen": "2026-12-04",
+"title_es": "Misión de dirección de obra tras concurso para construcción de una cocina central",
+"desc_es": "Procedimiento NC · Cocina (equipamiento)"
+},
+{
+"num": "BOAMP-26-116815",
+"title": "Concours de maitrise d'oeuvre implantation construction d'un nouveau bâtiment pour la pharmacie et de thérapie cellulaire sur le site du Pôle logistique des Hôpitaux Universitaires de Strasbourg",
+"buyer": "HUS-Etablissement support du GHT 10",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "dép. 67",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116815",
+"source": "BOAMP",
+"proc": "abierto",
+"desc": "Procédure Ouverte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-04",
+"title_es": "Concurso de dirección de obra implantación construcción de un nuevo edificio para la farmacia y terapia celular en la sede del Centro Logístico de los Hospitales Universitarios de Estrasburgo",
+"desc_es": "Procedimiento Abierto · Dirección de obra"
+},
+{
+"num": "BOAMP-26-116956",
+"title": "Concours de Maîtrise d’oeuvre relatif au projet de construction neuve d’un pôle de soins médicaux et de réadaptation (SMR) sur le site d’Heinlex pour le Centre Hospitalier de Saint Nazaire.",
+"buyer": "44 CHU",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "dép. 44",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116956",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Assistance à maîtrise d'ouvrage",
+"first_seen": "2026-12-04",
+"title_es": "Concurso de dirección de obra relativo al proyecto de construcción nueva de un polo de cuidados médicos y readaptación (SMR) en la sede de Heinlex para el Centro Hospitalario de Saint Nazaire",
+"desc_es": "Procedimiento Restringido · Asistencia a dirección de proyecto"
+},
+{
+"num": "BOAMP-26-116843",
+"title": "CONCOURS RESTREINT DE MAITRISE D'OEUVRE EN VUE DE LA RÉHABILITATION, RESTRUCTURATION, ET EXTENSION DE L'USM GEORGES CABAL",
+"buyer": "Centre hospitalier de Boulogne sur mer \nDirection Territoriale des Achats",
+"country": "FRA",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "dép. 62",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116843",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-04",
+"title_es": "CONCURSO RESTRINGIDO DE DIRECCIÓN DE OBRA PARA LA REHABILITACIÓN, REESTRUCTURACIÓN Y EXTENSIÓN DE LA USM GEORGES CABAL",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "PLACE-30-2026",
+"title": "Disseny, desenvolupament, implantació i posada en funcionament d'una nova plataforma web institucional moderna, accessible, escalable, multidioma i orientada a l'usuari, per a la comunicació i difusió de l'activitat cien",
+"buyer": "Fundació Institut Hospital del Mar d'Investigacions Mèdiques",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/6c9622e9-9368-4d4f-9058-e2f9a3945cc5/300960933",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "49500",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302877046/37D8A67ACB659C2EEB6F283542FF45C7",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302877049/084BB007EC28DEA3F866891902CA5F9F"
+],
+"desc": "Abierto simplificado · Servicios · CPV 72413000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-2026/5129",
+"title": "Servei tècnic de coordinació del seguiment arqueològic de les obres municipals amb el Departament de Cultura, les direccions facultatives, els serveis arqueològics i els serveis tècnics municipals, així com de seguiment ",
+"buyer": "Ajuntament de l'Escala",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/a63b0a06-3c1e-43f7-ad91-52ad9cd8c043/300960188",
+"source": "PLACE (CCAA)",
+"proc": "seleccion",
+"kind": "licitación",
+"value": "24000",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302874548/238BCC528DD0201CDD2C5B6512EF11AA",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302874539/156B60AD975706A294F10BB21BA35FAA"
+],
+"desc": "Restringido · Servicios · CPV 71200000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-2026/179-7016",
+"title": "Servei de redacció de l’estratègia industrial compartida (Horitzó 2030) i el Pla d’Acció 2027-2028 de la demarcació de Lleida mitjançant la prestació dels serveis professionals necessaris per realitzar la diagnosi col·la",
+"buyer": "Diputació de Lleida",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/54a83601-c159-471e-ba76-89b3a8d4800c/300947829",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "48742",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302829422/A9F2796384ED69BA0C2630D220F15DDF",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302829423/BCDFFBDB9898450152BAA66046034756"
+],
+"desc": "Abierto · Servicios · CPV 71241000, 79419000, 79411000, 72220000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-P20028501",
+"title": "Servicio de apoyo a la Dirección de las obras de electrificación de varios tramos en renovación y nueva SET Gernika",
+"buyer": "Euskal Trenbide Sarea-Comisión Delegada en Materia de Contratación de ETS",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 12:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768182/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "198000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14080445&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14080447&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71310000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-PcPG/2026/829751",
+"title": "VPG-2026-0091: Dirección de ejecución y coordinación de seguridad y salud para la construcción de un edificio de 21 viviendas de promoción pública (VPP), garajes y trasteros, en las parcelas 1.1, 1.2La y 1.2B del plan pa",
+"buyer": "Sociedade de Vivenda Pública de Galicia, S.A.",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-01-22 14:00",
+"place": "",
+"url": "https://www.contratosdegalicia.gal/licitacion?N=829751",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "90457",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71221000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-2026/0022152",
+"title": "Redacció del pla director de millora i manteniment dels camins municipals a Òdena",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-01-11 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/843e5220-00e8-4f98-8127-fa50bd760b30/300958867",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "66115",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302869730/A36196893D3484C3F223BAEF92A06088",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302869731/904CD47BB7553971C0F2626133C91480"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-1789/2026",
+"title": "L’objecte del contracte és la contractació del servei per a la REDACCIÓ DEL\nPROJECTE BÀSIC I D’EXECUCIÓ, DEL PROJECTE D’ACTIVITAT, LA DIRECCIÓ\nD’OBRA, LA COORDINACIÓ DE SEGURETAT I SALUT, I LA TRAMITACIÓ DE\nLLICÈNCIES I ",
+"buyer": "Consell Comarcal de la Cerdanya",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/427ad8e8-5b2b-402f-a61d-73fd9684f7e4/300958286",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "36040",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302867491/1CAEA12E658C3A519046A558BF9C21D7",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302867503/3649A4BB2EA8F665D5BFCE5506B1DE19"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71247000, 71242000, 71240000, 71317210",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-CONTR 2026 0000357030",
+"title": "DO,DEO y Coord.Seg/Salud durante la ejecución obras edificio CRAO Mengíbar.",
+"buyer": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. Secretaría General Técnica (En Transición)",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-01-04 17:59",
+"place": "",
+"url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040659",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "260558",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71200000, 71300000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-ELANKI001SERV2027",
+"title": "Servicio de seguridad y vigilancia del edificio de Portal de Castilla, 15 en Vitoria-Gasteiz",
+"buyer": "eLankidetza-Agencia Vasca de Cooperación y Solidaridad-Dirección de eLankidetza-Agencia Vasca de Cooperación y Solidaridad",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2026-12-18 15:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768002/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "123966",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14075031&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14075032&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 79710000",
+"first_seen": "2026-12-04"
+},
+{
+"num": "PLACE-EV. EP-BNT-23050/ TA. PT-BNT-23050/ PC.",
+"title": "Contrato servicios asistencia técnica redacción del EP y del PT \"Carril bici en la TV-7211. Reus - P.I.Constantí- P.I.Riuclar - Tarragona\", clave: EP-BNT-23050 y clave: PT-BNT-23050; del PC \"Carril bici en la TV-7211. P.",
+"buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-03",
+"deadline": "2027-01-12 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b7fef78f-466f-4702-a808-30405eb32fdf/300958597",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "421875",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302868482/A2A47613D870F2E917FF9EDEBBD58409",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302868495/E713BF2C17452B357413500835EB56C3"
+],
+"desc": "Abierto · Servicios · CPV 71242000, 71311000",
+"first_seen": "2026-12-04"
 }
 ]
