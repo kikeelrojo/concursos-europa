@@ -51970,5 +51970,35 @@
 ],
 "desc": "Abierto · Servicios · CPV 71242000, 71311000",
 "first_seen": "2026-12-04"
+},
+{
+"num": "PL-2027_evolo_skyscraper_competition",
+"title": "2027 eVolo Skyscraper Competition",
+"buyer": "",
+"country": "POL",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "",
+"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/2027_evolo_skyscraper_competition",
+"source": "architektura.info",
+"proc": "",
+"desc": "",
+"first_seen": "2026-12-04",
+"title_es": "Competencia eVolo Skyscraper 2027"
+},
+{
+"num": "PL-konkurs_na_koncepcje_adaptacji_i_rozbudowy_budynku",
+"title": "Konkurs na koncepcję adaptacji i rozbudowy budynku szkoły na centrum multimedialno-biblioteczne MEDIATEKA przy ul. Tadeusza Kościuszki w Ostródzie",
+"buyer": "",
+"country": "POL",
+"pub": "2026-12-04",
+"deadline": "",
+"place": "",
+"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/konkurs_na_koncepcje_adaptacji_i_rozbudowy_budynku_szkoly_na_centrum_multimedialno_biblioteczne_mediateka_przy_ul_tadeusza_kosciuszki_w_ostrodzie",
+"source": "architektura.info",
+"proc": "",
+"desc": "",
+"first_seen": "2026-12-04",
+"title_es": "Concurso de concepto para adaptación y ampliación del edificio escolar en centro multimedia-bibliotecario MEDIATEKA en calle Tadeusza Kościuszki en Ostróda"
 }
 ]
