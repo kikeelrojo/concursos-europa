@@ -46085,12 +46085,23 @@
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260388G",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260388G",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "36371",
 "cur": "EUR",
 "desc": "Presupuesto: 36.371,16 euros (IVA excluido) · Publicado en: www.euskadi.eus (26/11/2026)",
-"first_seen": "2026-11-26"
+"first_seen": "2026-11-26",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14057225&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14057226&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766829/es_doc/index.html",
+"num": "PLACE-2026K1150025"
+}
+]
 },
 {
 "num": "COAVN-20260389B",
@@ -46121,12 +46132,23 @@
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260390B",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260390B",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "83000",
 "cur": "EUR",
 "desc": "Presupuesto: 83.000 euros (IVA excluido) · Publicado en: www.euskadi.eus (26/11/2026)",
-"first_seen": "2026-11-26"
+"first_seen": "2026-11-26",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14043452&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14043454&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766852/es_doc/index.html",
+"num": "PLACE-2576/2026"
+}
+]
 },
 {
 "num": "COAVN-20260391N",
