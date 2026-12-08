@@ -2701,7 +2701,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/dokken-soer/vinner-kaaret-paa-dokken/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Vinner kåret på Dokken",
+"desc": "Vinner kåret på Dokken Bjørbekk & Lindheim, med Vill arkitektur, Spacescape og House of Telle vinner på Dokken.",
 "first_seen": "2026-09-12",
 "title_es": "Dokken Sur",
 "desc_es": "Concurso de planificación y diseño para espacio público y paisaje en Dokken Sør"
@@ -50550,7 +50550,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/sild-maritimt-museum/lyser-snartt-ut-museumskonkurranse-i-haugesund/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Lyser ut museumskonkurranse i Haugesund Om kort tid lyser Haugalandmuseet ut en arkitektkonkurranse for det planlagte havmuseet på Bakarøy i Haugesund.",
+"desc": "Lyser ut museumskonkurranse i Haugesund",
 "first_seen": "2026-12-03",
 "title_es": "Museo marítimo Sild",
 "desc_es": "Convoca concurso de museos en Haugesund. En breve, el Haugalandmuseet convoca un concurso de arquitectura para el museo marítimo proyectado en Bakarøy en Haugesund."
@@ -52247,5 +52247,21 @@
 "first_seen": "2026-12-08",
 "title_es": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso de realización no abierto a nivel UE con procedimiento de solicitud previo para obtener conceptos de anteproyecto para la construcción nueva del puente Karolinenbrücke sobre el Salzach en la ciudad de Salzburgo",
 "desc_es": "Concurso de realización no abierto a nivel UE con procedimiento de solicitud previo y posterior procedimiento de negociación para la adjudicación de servicios de consultoría de ingeniería y arquitectura como servicios de planificación general para obtener conceptos de anteproyecto para la construcción nueva del puente Karolinenbrücke sobre el Salzach en la ciudad de Salzburgo"
+},
+{
+"num": "BOAMP-26-118098",
+"title": "255701 - CONCOURS DE MAITRISE D'OEUVRE EXTENSION DE 4 CLASSES ET RENOVATION DU GROUPE SCOLAIRE LOUIS PASTEUR A BONDY",
+"buyer": "Mairie de Bondy",
+"country": "FRA",
+"pub": "2026-12-08",
+"deadline": "",
+"place": "dép. 93",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118098",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Etude",
+"first_seen": "2026-12-08",
+"title_es": "255701 - CONCURSO DE DIRECCIÓN DE OBRA EXTENSIÓN DE 4 AULAS Y RENOVACIÓN DE LA ESCUELA LOUIS PASTEUR EN BONDY",
+"desc_es": "Concours restreint · Estudio"
 }
 ]
