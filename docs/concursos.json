@@ -17814,7 +17814,7 @@
 "title": "Projektwettbewerb Schulanlage Felsberg (Projektwettbewerb, selektives Verfahren)",
 "buyer": "Gemeinde Felsberg (Fanzun AG)",
 "country": "CHE",
-"pub": "2026-10-06",
+"pub": "2026-12-08",
 "deadline": "2026-11-10",
 "place": "7012 Felsberg",
 "url": "https://konkurado.ch/de/projektwettbewerb-schulanlage-felsberg",
@@ -20239,6 +20239,11 @@
 "source": "TED",
 "url": "https://ted.europa.eu/es/notice/-/detail/697415-2026",
 "num": "697415-2026"
+},
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/853016-2026",
+"num": "853016-2026"
 }
 ],
 "first_seen": "2026-10-09",
@@ -52185,5 +52190,62 @@
 "desc": "",
 "first_seen": "2026-12-07",
 "title_es": "Schrödinger's Room - Edición #3"
+},
+{
+"num": "851429-2026",
+"title": "Alemania – Servicios de arquitectura para edificios – 2241_WB Neubau FB Chemie RPTU",
+"buyer": "Land Rheinland-Pfalz, vertreten durch den Landesbetrieb Liegenschafts- und Baubetreuung Rheinland-Pfalz (LBB), Niederlassung Kaiserslautern",
+"country": "DEU",
+"pub": "2026-12-08",
+"deadline": "2026-12-14T23:59",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Gegenstand des Wettbewerbs ist die Planung des Neubaus für den Fachbereich Chemie der RPTU am Standort Kaiserslautern einschließlich der zugehörigen Freianlagen auf dem Baufeld \"Chemie-Plateau\" im südöstlichen Bereich des Campus. Das Planungsgebiet umfasst eine Fläche von ca. 30.000 m². Auf Grund der komplexen Aufgabenstellung hat sich die Ausloberin für die Vergabe der Planungsleistungen in einem zweistufigen Wettbewerbs- und Vergabeverfahren entschieden. Der Wettbewerb bildet die 1. Stufe des Verfahrens. In der 2. Stufe sollen die Generalplanerleistungen im Wege eines Verhandlungsverfahrens nach § 17 VgV an einen der Preisträger vergeben werden. - Vorgesehen ist ein zweistufiges Verfahren. Der Wettbewerb (1. Stufe) wird als nicht offener hochbaulicher und freiraumplanerischer Realisierungswettbewerb nach RPW 2013 mit einem vorgeschalteten EU-weiten Teilnahmewettbewerb ausgelobt. Das anschließende Vergabeverfahren (2. Stufe) wird als Verhandlungsverfahren ohne Teilnahmewettbewerb gemäß § 14 Abs. 4 Nr. 8 VgV i. V. m. §§ 17,80 VgV mit allen Preisträgern des Wettbewerbs als eine Generalplanervergabe durchgeführt. - 1. Stufe - Wettbewerbsphase: 20 Teilnehmer - 2. Stufe - Vergabephase: alle Preisträger (vorgesehen: 5 Preise), Anerkennungen berechtigen nicht zur Teilnahme an der 2. Stufe. - Der Wettbewerb wird als Realisierungswettbewerb durchgeführt. Die Vergabe eines Planungsauf-trags (Generalplanerleistungen) wird zugesagt. - Die Durchführung der 1. Stufe (Wettbewerbsphase) erf",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/851429-2026",
+"source": "TED",
+"first_seen": "2026-12-08",
+"title_es": "Alemania – Servicios de arquitectura para edificios – 2241_WB Neubau FB Chemie RPTU",
+"desc_es": "El objeto del concurso es la planificación de la construcción nueva para la Facultad de Química de la RPTU en la ubicación de Kaiserslautern, incluyendo las áreas libres asociadas en el terreno de construcción «Chemie-Plateau» en el área sureste del campus. El área de planificación comprende una superficie de aproximadamente 30.000 m². Debido a la complejidad de la tarea, los convocantes han"
+},
+{
+"num": "853077-2026",
+"title": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – ASO Rogatsboden, Neubau, Generalplanerleistungen",
+"buyer": "Schulgemeinde Rogatsboden",
+"country": "AUT",
+"pub": "2026-12-08",
+"deadline": "2027-01-19T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "open",
+"desc": "Neubau einer Sonderschule mit sieben Klassen in Purgstall-Rogatsboden (A) mit maximalen Errichtungskosten EUR 5,5 Mio zzgl USt",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/853077-2026",
+"source": "TED",
+"first_seen": "2026-12-08",
+"title_es": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – ASO Rogatsboden, Neubau, Generalplanerleistungen",
+"desc_es": "Construcción nueva de una escuela especial con siete clases en Purgstall-Rogatsboden (A) con costos máximos de construcción EUR 5,5 millones más IVA"
+},
+{
+"num": "853453-2026",
+"title": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – EU-weiter, nicht offener Realisierungswettbewerb mit vorgeschaltetem Bewerbungsverfahren zur Erlangung von Vorentwurfskonzepten für den Neubau der Karolinenbrücke über die Salzach in Salzburg Stadt",
+"buyer": "Amt der Salzburger Landesregierung",
+"country": "AUT",
+"pub": "2026-12-08",
+"deadline": "2027-01-14T23:59",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "EU-weiter, nicht offener Realisierungswettbewerb mit vorgeschaltetem Bewerbungsverfahren und anschließendem Verhandlungsverfahren über die Vergabe von Ingenieurkonsulenten- und Architektenleistungen als Generalplanerleistungen zur Erlangung von Vorentwurfskonzepten für den Neubau der Karolinenbrücke über die Salzach in Salzburg Stadt",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/853453-2026",
+"source": "TED",
+"first_seen": "2026-12-08",
+"title_es": "Austria – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso de realización no abierto a nivel UE con procedimiento de solicitud previo para obtener conceptos de anteproyecto para la construcción nueva del puente Karolinenbrücke sobre el Salzach en la ciudad de Salzburgo",
+"desc_es": "Concurso de realización no abierto a nivel UE con procedimiento de solicitud previo y posterior procedimiento de negociación para la adjudicación de servicios de consultoría de ingeniería y arquitectura como servicios de planificación general para obtener conceptos de anteproyecto para la construcción nueva del puente Karolinenbrücke sobre el Salzach en la ciudad de Salzburgo"
 }
 ]
