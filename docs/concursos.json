@@ -2599,13 +2599,13 @@
 "title": "Kultaranta-paviljonki (kutsukilpailu)",
 "buyer": "",
 "country": "FIN",
-"pub": "",
+"pub": "2026-01-18",
 "deadline": "",
 "place": "",
 "url": "https://www.safa.fi/kilpailu/kultaranta-paviljonki/",
 "source": "safa.fi",
 "proc": "seleccion",
-"desc": "próximo",
+"desc": "en curso",
 "first_seen": "2026-09-12",
 "title_es": "Pabellón Kultaranta (concurso por invitación)",
 "desc_es": "próximo"
@@ -2701,7 +2701,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/dokken-soer/vinner-kaaret-paa-dokken/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Vinner kåret på Dokken Bjørbekk & Lindheim, med Vill arkitektur, Spacescape og House of Telle vinner på Dokken.",
+"desc": "Vinner kåret på Dokken",
 "first_seen": "2026-09-12",
 "title_es": "Dokken Sur",
 "desc_es": "Concurso de planificación y diseño para espacio público y paisaje en Dokken Sør"
@@ -10499,7 +10499,7 @@
 "title": "Liedon keskusta (yleinen kilpailu)",
 "buyer": "",
 "country": "FIN",
-"pub": "",
+"pub": "2026-03-31",
 "deadline": "",
 "place": "",
 "url": "https://www.safa.fi/kilpailu/liedon-keskusta/",
@@ -50550,7 +50550,7 @@
 "url": "https://arkitektforbundet.no/konkurranser/paagaaende-konkurranser/sild-maritimt-museum/lyser-snartt-ut-museumskonkurranse-i-haugesund/",
 "source": "arkitektforbundet.no",
 "proc": "",
-"desc": "Lyser ut museumskonkurranse i Haugesund",
+"desc": "Lyser ut museumskonkurranse i Haugesund Om kort tid lyser Haugalandmuseet ut en arkitektkonkurranse for det planlagte havmuseet på Bakarøy i Haugesund.",
 "first_seen": "2026-12-03",
 "title_es": "Museo marítimo Sild",
 "desc_es": "Convoca concurso de museos en Haugesund. En breve, el Haugalandmuseet convoca un concurso de arquitectura para el museo marítimo proyectado en Bakarøy en Haugesund."
@@ -52320,5 +52320,62 @@
 "first_seen": "2026-12-09",
 "title_es": "Finlandia – Trabajos de construcción – Concurso de idea e implementación Hanasaari",
 "desc_es": "La Ciudad organiza un concurso de idea e implementación (en lo sucesivo, \"el Concurso\") para encontrar un socio para el desarrollo e implementación del área de Hanasaari. En el Concurso, el área de Hanasaari se divide en las siguientes subáreas: 1) Área de Inicio 2) Área de la Central Eléctrica y 3) Áreas Opcionales, que serán entregadas"
+},
+{
+"num": "KO-erweiterungsbau-agilas",
+"title": "Erweiterungsbau agilas (Projektstudie, selektives Verfahren)",
+"buyer": "Stiftung Rosa Neuenschwander",
+"country": "CHE",
+"pub": "2026-12-09",
+"deadline": "2027-01-22",
+"place": "3065 Bolligen",
+"url": "https://konkurado.ch/de/erweiterungsbau-agilas",
+"source": "konkurado",
+"proc": "seleccion",
+"desc": "Restricción regional: WTO/GPA · agilas begleitet Jugendliche und junge Erwachsene auf ihrem Weg in die Arbeitswelt und in ein selbstbestimmtes gesellschaftliches Leben. Mit den Angeboten in den Bereichen Ausbildung, Wohnen und Integration werden sie gestärkt, ihre Fähigkeiten zu entfalten, Verantwortung zu übernehmen und ihre Zukunft eigenständig zu gestalten. Der Standort Kistlerstrasse 63 soll mit einem Neubau für Schule, Wäscherei und Wohnen erweitert werden. Ort",
+"first_seen": "2026-12-09",
+"title_es": "Edificio de ampliación agilas (Estudio de proyecto, procedimiento selectivo)",
+"desc_es": "Restricción regional: OMC/APPG · agilas acompaña a jóvenes y adultos jóvenes en su camino hacia el mundo laboral y una vida social autónoma. Con sus ofertas en los ámbitos de formación, vivienda e integración, los fortalece para desarrollar sus capacidades, asumir responsabilidades y construir su futuro de forma independiente"
+},
+{
+"num": "PA-34690",
+"title": "TAC! Festival 2027: architetture effimere per due città spagnole",
+"buyer": "",
+"country": "INT",
+"pub": "2026-12-09",
+"deadline": "2027-02-02",
+"place": "",
+"url": "https://www.professionearchitetto.it/concorsi/notizie/34690/tac-festival-2027-architetture-effimere-per-due-citta-spagnole",
+"source": "professionearchitetto.it",
+"proc": "",
+"kind": "concurso",
+"desc": "concorso di idee · Concorso di idee + realizzazione per architetti under 45 · Montepremi: 40.000 euro · Consegna entro il 2 febbraio 2027 · Concorso di idee + realizzazione per architetti under 45 · Montepremi: 40.000 euro",
+"first_seen": "2026-12-09",
+"title_es": "TAC! Festival 2027: arquitecturas efímeras para dos ciudades españolas",
+"desc_es": "Concurso de ideas · Concurso de ideas + realización para arquitectos menores de 45 años · Premio: 40.000 euros · Entrega antes del 2 de febrero de 2027 · Concurso de ideas + realización para arquitectos menores de 45 años · Premio: 40.000 euros"
+},
+{
+"num": "BOAMP-26-118290",
+"title": "CONCOURS RESTREINT DE MAITIRSE D'OEUVRE RELATIVE A LA CONSTRUCTION D'UNE ECOLE DE 6 SALLES DE CLASSES ET DE 6 LOGEMENTS ENSEIGNANTS A KASSABA INI ( COMMUNE DE GRAND-SANTI)",
+"buyer": "COMMUNE DE GRAND SANTI",
+"country": "FRA",
+"pub": "2026-12-09",
+"deadline": "2027-01-11T13:00",
+"place": "dép. 973",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118290",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Etude",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/856689-2026",
+"num": "856689-2026"
+}
+],
+"first_seen": "2026-12-09",
+"title_es": "concours restreint de maitrise d'oeuvre relativa a la construcción de una escuela de 6 aulas y 6 viviendas para docentes en Kassaba Ini (municipio de Grand-Santi)",
+"desc_es": "Procedimiento restringido · Estudio"
 }
 ]
