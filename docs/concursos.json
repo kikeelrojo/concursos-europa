@@ -50110,8 +50110,14 @@
 "source": "BOAMP",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116761",
 "num": "BOAMP-26-116761"
+},
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261929IN",
+"num": "COAVN-20261929IN"
 }
-]
+],
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261929IN"
 },
 {
 "num": "836879-2026",
@@ -53396,7 +53402,7 @@
 {
 "num": "KO-concours-realisation-dequipements-et-despaces-publics-sur-le",
 "title": "Concours réalisation d'équipements et d'espaces publics sur le site Corzon, Meyrin /  Conformité SIA / B26-085 (Projektwettbewerb, selektives Verfahren)",
-"buyer": "Ville de Meyrin | Service de l’urbanisme | Travaux publics et Energie",
+"buyer": "Ville de Meyrin | Service de l’urbanisme | Travaux publics et Energie, Commune de Meyrin",
 "country": "CHE",
 "pub": "2026-12-10",
 "deadline": "2027-01-28",
@@ -53968,5 +53974,102 @@
 ],
 "desc": "Abierto · Servicios · CPV 71250000",
 "first_seen": "2026-12-10"
+},
+{
+"num": "863432-2026",
+"title": "Luxemburgo – Servicios de diseño arquitectónico – Aménagement du centre de Saeul – Concours d’architecture restreint à un degrés.",
+"buyer": "Administration communale de Saeul",
+"country": "LUX",
+"pub": "2026-12-11",
+"deadline": "2027-01-15T10:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "La Commune de Saeul organise un concours de projets portant sur la revalorisation et le réaménagement du centre de la localité de Saeul. Le concours vise à développer une proposition architecturale et urbanistique cohérente intégrant notamment la démolition de deux bâtiments existants, la réalisation de nouvelles constructions destinées à accueillir des logements, une brasserie et des activités tertiaires ou de services, ainsi que le réaménagement des espaces publics et des connexions piétonnes. Une attention particulière sera portée à l'intégration des nouvelles constructions dans le tissu villageois, à la qualité des espaces publics, à la mobilité et à la mise en valeur du patrimoine bâti, notamment aux abords de l'église.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/863432-2026",
+"source": "TED",
+"first_seen": "2026-12-11",
+"title_es": "Luxemburgo – Servicios de diseño arquitectónico – Aménagement du centre de Saeul – concours restreint de un grado.",
+"desc_es": "La Commune de Saeul organiza un concurso de proyectos sobre la revalorización y reacondicionar del centro de la localidad de Saeul. El concurso tiene como objetivo desarrollar una propuesta arquitectónica y urbanística coherente integrando en particular la demolición de dos edificios existentes, la realización de nuevas construcciones destinadas a acoger"
+},
+{
+"num": "863863-2026",
+"title": "Francia – Servicios de arquitectura y servicios conexos – Maîtrise d'oeuvre pour la Rénovation et l'Extension du groupe scolaire Françoise Dolto",
+"buyer": "Mairie de Chevry",
+"country": "FRA",
+"pub": "2026-12-11",
+"deadline": "2027-01-22T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "La consultation ne fait pas l'objet d'une décomposition en lots. Les prestations donneront lieu à un marché unique. Le présent marché ne fait pas non plus l'objet d'un fractionnement en tranches ou bons de commande. La consultation s'adresse à un maître d'oeuvre ou une équipe de Maîtrise d'oeuvre disposant de compétences en matière de : Architecte, Economie de la construction, Structure, Fluides y compris thermiques, Acoustique, VRD, Paysagiste concepteur ou équivalent, OPC (si l'OPC est géré par un co-traitant du groupement qui assure une autre compétence, l'OPC désigné pour ce dossier devra être indépendant de toutes autres missions de conception et de DET). Montant estimatif des travaux : 3 800 000 euros HT (valeur Décembre 2026). Planning prévisionnel : Démarrage des études : Début Octobre 2027. Démarrage prévisionnel des travaux : Octobre 2028.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/863863-2026",
+"source": "TED",
+"first_seen": "2026-12-11",
+"title_es": "Francia – Servicios de arquitectura y servicios conexos – Dirección de obra para la Renovación y Extensión del grupo escolar Françoise Dolto",
+"desc_es": "La consulta no se desglosa en lotes. Los servicios darán lugar a un único contrato. Este contrato tampoco se divide en tramos o bonos de pedido. La consulta se dirige a un director de obra o equipo de Dirección de obra que dispongan de competencias en: Arquitecto,"
+},
+{
+"num": "862352-2026",
+"title": "Francia – Servicios de arquitectura y servicios conexos – Concours restreint de maîtrise d'œuvre sur esquisse (ESQ), en vue du regroupement du site adulte du CRFA de Charleville‑Mézières et du site enfant du CRFME de Warnécourt sur le seul site du CRFA, pour les activités sanitaires.",
+"buyer": "Ugecam Nord Est",
+"country": "FRA",
+"pub": "2026-12-11",
+"deadline": "2027-01-08T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Concours restreint de maîtrise d'œuvre sur esquisse (ESQ), en vue du regroupement du site adulte du CRFA de Charleville‑Mézières et du site enfant du CRFME de Warnécourt sur le seul site du CRFA, pour les activités sanitaires. L'opération comprend la construction neuve (balnéothérapie, extension de 20 chambres adultes, pôle enfants HC/HDJ), la restructuration partielle des bâtiments existants (plateau technique, balnéothérapie actuelle) en site occupé et par phases, et l'amélioration de la performance énergétique. Le maître d'ouvrage est assisté d'un AMO. Le concours se déroule en deux phases : phase candidatures et phase projet. Le concours sera suivi d'une procédure négociée sans publicité ni mise en concurrence préalables (art. R.2122‑6 du CCP) avec le lauréat ou l'un des lauréats. Le montant de la part de l’enveloppe financière prévisionnelle affectée aux travaux par le maître d’ouvrage est fixé à 8 370 541 € HT, tous volets confondus. Un avis JOUE initial référencé 829062-2026 et un avis rectificatif référencé 837933-2026 sont publiés en parallèle de l'avis de publicité au BOAMP.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/862352-2026",
+"source": "TED",
+"first_seen": "2026-12-11",
+"title_es": "Francia – Servicios de arquitectura y servicios conexos – concours restreint de dirección de obra en esquicio (ESQ), para la agrupación de la sede de adultos del CRFA de Charleville‑Mézières y de la sede infantil del CRFME de Warnécourt en el único sitio del CRFA, para actividades sanitarias.",
+"desc_es": "concours restreint de dirección de obra en esquicio (ESQ), para la agrupación de la sede de adultos del CRFA de Charleville‑Mézières y de la sede infantil del CRFME de Warnécourt en el único sitio del CRFA, para actividades sanitarias. La operación incluye construcción nueva (balneoterpia, extensión de 20 habitaciones de adultos, polo infantil HC/HDJ), la rest"
+},
+{
+"num": "BOAMP-26-119439",
+"title": "Concours restreint de maîtrise d'œuvre pour la construction d'une cuisine centrale à Hautvillers Ouville (80)",
+"buyer": "Communauté de Communes Ponthieu Marquenterre",
+"country": "FRA",
+"pub": "2026-12-11",
+"deadline": "2027-01-11T12:00",
+"place": "dép. 80",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119439",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"kind": "licitación con concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/862786-2026",
+"num": "862786-2026"
+}
+],
+"first_seen": "2026-12-11",
+"title_es": "concours restreint de dirección de obra para la construcción de una cocina central en Hautvillers Ouville (80)",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-119207",
+"title": "Concours de maîtrise d'oeuvre",
+"buyer": "UG 09",
+"country": "FRA",
+"pub": "2026-12-11",
+"deadline": "",
+"place": "dép. 54",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119207",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-11",
+"title_es": "Concurso de dirección de obra",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
 }
 ]
