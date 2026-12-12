@@ -54845,5 +54845,53 @@
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71000000, 71317200, 71247000",
 "first_seen": "2026-12-11"
+},
+{
+"num": "BOAMP-26-119787",
+"title": "Concours de Maitrise d'oeuvre pour la construction d'un village de la famille à la Ramée Sainte-Rose",
+"buyer": "Société d'Economie Mixte d'Aménagement des Antilles Guyane",
+"country": "FRA",
+"pub": "2026-12-12",
+"deadline": "",
+"place": "dép. 971",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119787",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-12",
+"title_es": "Concurso de Dirección de obra para la construcción de un village de la famille en Ramée Sainte-Rose",
+"desc_es": "Procedimiento restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-119621",
+"title": "MARCHE PUBLIC RELATIF A UN CONCOURS DE MAÎTRISE D’OEUVRE DANS LE CADRE DE LA CONSTRUCTION D’UN CENTRE MULTI-ACCUEIL (CMA) DU QUARTIER DES PRESIDENTS.",
+"buyer": "Ville de Maubeuge",
+"country": "FRA",
+"pub": "2026-12-12",
+"deadline": "",
+"place": "dép. 59",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119621",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-12",
+"title_es": "Contrato público relativo a un concurso de dirección de obra en el marco de la construcción de un centro multiusos (CMA) del barrio des Présidents",
+"desc_es": "Procedimiento restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-119706",
+"title": "Concours de Maîtrise d'Oeuvre pour la reconstruction de l'EHPAD \"Henri Panetier\" de 80 lits à Nieul le Dolent (85).",
+"buyer": "CCAS - EHPAD Résidence Henri Panetier",
+"country": "FRA",
+"pub": "2026-12-12",
+"deadline": "",
+"place": "dép. 85",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119706",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Prestations de services",
+"first_seen": "2026-12-12",
+"title_es": "Concurso de Dirección de obra para la reconstrucción del EHPAD \"Henri Panetier\" de 80 camas en Nieul le Dolent (85)",
+"desc_es": "Procedimiento restringido · Prestaciones de servicios"
 }
 ]
