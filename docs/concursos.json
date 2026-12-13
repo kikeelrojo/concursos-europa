@@ -47424,8 +47424,8 @@
 "title": "Contrato de servicios de asistencia técnica para redacción de proyecto, Dirección facultativa, Coordinación de seguridad y salud obra P Mayor 4 y P Valencia 5-6 Casa Cesarina de Picanya (Valencia)",
 "buyer": "Junta de Gobierno del Ayuntamiento de Picanya",
 "country": "ESP",
-"pub": "2026-12-11",
-"deadline": "2026-12-24 23:59",
+"pub": "2026-12-13",
+"deadline": "2026-12-28 23:59",
 "place": "Valencia/València",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XaWmoS%2BM1rCKeVWTb9Scog%3D%3D",
 "source": "PLACE",
@@ -47439,7 +47439,7 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TD9zbL6vh2eyQzhbfHSr98mOssAGsctS0QJ6dQQx3w/h5jPdVmRmmIEeCI8X0RZypXLcsCO9/g21NNe3cwJQqMqr%2BN8VL6jinNN9T4i83cwZyAJWGsSt0OzTSTyw9JAs",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RJKzuxbDKCqR%2BPjJYEAUiMF2S59aCFhnvfrFrc9%2Ba3Mizbbf/2OmLhcupIuTk%2BxBFJcH4nUQV4yxefoBm8zdZkHGhIiluL289lQgwKL428WHAj0WEJrB5sP7amrh2jBD"
 ],
-"desc": "Abierto · Servicios · CPV 71000000, 71356100, 71356200, 71540000",
+"desc": "Abierto · Servicios · CPV 71000000, 71356100, 71356200, 71317200",
 "first_seen": "2026-11-26"
 },
 {
@@ -54967,5 +54967,47 @@
 "first_seen": "2026-12-12",
 "title_es": "Concurso de Dirección de obra para la reconstrucción del EHPAD \"Henri Panetier\" de 80 camas en Nieul le Dolent (85)",
 "desc_es": "Procedimiento restringido · Prestaciones de servicios"
+},
+{
+"num": "BOAMP-26-120191",
+"title": "Concours d'architecture - Pour la préservation du vivant en Charente, construction d'un laboratoire éco-responsable",
+"buyer": "Conseil Départemental de la Charente",
+"country": "FRA",
+"pub": "2026-12-13",
+"deadline": "",
+"place": "dép. 16",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120191",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Etude",
+"first_seen": "2026-12-13",
+"title_es": "Concurso de arquitectura - Para la preservación de la vida en Charente, construcción de un laboratorio eco-responsable",
+"desc_es": "Concours restreint · Estudio"
+},
+{
+"num": "PLACE-SERV0926.13298/2026",
+"title": "Servicio para la modificación puntual del Plan General de Ordenación Urbana en el ámbito del Plan especial del Conjunto Histórico de Zamora.",
+"buyer": "Junta de Gobierno del Ayuntamiento de Zamora",
+"country": "ESP",
+"pub": "2026-12-13",
+"deadline": "2027-01-11 23:59",
+"place": "Zamora",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f5HqNiXz%2FdYzjChw4z%2FXvw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "410000",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z14wO%2BbcMSOHphBL3BQ72As4Q/IW1CttZzcP7gUV2l4sHDbrWeHB5FXdi3HRxYR/WLZWWdjP5Q3qPs0yCgE/ObyY0XaxB1avnIxlvmHAzVtJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=z3SQY6CD9NlovCDkpJAAG//cP7bGPHfGpx4j9WU2EWDXHO9d7yvz6Aagp0U6WgDCEUZiDNGFLlwUUgfz3LmSYdw8l/tFLaHHXN5OCL4Xo8CHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=JeizUZ/X2ttrz1Vl8iw8ZHUzfn9sIw1d6U/aPhB62/yOwFzAxR1Yiag662b3k7nT7%2BB/1YTM5Wp2klEq69H7VJ5abkexyMNHo99eC9LwCKoC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=u0iSu/9Wo9GIscCDz8LrxSCW4hHKEEn7XtbdEu1lvRtMfoUUraqo9ENqvLlFQZKCLHjv2M%2BnhzBxXb8esNhyGa/mdAap%2BrVciSDHl3/zwTtt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A6hX3cb/5EReMPLmr01YCtEFdQVmoQcZDNDIjVl/2zOxbBy1MvYxxCJBzeSkigZCQAr2QQ1P6Jm5plkxwm8bHg8nu6RCB0MMPhTpe/PxZTTVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bLTEc5GcDZeoXflMfAveLKAGLgn0uQow/tOzZKP%2BaaIqak%2BRdEG%2BOrFh3tbdAYlfrxMruZpCkq1oRi7vLPTk38CZxdFeXAzb3zEsn3bVGOaHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bstvMGYrZsKtIRXp5%2BNbOAHR9kmhxmSAQVhq/m/nbUbzMvbPr9lpdeB8w7aeppXwYqj0V7WJR5Q9LfBqQIyQMhWBav/XuhLCM5OSgtDrwBgC1/zDIE0Kw/PWNnLS0Z0z"
+],
+"desc": "Abierto · Servicios · CPV 71400000",
+"first_seen": "2026-12-13"
 }
 ]
