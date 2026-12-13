@@ -50956,17 +50956,36 @@
 "buyer": "Ayuntamiento de Cofrentes",
 "country": "ESP",
 "pub": "2026-12-04",
-"deadline": "",
+"deadline": "2026-12-29 08:00",
 "place": "Cofrentes (Valencia)",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261922ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261922ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "214000",
 "cur": "EUR",
 "desc": "Presupuesto: 214.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
-"first_seen": "2026-12-04"
+"first_seen": "2026-12-04",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8RrcM1FxpGvOR4Q4lBRqiEXC1MGCX1xf9IjM/eq4jiEeNuXlK14akWTm4yRRuiLZU%2BC0Svtbs65pjG4OkETaNmvFKwEuUODLtYJGYsXbERGCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Epa/4KRwu7RCqFmDrqHDr1S41QpFV2n0knyHAXEQc7KzbkALVu5o1a%2B8H4jpJW/i7ULipx8Szui4AERRql4mFeeQma/nXHL/V4s6RImYkd8ZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2oQBvgDmthcTHGj6hBgYd9nlDSWf238eMTLLkYzuv62%2BcVeBIShoBrVP7qt2kZirt09yonvXMmI5Ht0Dg9WQU2/bcrlfOIZPg2wniqNJf3XDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kF1PcA6hES%2BtyG5v/w5a3NsLEKd0cN/PcvpYx3LiBKi5bVYYVtpKyuOm7QPxd3RLAtsIuoJrCbsfqs5WyTVf1/vgHqa/l30cZlcWUVn0Z7bDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ap9SKqM6eXPdjicl/DzZ34giVWXFyqXHXvqTiQQEZh%2BQVAyiUQUDljSWOmE/0pHXxD/6Qhq56kCjEWaanGdnE0mguCGwXhHI9WL/z8D0HSMC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6lqe4OIZJ2Ao46bJM/qVQ4Pwz1i35KhQZiovvlKLciCrsKGjKU8KfWMDBkhSxJWGYF2Rt1bZx98WChc7A4GbEV3Ik2rGkSlq8PYzdNcZDNKB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kKD64DFjeaALV6IAqBtTFp9JgWYnVw/9dgULPbuwhip9Sij29/R8YvuAjS5PstHQKMcYBfg7UDpwNWo5inXCOgqoeyWVgah4sLyAGcevzR5t/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Et7nCoDTJqE2%2BHJz5hzcGyjnbpD2cmiWloW5I9ukhtCskV77MEdU%2BmV51mB4rSEwR8eM51OO02pEBeWsL8pBs9yVu/Sc8Zf0Rtei75CvvqHfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pM51GjnI7hd1X7%2BI9d8mvAVdoG6BotnkOFzMmI4OyhOGws5XRUkuONJNRfT9w0IqaefMcsv8DCnsnRBIeOOg3qQEMnhI6NWQ6XMm6bfOPvEZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UX208UPCd54/M4YhohLgEEiTjasuR21JDfuSRz3el5Yx2JFNXl%2BteErhn6P94Zy1%2BoP8Ie2h2z4uEa6ER8npN6FpFwi5PnRJbAVIcbVr4I7DdQD9RyhUmzT4jZ2In4zL"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x30FqzcKR9Al5NjlNci%2BtA%3D%3D",
+"num": "PLACE-11657/2026"
+}
+]
 },
 {
 "num": "COAVN-20261923ES",
@@ -51183,17 +51202,34 @@
 "buyer": "Ayuntamiento de Igüeña",
 "country": "ESP",
 "pub": "2026-12-04",
-"deadline": "",
+"deadline": "2027-01-18 14:00",
 "place": "Igüeña (León)",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261943ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261943ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "61983",
 "cur": "EUR",
 "desc": "Presupuesto: 61.983,47 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
-"first_seen": "2026-12-04"
+"first_seen": "2026-12-04",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vAQ0Un/xYdJJc%2B6q58enovyGGx%2BGmwkaeOkOSdGrQbfPo90hTmGKpiGESvUl2IDz8if/%2BlrNmK1nSYFFsF/RLOKeGGzbScgLOhIWBGExy3P6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rCoOf0yu6gOnL4sGo1BUY8HRqeq4cY6KAt47VbRktWU0IcFzom1DH0Mjz21%2BwXuQ6v6zUyDuZ%2BFpZmq4ofJJm1iqKaJIOV%2Bq%2BFWd0sFgsjx7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OwzKR1DvIUqy%2B1lYKYiVfHfXyAf9NWLcoEEoTzmXaMLd198DWr1CmY6TSBq/uZ7KJYbioBCcd0c3xovYLcSXc3MDwbV55SEx5iCzz1lUs9U//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2B6CbBovTGkgRwZA9bklMPIpe%2BRBDOLpeulxvgjFDoU/VH6Nn/nokqYYX6j7FiflBo29v93GmEypBDqDF8ZSoRkuggMyu9xQRpWbFB4rhMaL6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=35X5E2j1UAzv4bwD2iaVDTwjgwKs0G9vmaRzOJoCbumojvL8r8JOIBVJvwDREQ6fdlcdC9t73aishkuEy3gtVOyTNBIEl0JO2/0AxyJwpSuB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BUIzs8VCQAtKA3KfLz0pI3PU3VkCYxmwJlq1Gd5rrfeKOiJWievPEZcrW/I/QXCJppgKTehYFZfQNrHxjH91Lh%2BgIzwfbluCpveqrHQUkobfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=u3XfAQ4YHNQ1eRX1B4mhPLwL4DKsgQ2mTmJIys5pgwdr5Dz7zsbq%2Bpf4tdXtGQq0HN8jmc1KPKPkcFstfEgc9AJCEJStVFWk2S05LCT1BOXfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Fh5UqQ2YW0syXT2O/bPJfm3ukx%2BZ6iuw9EuNzlOda7pUiboWH19PMO%2BfuyJrkVMFBbts0/hL/Pz7%2B6cxuzsPMMUrgFu9os3y0P4AgY36lLHDdQD9RyhUmzT4jZ2In4zL"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0uaJZZJ5kDnmnwcj%2BxbdTg%3D%3D",
+"num": "PLACE-713/2026"
+}
+]
 },
 {
 "num": "COAVN-20261944ES",
@@ -51201,17 +51237,28 @@
 "buyer": "Ayuntamiento de Casariche",
 "country": "ESP",
 "pub": "2026-12-04",
-"deadline": "",
+"deadline": "2026-12-18 23:59",
 "place": "Casariche (Sevilla)",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261944ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261944ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "33470",
 "cur": "EUR",
 "desc": "Presupuesto: 33.470,08 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
-"first_seen": "2026-12-04"
+"first_seen": "2026-12-04",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=c0NKfpp6LsV9tB641aQJ1ijv3Q%2BWu2lUELXrW5bYwfEGj%2BsoNIRltzwmho1R7vslG0WIOpRgGd2c3Tn%2BpzX03m9tR/y1%2BWiGQRgiC7srFEbDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=y93/mxr9evS9B8nozw5cgnbZm23Bnpjm1msCOxOV7/eB9t45mHSLfzQlzwHx2F%2BA5heTNrweRSeLtl4aT86QMYt/xIElGNIDNeuACPrK9ib3GVhXrFFqN7yFncy7YfRK"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=i4ILgRBcoShxseVhcqrkhw%3D%3D",
+"num": "PLACE-P4102600F-2026/000220-PEAS"
+}
+]
 },
 {
 "num": "COAVN-20261945ES",
@@ -51219,17 +51266,33 @@
 "buyer": "Vicepresidencia Segunda y Conselleria de Presidencia",
 "country": "ESP",
 "pub": "2026-12-04",
-"deadline": "",
+"deadline": "2026-12-23 14:00",
 "place": "Valencia",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261945ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261945ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "120000",
 "cur": "EUR",
 "desc": "Presupuesto: 120.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
-"first_seen": "2026-12-04"
+"first_seen": "2026-12-04",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MEtLnFnm8v9XQ0p3IJRbvv8dwd70V8RPPc3WJKHBrcmjU90n%2BQgJ8AdcWihw6t2Fhtadnb6aovLuea6T27X3L4CzgSVZSlZrcd%2BTZuUVXnS1aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pftZy6EScPj1eSVXgY4Z/vz1LHIYPMh3eKydYJV%2BymdtYTi0CPupXzQFscRJqD9l057Opngy3v0O0O%2B%2B7DusdXGMoCUd2dKwtwPHsk2IR5U//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3CwE4XxJnnYjqAE3vQmmMwDmwjHrcqUfppOWUYDA7dRASQzKuw6El8lFYF77XBz4qx3P0yACZGhvo9AHiHiz6qA01z/z3EIMpLB2xU6W3%2BvfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0AXUIWRbaAtchA1gkqxrdcoeEALVZCSiS0CBquA5WUjLl4tat3Ma4tq3Obu3YcEqK6InhHr4egcm2laPfjI6NAyWmRfeJDzjpIhXuA6Yz%2BwC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v6vxO61hQlauzTIN1DMJ49ZDO9kCQDqO9A7lvFRd6zh13U0W7SjL9klvpDFLYHwOio314BU8m03HATJh32W9izIrvoP3tVXLQsxkO0so2Q21aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pZ5KW8UYga23YRaCcBb6W6DZE3us3BCSaHWbbMY98efKiRhKg6dzuGxnEi1OF%2BGysVnmzM390FEN6DZvyCW3B6AN9j4se5WM4Ka63D2TtcrDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kdLi9U73c1TyF%2BaWenTzUQFIgGV2/HxYRtShJARG/75RcI0ViCpg3p4XrW7nXVom1mz9jRp29da3XE61ILtrZyLutaRk7fGD9SdaxiR3zsFt/o8fNevwsujgRzaBbugn"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Eyjq%2Fa1fqzkwYTJJ03sHog%3D%3D",
+"num": "PLACE-CNMY27/DGD/02"
+}
+]
 },
 {
 "num": "COAVN-20261946ES",
@@ -51237,17 +51300,28 @@
 "buyer": "Consorcio de la Zona Franca de Cádiz",
 "country": "ESP",
 "pub": "2026-12-04",
-"deadline": "",
+"deadline": "2027-01-22 15:00",
 "place": "Algeciras (Cádiz)",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261946ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261946ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "55000",
 "cur": "EUR",
 "desc": "Presupuesto: 55.000,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
-"first_seen": "2026-12-04"
+"first_seen": "2026-12-04",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bkJwShLOJTyujkWkaHknq8zI%2BQ04dXS1fRr/XE2m3wthIghOC/aqMkLGSFsDnJIgdIr8ZthBoltDkcCPTJteF2qRUG7FigsyxU6xEk4mdpA//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zfdAViCSk%2B%2BbFAvuk6lGjcsssckdYjR5g1QB9ylsCYiiu2c99w8kM9g4rAowknzeHAyA31XeoSq/AZpyi9A6pT3sXuHQWdU4bnscuBM7lluHAj0WEJrB5sP7amrh2jBD"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EEk1ZKGfeNEadbH3CysQuQ%3D%3D",
+"num": "PLACE-CA-0145-2026-00-A"
+}
+]
 },
 {
 "num": "PLACE-COBS2026/041",
