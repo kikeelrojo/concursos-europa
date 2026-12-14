@@ -10505,7 +10505,7 @@
 "url": "https://www.safa.fi/kilpailu/liedon-keskusta/",
 "source": "safa.fi",
 "proc": "abierto",
-"desc": "próximo",
+"desc": "en curso",
 "first_seen": "2026-09-23",
 "title_es": "Centro de Liedon (concurso general)",
 "desc_es": "próximo"
@@ -54942,7 +54942,7 @@
 "buyer": "Ville de Maubeuge",
 "country": "FRA",
 "pub": "2026-12-12",
-"deadline": "",
+"deadline": "2027-01-15T12:00",
 "place": "dép. 59",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119621",
 "source": "BOAMP",
@@ -54950,7 +54950,15 @@
 "desc": "Procédure Restreinte · Maîtrise d'oeuvre",
 "first_seen": "2026-12-12",
 "title_es": "Contrato público relativo a un concurso de dirección de obra en el marco de la construcción de un centro multiusos (CMA) del barrio des Présidents",
-"desc_es": "Procedimiento restringido · Dirección de obra"
+"desc_es": "Procedimiento restringido · Dirección de obra",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/866115-2026",
+"num": "866115-2026"
+}
+]
 },
 {
 "num": "BOAMP-26-119706",
@@ -54958,7 +54966,7 @@
 "buyer": "CCAS - EHPAD Résidence Henri Panetier",
 "country": "FRA",
 "pub": "2026-12-12",
-"deadline": "",
+"deadline": "2027-01-11T12:00",
 "place": "dép. 85",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119706",
 "source": "BOAMP",
@@ -54966,7 +54974,15 @@
 "desc": "Procédure Restreinte · Prestations de services",
 "first_seen": "2026-12-12",
 "title_es": "Concurso de Dirección de obra para la reconstrucción del EHPAD \"Henri Panetier\" de 80 camas en Nieul le Dolent (85)",
-"desc_es": "Procedimiento restringido · Prestaciones de servicios"
+"desc_es": "Procedimiento restringido · Prestaciones de servicios",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/865634-2026",
+"num": "865634-2026"
+}
+]
 },
 {
 "num": "BOAMP-26-120191",
@@ -55009,5 +55025,62 @@
 ],
 "desc": "Abierto · Servicios · CPV 71400000",
 "first_seen": "2026-12-13"
+},
+{
+"num": "864959-2026",
+"title": "Finlandia – Servicios de arquitectura, construcción, ingeniería e inspección – Liedon keskustan arkkitehtuurikilpailu",
+"buyer": "Liedon kaupunki",
+"country": "FIN",
+"pub": "2026-12-14",
+"deadline": "2027-01-18T14:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "open",
+"desc": "Liedon kaupunki järjestää yleisen arkkitehtuurikilpailun uuden keskusta-alueensa suunnittelusta. Kilpailulla haetaan ratkaisuja Liedon keskustan yleis- ja asemakaavasuunnittelun pohjaksi. Kilpailu järjestetään yhteistyössä Suomen Arkkitehtiliiton (SAFA) kanssa, arkkitehtiliiton kilpailusääntöjen mukaisesti. Kilpailu on yksivaiheinen yleinen arkkitehtuurikilpailu. Kilpailun kieli on suomi. Kilpailuohjelma liiteaineistoineen, sekä arvostelupöytäkirja julkaistaan suomen kielellä. Kilpailuehdotuksen asiakirjat tulee laatia suomen kielellä. Kilpailun tavoitteena on löytää innostavia, ennakkoluulottomia, kunnianhimoisia ja toteuttamiskelpoisia kokonaissuunnitelmia Liedon kaupungin keskustan kehittämiseksi. Kaupungin keskustalle haetaan tunnistettavaa identiteettiä ja vetovoimaa. Kilpailulla halutaan maalata suuntaviivoja alueen pitkän tähtäimen kestävälle kasvulle ja elinvoiman vahvistamiselle. Hämeen Härkätien varteen sijoittuvalla Liedolla on esihistorialliselle ajalle asti ulottuva historia ja kulttuuriperintö. Sen maisemalliset erityispiirteet: kaksi jokilaaksoa kumpuilevat alangot ja kolme maamerkinomaista kukkulaa luovat kilpailulle voimakaspiirteiset lähtökohdat, joihin kiinnittyä ja joista ammentaa. Kilpailu on avoin yleinen arkkitehtuurikilpailu. Kilpailuun voivat osallistua yksittäiset henkilöt ja työryhmät. Vähintään yhdellä työryhmään kuuluvalla henkilöllä tulee olla oikeus harjoittaa arkkitehdin ammattia omassa maassaan. Kilpailun tuomariston jäsenet ja sihteeri sekä n",
+"place": "anyw-eea",
+"url": "https://ted.europa.eu/es/notice/-/detail/864959-2026",
+"source": "TED",
+"first_seen": "2026-12-14",
+"title_es": "Finlandia – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso de arquitectura del centro de Lieto",
+"desc_es": "La ciudad de Lieto organiza un concurso público de arquitectura para el diseño de su nueva zona central. El concurso busca soluciones para servir como base en la planificación general y de ordenación territorial del centro de Lieto. El concurso se organiza en colaboración con la Asociación de Arquitectos de Finlandia (SAFA), conforme a las reglas de concurso de la asociación. El concurso es una única fase, abierto a arquitectos"
+},
+{
+"num": "866016-2026",
+"title": "Alemania – Servicios de arquitectura y servicios conexos – Nichtoffener hochbaulicher und freiraumplanerischer Realisierungswettbewerb mit Ideenteil \"Gymnasium am Römerkastell, Bad Kreuznach\"",
+"buyer": "Landkreis Bad Kreuznach",
+"country": "DEU",
+"pub": "2026-12-14",
+"deadline": "2027-01-12T10:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Das Verfahren wird als einphasiger, nichtoffener hochbaulicher und freiraumplanerischer Realisierungswettbewerb mit Ideenteil durchgeführt. Eine maximale Teilnehmerzahl von 20 wird angestrebt. Der Durchführung des Wettbewerbs liegen die RPW 2013 in der aktuellen Fassung, eingeführt in Rheinland-Pfalz durch den Erlass des Ministeriums der Finanzen vom 22. Mai 2013 sowie durch die Verwaltungsvorschrift vom 01. Juni 2014, zugrunde. Die Anwendung und Anerkennung der RPW 2013 ist für die Ausloberin und Teilnehmer sowie alle übrigen Beteiligten verbindlich, soweit diese Auslobung nicht ausdrücklich davon abweicht. Ausloberin, Teilnehmer sowie alle am Verfahren Beteiligten erkennen den Inhalt dieser Auslobung an. An der Vorbereitung dieses Wettbewerbs hat der Ausschuss Wettbewerb und Vergabe der Architektenkammer Rheinland-Pfalz beratend mitgewirkt. Die Auslobung wurde dort unter der Nummer 3/13/26 registriert. Im Anschluss an das Wettbewerbsverfahren wird ein VgV-Verhandlungsverfahren ohne Teilnahmewettbewerb zunächst mit dem ersten Preisträger durchgeführt. Genauere Angaben hierzu sind in Teil A Ziff. 15 der Auslobung aufgeführt. Bestandteil des zu vergebenden Auftrags ist ausschließlich der Realisierungsteil des Wettbewerbs.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/866016-2026",
+"source": "TED",
+"first_seen": "2026-12-14",
+"title_es": "Alemania – Servicios de arquitectura y servicios conexos – Concurso cerrado de realización de edificación y planificación de espacios libres con fase de ideas «Gymnasium am Römerkastell, Bad Kreuznach»",
+"desc_es": "El procedimiento se realiza como concurso cerrado, monofásico, de realización de edificación y planificación de espacios libres con fase de ideas. Se prevé un número máximo de participantes de 20. La ejecución del concurso se rige por las RPW 2013 en su versión actual, introducidas en Renania-Palatinado mediante decreto del Ministerio de Finanzas"
+},
+{
+"num": "867584-2026",
+"title": "Francia – Servicios de arquitectura y servicios conexos – Rénovation du bâtiment principal du Centre Hospitalier de Dunkerque - Tours d'Hospitalisation",
+"buyer": "CENTRE HOSPITALIER DE DUNKERQUE",
+"country": "FRA",
+"pub": "2026-12-14",
+"deadline": "2027-01-29T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Rénovation du bâtiment principal du Centre Hospitalier de Dunkerque - Tours d'Hospitalisation",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/867584-2026",
+"source": "TED",
+"first_seen": "2026-12-14",
+"title_es": "Francia – Servicios de arquitectura y servicios conexos – Renovación del edificio principal del Centro Hospitalario de Dunkerque - Torres de Hospitalización",
+"desc_es": "Renovación del edificio principal del Centro Hospitalario de Dunkerque - Torres de Hospitalización"
 }
 ]
