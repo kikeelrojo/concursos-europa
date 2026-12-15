@@ -55435,5 +55435,37 @@
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71221000",
 "first_seen": "2026-12-15"
+},
+{
+"num": "BOAMP-26-120333",
+"title": "Concours de maîtrise d'œuvre pour le regroupement des écoles Ile Napoléon à Rixheim",
+"buyer": "Ville de Rixheim",
+"country": "FRA",
+"pub": "2026-12-15",
+"deadline": "",
+"place": "dép. 68",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120333",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Assistance à maîtrise d'ouvrage",
+"first_seen": "2026-12-15",
+"title_es": "Concours de dirección de obra para la agrupación de escuelas Ile Napoléon en Rixheim",
+"desc_es": "Procedimiento Restringido · Asistencia a la dirección de obra"
+},
+{
+"num": "BOAMP-26-120334",
+"title": "Concours restreint de maîtrise d'œuvre sur esquisse pour la réhabilitation et l'extension de la Bastide Massenet à Marseille",
+"buyer": "Ville de Marseille",
+"country": "FRA",
+"pub": "2026-12-15",
+"deadline": "",
+"place": "dép. 13",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120334",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Prestations de services",
+"first_seen": "2026-12-15",
+"title_es": "concours restreint de dirección de obra en esquicio para la rehabilitación y extensión de la Bastida Massenet en Marsella",
+"desc_es": "Procedimiento Restringido · Prestaciones de servicios"
 }
 ]
