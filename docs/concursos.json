@@ -55687,5 +55687,21 @@
 "cur": "EUR",
 "desc": "Presupuesto: 1.621.300 euros (IVA excluido) · Publicado en: www.euskadi.eus (16/12/2026)",
 "first_seen": "2026-12-16"
+},
+{
+"num": "BOAMP-26-121852",
+"title": "Mission de maîtrise d'oeuvre pour les travaux de retalutage des berges de l'Ysieux à Chaumontel dans la continuité de l'étude d'esquisse déjà réalisée. Depuis l'AVP jusqu'à la réception des travaux...",
+"buyer": "SYMABY",
+"country": "FRA",
+"pub": "2026-12-16",
+"deadline": "2027-01-18 12:00",
+"place": "dép. 95",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121852",
+"source": "BOAMP",
+"proc": "",
+"desc": "Procédure Adaptée · Rivières/ruisseaux",
+"first_seen": "2026-12-16",
+"title_es": "Misión de dirección de obra para los trabajos de reacondicionamiento de márgenes del Ysieux en Chaumontel en continuidad del estudio de anteproyecto ya realizado. Desde el APD hasta la recepción de obras...",
+"desc_es": "Procedimiento Adaptado · Ríos/arroyos"
 }
 ]
