@@ -48338,6 +48338,11 @@
 "source": "TED",
 "url": "https://ted.europa.eu/es/notice/-/detail/812914-2026",
 "num": "812914-2026"
+},
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/876252-2026",
+"num": "876252-2026"
 }
 ],
 "first_seen": "2026-11-27",
@@ -55703,5 +55708,79 @@
 "first_seen": "2026-12-16",
 "title_es": "Misión de dirección de obra para los trabajos de reacondicionamiento de márgenes del Ysieux en Chaumontel en continuidad del estudio de anteproyecto ya realizado. Desde el APD hasta la recepción de obras...",
 "desc_es": "Procedimiento Adaptado · Ríos/arroyos"
+},
+{
+"num": "BOAMP-26-121290",
+"title": "AVIS DE CONCOURS CONCOURS RESTREINT DE MAÎTRISE D’ŒUVRE\nConstruction d’un groupe scolaire à Case-Pilote, Martinique",
+"buyer": "Commune de Case Pilote (972)",
+"country": "FRA",
+"pub": "2026-12-17",
+"deadline": "2027-01-29T12:00",
+"place": "dép. 972",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121290",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Etude",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/879351-2026",
+"num": "879351-2026"
+}
+],
+"first_seen": "2026-12-17",
+"title_es": "AVISO DE CONCOURS RESTREINT DE DIRECCIÓN DE OBRA\nConstrucción de un grupo escolar en Case-Pilote, Martinica",
+"desc_es": "Procedimiento Restringido · Estudio"
+},
+{
+"num": "879239-2026",
+"title": "España – Servicios de arquitectura, construcción, ingeniería e inspección – F26000077.- Concurso de proyectos relativo a los servicios de redacción del proyecto de un edificio que albergue una escuela infantil municipal y oficinas municipales en la calle Marroc, núm. 184, en el barrio del Besòs i el Maresme, en el distrito de Sant Martí de Barcelona, en el marco del Plan de Barrios de Barcelona y con medidas de contratación pública sostenible.",
+"buyer": "Foment de Ciutat SA",
+"country": "ESP",
+"pub": "2026-12-17",
+"deadline": "2027-01-29T14:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "oth-mult",
+"desc": "Concurso de proyectos relativo a los servicios de redacción del proyecto de un edificio que albergue una escuela infantil municipal y oficinas municipales en la calle Marroc, núm. 184, en el barrio del Besòs i el Maresme, en el distrito de Sant Martí de Barcelona, en el marco del Plan de Barrios de Barcelona y con medidas de contratación pública sostenible.",
+"place": "Barcelona",
+"url": "https://ted.europa.eu/es/notice/-/detail/879239-2026",
+"source": "TED",
+"first_seen": "2026-12-17"
+},
+{
+"num": "BOAMP-26-121523",
+"title": "MARCHE DE MAITRISE D’ŒUVRE NEGOCIE AVEC LE LAUREAT DU CONCOURS, EN APPLICATION DE L’ARTICLE R. 2122-6 DU CODE DE LA COMMANDE PUBLIQUE",
+"buyer": "INRAE - Centre BRETAGNE NORMANDIE",
+"country": "FRA",
+"pub": "2026-12-17",
+"deadline": "",
+"place": "dép. 35",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121523",
+"source": "BOAMP",
+"proc": "",
+"desc": "Procédure Négociée · Maîtrise d'oeuvre",
+"first_seen": "2026-12-17",
+"title_es": "CONTRATO DE DIRECCIÓN DE OBRA NEGOCIADO CON EL GANADOR DEL CONCURSO, EN APLICACIÓN DEL ARTÍCULO R. 2122-6 DEL CÓDIGO DE LA CONTRATACIÓN PÚBLICA",
+"desc_es": "Procedimiento Negociado · Dirección de obra"
+},
+{
+"num": "TN-454165",
+"title": "Integraal Ontwerpteam KC Noorderkwartier",
+"buyer": "Stichting Primair Onderwijs Viadere",
+"country": "NLD",
+"pub": "2026-12-17",
+"deadline": "2027-02-12 12:00",
+"place": "",
+"url": "https://www.tenderned.nl/aankondigingen/overzicht/454165",
+"source": "TenderNed",
+"proc": "seleccion",
+"kind": "licitación con concurso",
+"desc": "Aankondiging opdracht · Niet-openbaar · Zie aanbestedingsleidraad 500000",
+"first_seen": "2026-12-17",
+"title_es": "Equipo de diseño integral KC Noorderkwartier",
+"desc_es": "Anuncio de encargo · No público · Ver guía de licitación 500000"
 }
 ]
