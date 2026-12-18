@@ -4209,6 +4209,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261884ES",
 "num": "COAVN-20261884ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262017ES",
+"num": "COAVN-20262017ES"
 }
 ]
 },
@@ -4760,6 +4765,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261653ES",
 "num": "COAVN-20261653ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262039ES",
+"num": "COAVN-20262039ES"
 }
 ],
 "first_seen": "2026-09-14"
@@ -9115,6 +9125,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261617ES",
 "num": "COAVN-20261617ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262028ES",
+"num": "COAVN-20262028ES"
 }
 ]
 },
@@ -11430,6 +11445,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261875ES",
 "num": "COAVN-20261875ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262024ES",
+"num": "COAVN-20262024ES"
 }
 ]
 },
@@ -16760,6 +16780,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261491ES",
 "num": "COAVN-20261491ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262013ES",
+"num": "COAVN-20262013ES"
 }
 ]
 },
@@ -17191,7 +17216,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71242000, 71240000, 71200000, 71000000",
-"first_seen": "2026-10-04"
+"first_seen": "2026-10-04",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262030ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262030ES",
+"num": "COAVN-20262030ES"
+}
+]
 },
 {
 "num": "BOAMP-26-95544",
@@ -19391,6 +19424,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261924ES",
 "num": "COAVN-20261924ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262005ES",
+"num": "COAVN-20262005ES"
 }
 ]
 },
@@ -21360,6 +21398,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261559ES",
 "num": "COAVN-20261559ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262012ES",
+"num": "COAVN-20262012ES"
 }
 ]
 },
@@ -24229,6 +24272,21 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261978ES",
 "num": "COAVN-20261978ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262009ES",
+"num": "COAVN-20262009ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262007ES",
+"num": "COAVN-20262007ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262008ES",
+"num": "COAVN-20262008ES"
 }
 ]
 },
@@ -40240,7 +40298,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NX1ap%2B442mJ7RIuyiN65Y3bRSCCpaKwk4BdD7lzMrCUJVp1L4ahDGDRG3kkIO9WOWPBZBLvoocOGG%2B4lF684zrU4%2BJrgWS0%2BGRDW5lQGoK145ClyWkoJ44mKM70IFcOu"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71400000",
-"first_seen": "2026-11-13"
+"first_seen": "2026-11-13",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261995ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261995ES",
+"num": "COAVN-20261995ES"
+}
+]
 },
 {
 "num": "PLACE-SJ-ASE-CTR-MAY-2026-0094",
@@ -40324,6 +40390,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261799ES",
 "num": "COAVN-20261799ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262032ES",
+"num": "COAVN-20262032ES"
 }
 ]
 },
@@ -45027,6 +45098,11 @@
 "source": "COAVN internacional",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261849IN",
 "num": "COAVN-20261849IN"
+},
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262029IN",
+"num": "COAVN-20262029IN"
 }
 ]
 },
@@ -46601,7 +46677,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZuUTFa5s7nrK9lYAKPny1Z8w459AKYjXbQ8lVZEl7LsTvKH5z%2Bma9UcabO/3etH7fIf32W/YS0Phzr%2BBgnIrEN811FCEIqu0/wlQTkVsxYi1aXEvq3KHa/AEHgtDrQw0"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71000000, 71247000, 71317200",
-"first_seen": "2026-11-26"
+"first_seen": "2026-11-26",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262003ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262003ES",
+"num": "COAVN-20262003ES"
+}
+]
 },
 {
 "num": "PLACE-2/FDEDI2/26-27/2026/S/082",
@@ -47482,7 +47566,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71242000, 71356200",
-"first_seen": "2026-11-26"
+"first_seen": "2026-11-26",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262031ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262031ES",
+"num": "COAVN-20262031ES"
+}
+]
 },
 {
 "num": "PLACE-CONT/0051/2026",
@@ -48977,6 +49069,11 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261901ES",
 "num": "COAVN-20261901ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262010ES",
+"num": "COAVN-20262010ES"
 }
 ]
 },
@@ -54823,7 +54920,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ypcoQWPRsG6or7vDsmc/pCbqvO0SVolrKvgT2ohIghJPLgyVFIU%2BfiXt2M5myvV07ExAHspuQDxGzWGeHzLkIndZI4fPXve0QFyr/MjO17n6CYyL7SIrUOBFfNf52ZqA"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71410000",
-"first_seen": "2026-12-11"
+"first_seen": "2026-12-11",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261993ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261993ES",
+"num": "COAVN-20261993ES"
+}
+]
 },
 {
 "num": "PLACE-11657/2026",
@@ -54852,12 +54957,12 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UX208UPCd54/M4YhohLgEEiTjasuR21JDfuSRz3el5Yx2JFNXl%2BteErhn6P94Zy1%2BoP8Ie2h2z4uEa6ER8npN6FpFwi5PnRJbAVIcbVr4I7DdQD9RyhUmzT4jZ2In4zL"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71200000",
-"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261922ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262006ES",
 "alt": [
 {
 "source": "COAVN estatal",
-"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261922ES",
-"num": "COAVN-20261922ES"
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262006ES",
+"num": "COAVN-20262006ES"
 }
 ],
 "first_seen": "2026-12-11"
@@ -55071,7 +55176,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bstvMGYrZsKtIRXp5%2BNbOAHR9kmhxmSAQVhq/m/nbUbzMvbPr9lpdeB8w7aeppXwYqj0V7WJR5Q9LfBqQIyQMhWBav/XuhLCM5OSgtDrwBgC1/zDIE0Kw/PWNnLS0Z0z"
 ],
 "desc": "Abierto · Servicios · CPV 71400000",
-"first_seen": "2026-12-13"
+"first_seen": "2026-12-13",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262002ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262002ES",
+"num": "COAVN-20262002ES"
+}
+]
 },
 {
 "num": "864959-2026",
@@ -55305,7 +55418,15 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GRzyl4UMABZEOQwJjhOXCHvFfe8FB5Zw56h6SNyfrcCM8D6Om6iT8wdrhT7aWjPLXAyryU0rOClT7aRIG9a857E387YS1DBh3V7kFrWHeoOHAj0WEJrB5sP7amrh2jBD"
 ],
 "desc": "Abierto · Servicios · CPV 71000000",
-"first_seen": "2026-12-15"
+"first_seen": "2026-12-15",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262004ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262004ES",
+"num": "COAVN-20262004ES"
+}
+]
 },
 {
 "num": "PLACE-Expte 13437/2026 Seguro edificios municipales",
@@ -56010,5 +56131,659 @@
 "first_seen": "2026-12-18",
 "title_es": "Architectenselectie Construcción nueva Drie-eenheidschool",
 "desc_es": "Anuncio de licitación · No público · Architectenselectie Construcción nueva Drie-eenheidschool 1.698 m²"
+},
+{
+"num": "COAVN-20262000IN",
+"title": "Concurso de dirección de obra para la reconstrucción de la residencia para personas mayores dependientes (EHPAD) «Henri Panetier», de 80 plazas, en Nieul-le-Dolent.",
+"buyer": "CCAS - EHPAD Résidence Henri Panetier",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "2027-01-11T12:00",
+"place": "Nieul-le-Dolent (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262000IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262000IN",
+"source": "COAVN internacional",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/865634-2026",
+"num": "865634-2026"
+},
+{
+"source": "BOAMP",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119706",
+"num": "BOAMP-26-119706"
+}
+],
+"first_seen": "2026-12-18",
+"title_es": "Concurso de dirección de obra para la reconstrucción de la residencia para personas mayores dependientes (EHPAD) «Henri Panetier», de 80 plazas, en Nieul-le-Dolent.",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261994ES",
+"title": "Redacció del Pla Director de l''Espai Públic de Montgat i de Sant Iscle de Vallalta, dividit en 2 lots",
+"buyer": "Diputación de Barcelona",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Barcelona",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261994ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261994ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "40495",
+"cur": "EUR",
+"desc": "Presupuesto: 40.495,87 euros (IVA excluido) · Publicado en: Plataforma de contratación de Cataluña",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262011ES",
+"title": "Constituye el objeto del contrato de servicios el conjunto de trabajos que se detallan a continuación para el desarrollo del PROYECTO DE PASARELA NORTE DEL PARQUE PONIENTE - FIGUEROA DEL ANILLO VERDE DE CÓRDOBA, integrad",
+"buyer": "Ayuntamiento de Córdoba",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Córdoba",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262011ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262011ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "77996",
+"cur": "EUR",
+"desc": "Presupuesto: 77.996,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262014ES",
+"title": "Servicio de dirección de obra, dirección de ejecución y coordinación de seguridad y salud de las obras de reforma del Edificio Asilo Pola, por procedimiento abierto simplificado, con varios criterios de adjudicación",
+"buyer": "Ayuntamiento de Gijón",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Gijón",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262014ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262014ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "28925",
+"cur": "EUR",
+"desc": "Presupuesto: 28.925,62 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262018ES",
+"title": "Redacción del proyecto básico y de ejecución del parque urbano y espacio público multifuncional vinculado al Recinto Ferial de Puerto del Rosario, con aparcamiento público complementario bajo rasante",
+"buyer": "Ayuntamiento de Puerto del Rosario",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Puerto del Rosario (Fuerteventura)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262018ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262018ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "79439",
+"cur": "EUR",
+"desc": "Presupuesto: 79.439,25 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262019ES",
+"title": "Contratación del Servicio de Dirección de Obra y Dirección de Ejecución para la Obra denominada Implantación de Aparcamiento Subterráneo y Acondicionamiento de Zonas Deportivas en \"Albergue África\", calle Salvador Rueda.",
+"buyer": "Ayuntamiento de Marbella",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Marbella",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262019ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262019ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "375206",
+"cur": "EUR",
+"desc": "Presupuesto: 375.206,61 euros (IVA excluido9 · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262020ES",
+"title": "Servicios de Asistencia Técnica al Planeamiento Urbanístico.",
+"buyer": "Ayuntamiento de Madrid",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Madrid",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262020ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262020ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "1676520",
+"cur": "EUR",
+"desc": "Presupuesto: 1.676.520,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262021ES",
+"title": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LAS OBRAS DE TERMINACIÓN DE LA REHABILITACIÓN DEL ANTIGUO BANCO DE ESPAÑA DE HUELVA COMO MUSEO E INTEGRACIÓN DE LOS RESTOS ARQUEOLÓGICOS HALLADOS (FASE 1: REHA",
+"buyer": "Consejería de Turismo, Cultura y Deporte. Secretaría General Técnica",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Huelva",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262021ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262021ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "335607",
+"cur": "EUR",
+"desc": "Presupuesto: 335.607,99 euros (IVA excluido) · Publicado en: Plataforma de contratación de Andalucía",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262022ES",
+"title": "CONTRATO PARA LA REDACCIÓN DEL PROYECTO DE CONJUNTO INMOBILIARIO DESTINADO A SERVIGIOS PÚBLICOS Y COMERCIAL",
+"buyer": "Ayuntamiento de Granadilla de Abona",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Granadilla de Abona (Tenerife)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262022ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262022ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "60685",
+"cur": "EUR",
+"desc": "Presupuesto: 60.685,04 euros (IVA incluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262023ES",
+"title": "DO rehab y amp pabellón soldadura IES María Moliner",
+"buyer": "Gobierno de Aragón. Departamento de Innovación, Investigación y Universidad",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Zaragoza",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262023ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262023ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "26287",
+"cur": "EUR",
+"desc": "Presupuesto: 26.287,18 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262025ES",
+"title": "Contrato para la Dirección Facultativa y Coordinación de Seguridad y Salud de las obras de adecuación parcial del Centro de Salud La Lila (Oviedo).",
+"buyer": "Principado de Asturias. Consejería de Salud",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Oviedo (Asturias)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262025ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262025ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "33569",
+"cur": "EUR",
+"desc": "Presupuesto: 33.569,11 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262026ES",
+"title": "Redacción del Proyecto Básico, Estudio de Seguridad y Salud y Redacción del Proyecto de Ejecución de las obras de un edificio de viviendas (VPP) a construir en la parcela 6-6.1 Y 6-6.1.1 del Proyecto de Reparcelación for",
+"buyer": "S.A.M. Actuaciones Urbanas de Valencia",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Valencia",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262026ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262026ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "292776",
+"cur": "EUR",
+"desc": "Presupuesto: 292.776,25 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262033ES",
+"title": "Servicio de arquitectura e ingeniería por equipo facultativo, para la redacción del proyecto de ampliación y reforma y la dirección de las obras de conexión de los edificios del centro sanitario integrado de pilar de la ",
+"buyer": "Generalitat Valenciana - Conselleria de Sanidad Universal y Salud Pública",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Valencia",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262033ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262033ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "186913",
+"cur": "EUR",
+"desc": "Presupuesto: 186.913,21 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262034ES",
+"title": "Redacción de Proyecto Básico y de Ejecución, Estudio de Seguridad y Salud, Dirección de Ejecución de Obra y Coordinación de la Gestión de Residuos y Coordinación de Seguridad y salud en fase de ejecución de las obras de ",
+"buyer": "Ayuntamiento de Ocaña",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Ocaña (Toledo)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262034ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262034ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: 245.000,00 Euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262035ES",
+"title": "Contratacion servicios redaccion plan director, proyecto basico y ejecucion, direccion obra, direccion ejecución obra y coordinacion seguridad y salud rehabilitacion y puesta en valor antiguo cine San Miguel, incluido en",
+"buyer": "Ayuntamiento de Martos",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Martos",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262035ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262035ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "148760",
+"cur": "EUR",
+"desc": "Presupuesto: 148.760,33 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262036ES",
+"title": "CONTRACTE DE SERVEIS PER A LA REDACCIÓ DEL PLA ESPECIAL URBANÍSTIC D’’USOS I ACTIVITATS COMERCIALS DE TÀRREGA I L’’ELABORACIÓ DE L’’INVENTARI D’’EDIFICACIONS I LOCALS COMERCIALS",
+"buyer": "Ajuntament de Tàrrega",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Tàrrega (Lleida)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262036ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262036ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "60000",
+"cur": "EUR",
+"desc": "Presupuesto: 60.000,00 euros (IVA excluido) · Publicado en: Ajuntament de Tàrrega",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262037ES",
+"title": "Contrato de servicio de redacción proyecto de ejecución de obras de centro de mayores del municipio de Nàquera mediante la habilitación de la segunda planta, adecuación de los accesos a través de la planta baja y adecuac",
+"buyer": "Ayuntamiento de Náquera",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Náquera (Valencia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262037ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262037ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "25025",
+"cur": "EUR",
+"desc": "Presupuesto: 25.025,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262045ES",
+"title": "concurso de arquitectura para la rehabilitación de la antigua torre forestal de vigilancia de incendios de Orea (Guadalajara), dentro del Parque Natural del Alto Tajo, y su adecuación como torre mirador.",
+"buyer": "Fundación Española de Renaturalización-Rewilding Spain",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Orea (Guadalajara)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262045ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262045ES",
+"source": "COAVN estatal",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: Presupuesto máximo de la intervención: 68.000 ¤ (IVA incluido), con unos honorarios de 10.000 ¤ para el equipo ganador. • Tres premios de 2.000 ¤ cada uno. · Publicado en: web",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262044ES",
+"title": "Contrato de servicio de elaboración o revisión e implantación básica, o únicamente de implantación básica, del Documento Único de Protección Civil Municipal (DUPROCIM) en 117 municipios de la demarcación de Girona",
+"buyer": "Diputación de Girona",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Girona",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262044ES",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262044ES",
+"source": "COAVN estatal",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18"
+},
+{
+"num": "COAVN-20262016IN",
+"title": "Dirección de obra para la rehabilitación, ampliación y sobreelevación de un conjunto inmobiliario de 25 viviendas y locales para actividades — 121 rue de Charonne, 75011 París.",
+"buyer": "Régie Immobilière de la Ville de Paris",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "París (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262016IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262016IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Dirección de obra para la rehabilitación, ampliación y sobreelevación de un conjunto inmobiliario de 25 viviendas y locales para actividades — 121 rue de Charonne, 75011 París.",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262038IN",
+"title": "Concurso de realización de diseño de espacios libres: «Reordenación de la antigua estación de autobuses en Schinkelplatz»",
+"buyer": "Stadtverwaltung der Fontanestadt Neuruppin",
+"country": "DEU",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Schinkelplatz (Alemania)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262038IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262038IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Concurso de realización de diseño de espacios libres: «Reordenación de la antigua estación de autobuses en Schinkelplatz»",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261997IN",
+"title": "Concurso de diseño para la escuela de educación básica y el jardín de infancia de Pikaliiva",
+"buyer": "Tallinna Linnavaraamet",
+"country": "INT",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Pikaliiva (Estonia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261997IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261997IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Concurso de diseño para la escuela de educación básica y el jardín de infancia de Pikaliiva",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261996IN",
+"title": "Renovación del edificio principal del Centro Hospitalario de Dunkerque - Torres de hospitalización",
+"buyer": "CENTRE HOSPITALIER DE DUNKERQUE",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Dunkerque (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261996IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261996IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Renovación del edificio principal del Centro Hospitalario de Dunkerque - Torres de hospitalización",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261998IN",
+"title": "CENTRO DE ATENCIÓN MÚLTIPLE (CMA) EN EL BARRIO DES PRÉSIDENTS.",
+"buyer": "Ville de Maubeuge",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Maubeuge (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261998IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261998IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "CENTRO DE ATENCIÓN MÚLTIPLE (CMA) EN EL BARRIO DES PRÉSIDENTS.",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20261999IN",
+"title": "Concurso de proyectos de edificación y espacios libres, de carácter restringido, con una fase de ideas: «Gymnasium am Römerkastell», Bad Kreuznach.",
+"buyer": "Landkreis Bad Kreuznach",
+"country": "DEU",
+"pub": "2026-12-18",
+"deadline": "2027-01-12T10:00",
+"place": "Bad Kreuznach (Alemania)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261999IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261999IN",
+"source": "COAVN internacional",
+"proc": "seleccion",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/866016-2026",
+"num": "866016-2026"
+}
+],
+"first_seen": "2026-12-18",
+"title_es": "Concurso de proyectos de edificación y espacios libres, de carácter restringido, con una fase de ideas: «Gymnasium am Römerkastell», Bad Kreuznach.",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262001IN",
+"title": "Concurso de arquitectura para el centro de Lieto",
+"buyer": "Liedon kaupunki",
+"country": "FIN",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Lieto (Finlandia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262001IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262001IN",
+"source": "COAVN internacional",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Concurso de arquitectura para el centro de Lieto",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262015IN",
+"title": "Dirección de obra para la reconstrucción del complejo escolar Bel Air en Francheville",
+"buyer": "COMMUNE DE FRANCHEVILLE",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "2027-01-26T15:00",
+"place": "Francheville (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262015IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262015IN",
+"source": "COAVN internacional",
+"proc": "restricted",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/873211-2026",
+"num": "873211-2026"
+}
+],
+"first_seen": "2026-12-18",
+"title_es": "Dirección de obra para la reconstrucción del complejo escolar Bel Air en Francheville",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262027IN",
+"title": "Dirección de obra para la construcción de un complejo escolar en Case-Pilote, Martinica Francia, Martinica (FRY20), Case-Pilote",
+"buyer": "Commune de Case Pilote",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Martinica (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262027IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262027IN",
+"source": "COAVN internacional",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Dirección de obra para la construcción de un complejo escolar en Case-Pilote, Martinica Francia, Martinica (FRY20), Case-Pilote",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262040IN",
+"title": "Concurso de ejecución para la remodelación de la plaza del mercado de Schötmar (Bad Salzuflen)",
+"buyer": "Stadt Bad Salzuflen",
+"country": "DEU",
+"pub": "2026-12-18",
+"deadline": "2027-01-17T23:59",
+"place": "Bad Salzuflen (Alemania)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262040IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262040IN",
+"source": "COAVN internacional",
+"proc": "restricted",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/884482-2026",
+"num": "884482-2026"
+}
+],
+"first_seen": "2026-12-18",
+"title_es": "Concurso de ejecución para la remodelación de la plaza del mercado de Schötmar (Bad Salzuflen)",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262041IN",
+"title": "Concurso de dirección de obra para la construcción de la gendarmería de Saint-Eloi",
+"buyer": "Crescendo conseil HG",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Châteauroux (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262041IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262041IN",
+"source": "COAVN internacional",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Concurso de dirección de obra para la construcción de la gendarmería de Saint-Eloi",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262042IN",
+"title": "Concurso de dirección de obra - Construcción de una escuela primaria en Viry",
+"buyer": "Commune de Viry",
+"country": "FRA",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Viry (Francia)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262042IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262042IN",
+"source": "COAVN internacional",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Concurso de dirección de obra - Construcción de una escuela primaria en Viry",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "COAVN-20262043IN",
+"title": "Nueva sede administrativa del distrito de Dithmarschen en Heide // Concurso de proyectos de desarrollo urbano",
+"buyer": "Kreis Dithmarschen",
+"country": "DEU",
+"pub": "2026-12-18",
+"deadline": "",
+"place": "Heide (Alemania)",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262043IN",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262043IN",
+"source": "COAVN internacional",
+"proc": "abierto",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"desc": "Publicado en: DOUE",
+"first_seen": "2026-12-18",
+"title_es": "Nueva sede administrativa del distrito de Dithmarschen en Heide // Concurso de proyectos de desarrollo urbano",
+"desc_es": "Publicado en: DOUE"
+},
+{
+"num": "PA-34731",
+"title": "Reinventing cities, nuove call per Genova, Torino, Palermo e altri sette beni del Demanio",
+"buyer": "",
+"country": "INT",
+"pub": "2026-12-18",
+"deadline": "2027-04-15",
+"place": "",
+"url": "https://www.professionearchitetto.it/concorsi/notizie/34731/reinventing-cities-nuove-call-per-genova-torino-palermo-e-sette-beni-del-demanio",
+"source": "professionearchitetto.it",
+"proc": "",
+"kind": "concurso",
+"desc": "concorso di progettazione · Candidati immobili anche ad Ancona, Acqui Terme, Fermo, La Maddalena, Pioltello e Vicenza · 1a manifestazione di interesse entro il 15 aprile 2027 · Candidati immobili anche ad Ancona, Acqui Terme, Fermo, La Maddalena, Pioltello e Vicenza",
+"first_seen": "2026-12-18",
+"title_es": "Reinventing cities, nuevas convocatorias para Génova, Turín, Palermo y otros siete bienes del Patrimonio",
+"desc_es": "Concurso de proyectos · Inmuebles candidatos también en Ancona, Acqui Terme, Fermo, La Maddalena, Pioltello y Vicenza · Primera manifestación de interés antes del 15 de abril de 2027 · Inmuebles candidatos también en Ancona, Acqui Terme, Fermo, La Maddalena, Pioltello y Vicenza"
 }
 ]
