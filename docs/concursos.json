@@ -56278,17 +56278,24 @@
 "buyer": "Consejería de Turismo, Cultura y Deporte. Secretaría General Técnica",
 "country": "ESP",
 "pub": "2026-12-18",
-"deadline": "",
+"deadline": "2027-01-15 18:00",
 "place": "Huelva",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262021ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262021ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "335607",
 "cur": "EUR",
 "desc": "Presupuesto: 335.607,99 euros (IVA excluido) · Publicado en: Plataforma de contratación de Andalucía",
-"first_seen": "2026-12-18"
+"first_seen": "2026-12-18",
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042248",
+"num": "PLACE-CONTR 2026 0000371751"
+}
+]
 },
 {
 "num": "COAVN-20262022ES",
@@ -57279,5 +57286,21 @@
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71242000",
 "first_seen": "2026-12-19"
+},
+{
+"num": "BOAMP-26-122442",
+"title": "Concours restreint de maîtrise d'oeuvre sur esquisse pour la construction d'un complexe sportif-culturel territorial à Saint-Laurent du Maroni",
+"buyer": "COLLECTIVITE TERRITORIALE DE GUYANE",
+"country": "FRA",
+"pub": "2026-12-19",
+"deadline": "",
+"place": "dép. 973",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122442",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-19",
+"title_es": "Concours restreint de dirección de obra en esquicio para la construcción de un complejo deportivo-cultural territorial en Saint-Laurent du Maroni",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
 }
 ]
