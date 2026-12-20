@@ -57372,5 +57372,21 @@
 ],
 "desc": "Abierto · Servicios · CPV 71317210, 71520000, 71247000",
 "first_seen": "2026-12-20"
+},
+{
+"num": "BOAMP-26-123027",
+"title": "Lycée Bouloux (86) - Concours de maîtrise d'oeuvre pour la construction d'une bergerie d'engraissement d'agneaux, d'une nouvelle stabulation vaches, déconstruction d'une ancienne porcherie et rénovati",
+"buyer": "Région Nouvelle Aquitaine - Site de Poitiers",
+"country": "FRA",
+"pub": "2026-12-20",
+"deadline": "",
+"place": "dép. 86",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123027",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-20",
+"title_es": "Lycée Bouloux (86) - Concours de dirección de obra para la construcción de un aprisco de engorde de corderos, nuevo establo para vacas, deconstrucción de una antigua pocilga y renovación",
+"desc_es": "Concours restreint · Dirección de obra"
 }
 ]
