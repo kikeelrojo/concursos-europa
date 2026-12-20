@@ -54786,12 +54786,23 @@
 "url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260411B",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260411B",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "195000",
 "cur": "EUR",
 "desc": "Presupuesto: 195.000 euros (IVA excluido) · Publicado en: www.euskadi.eus (11/12/2026)",
-"first_seen": "2026-12-11"
+"first_seen": "2026-12-11",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14139700&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14139702&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770314/es_doc/index.html",
+"num": "PLACE-AZPILUR22/2026"
+}
+]
 },
 {
 "num": "KO-construction-dun-ems-dune-structure-daccueil-prescolaire-et-",
@@ -55125,8 +55136,14 @@
 "source": "TED",
 "url": "https://ted.europa.eu/es/notice/-/detail/865634-2026",
 "num": "865634-2026"
+},
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262000IN",
+"num": "COAVN-20262000IN"
 }
-]
+],
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262000IN"
 },
 {
 "num": "BOAMP-26-120191",
@@ -57302,5 +57319,58 @@
 "first_seen": "2026-12-19",
 "title_es": "Concours restreint de dirección de obra en esquicio para la construcción de un complejo deportivo-cultural territorial en Saint-Laurent du Maroni",
 "desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-122561",
+"title": "Concours restreint de maîtrise d'oeuvre pour les travaux d'extension et de rénovation du groupe scolaire des Buzardières de la ville de Saint-Herblain.",
+"buyer": "Mairie de Saint-Herblain",
+"country": "FRA",
+"pub": "2026-12-20",
+"deadline": "",
+"place": "dép. 44",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122561",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-20",
+"title_es": "Concours restreint de dirección de obra para los trabajos de ampliación y renovación del grupo escolar des Buzardières de la ciudad de Saint-Herblain.",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-122620",
+"title": "Concours restreint de maîtrise d'oeuvre niveau esquisse + pour la reconstruction de l'EHPAD de Banon (04)",
+"buyer": "Groupement Hospitalier de Territoire - 04",
+"country": "FRA",
+"pub": "2026-12-20",
+"deadline": "2027-02-09 11:00",
+"place": "dép. 4",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122620",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Ouverte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-20",
+"title_es": "Concours restreint de dirección de obra nivel esquema + para la reconstrucción del EHPAD de Banon (04)",
+"desc_es": "Procedimiento Abierto · Dirección de obra"
+},
+{
+"num": "PLACE-1166/2026",
+"title": "Contractació dels serveis tècnics de Direcció d'Obra, Direcció d'Execució d'Obra, Coordinació de Seguretat i Salut en fase d'execució, Control de Qualitat i redacció del projecte as built i del Llibre de l'Edifici de les",
+"buyer": "Ajuntament de Bellver de Cerdanya",
+"country": "ESP",
+"pub": "2026-12-20",
+"deadline": "2027-01-11 12:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/ffb33a22-1d08-4d96-8880-7508084793f7/300976526",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "82000",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302931740/D0289A02FF247015E0A4EF1022958894",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302931741/5DF150E96CEE78524BE4CE09FA4F6AC0"
+],
+"desc": "Abierto · Servicios · CPV 71317210, 71520000, 71247000",
+"first_seen": "2026-12-20"
 }
 ]
