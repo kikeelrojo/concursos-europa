@@ -35267,17 +35267,28 @@
 "buyer": "Foment de Ciutat S.A.",
 "country": "ESP",
 "pub": "2026-11-06",
-"deadline": "",
+"deadline": "2027-01-22 14:00",
 "place": "Barcelona",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261696ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261696ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "118851",
 "cur": "EUR",
 "desc": "Presupuesto: 118.851,42 euros (IVA excluido) · Publicado en: Plataforma de contratación de Cataluña",
-"first_seen": "2026-11-06"
+"first_seen": "2026-11-06",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302938848/DB03AA9E9E1EA30D5ACDB9F74DDB4879",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302938811/68FC86BA18B5E837153FB30F20BFD087"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/6a41ffba-0020-4d6d-b6b1-2102ba773650/300978429",
+"num": "PLACE-F260000806"
+}
+]
 },
 {
 "num": "COAVN-20261697ES",
@@ -51902,7 +51913,7 @@
 "title": "Redacción del proyecto, control arqueológico y dirección facultativa de las obras para la rehabilitación del edificio Casa de Valle, en Artekale 16 de Artziniega, con destino a viviendas sociales en alquiler.",
 "buyer": "Ayuntamiento de Artziniega-Alcalde",
 "country": "ESP",
-"pub": "2026-12-03",
+"pub": "2026-12-21",
 "deadline": "2026-12-31 14:00",
 "place": "Artziniega",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768100/es_doc/index.html",
@@ -51912,8 +51923,8 @@
 "value": "174280",
 "cur": "EUR",
 "docs": [
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14082042&R01HNoPortal=true",
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14082043&R01HNoPortal=true"
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14228929&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14228930&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71242000",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260403A",
@@ -55239,12 +55250,20 @@
 "cur": "",
 "proc": "restricted",
 "desc": "Das Verfahren wird als einphasiger, nichtoffener hochbaulicher und freiraumplanerischer Realisierungswettbewerb mit Ideenteil durchgeführt. Eine maximale Teilnehmerzahl von 20 wird angestrebt. Der Durchführung des Wettbewerbs liegen die RPW 2013 in der aktuellen Fassung, eingeführt in Rheinland-Pfalz durch den Erlass des Ministeriums der Finanzen vom 22. Mai 2013 sowie durch die Verwaltungsvorschrift vom 01. Juni 2014, zugrunde. Die Anwendung und Anerkennung der RPW 2013 ist für die Ausloberin und Teilnehmer sowie alle übrigen Beteiligten verbindlich, soweit diese Auslobung nicht ausdrücklich davon abweicht. Ausloberin, Teilnehmer sowie alle am Verfahren Beteiligten erkennen den Inhalt dieser Auslobung an. An der Vorbereitung dieses Wettbewerbs hat der Ausschuss Wettbewerb und Vergabe der Architektenkammer Rheinland-Pfalz beratend mitgewirkt. Die Auslobung wurde dort unter der Nummer 3/13/26 registriert. Im Anschluss an das Wettbewerbsverfahren wird ein VgV-Verhandlungsverfahren ohne Teilnahmewettbewerb zunächst mit dem ersten Preisträger durchgeführt. Genauere Angaben hierzu sind in Teil A Ziff. 15 der Auslobung aufgeführt. Bestandteil des zu vergebenden Auftrags ist ausschließlich der Realisierungsteil des Wettbewerbs.",
-"place": "",
+"place": "Bad Kreuznach (Alemania)",
 "url": "https://ted.europa.eu/es/notice/-/detail/866016-2026",
 "source": "TED",
 "first_seen": "2026-12-14",
 "title_es": "Alemania – Servicios de arquitectura y servicios conexos – Concurso cerrado de realización de edificación y planificación de espacios libres con fase de ideas «Gymnasium am Römerkastell, Bad Kreuznach»",
-"desc_es": "El procedimiento se realiza como concurso cerrado, monofásico, de realización de edificación y planificación de espacios libres con fase de ideas. Se prevé un número máximo de participantes de 20. La ejecución del concurso se rige por las RPW 2013 en su versión actual, introducidas en Renania-Palatinado mediante decreto del Ministerio de Finanzas"
+"desc_es": "El procedimiento se realiza como concurso cerrado, monofásico, de realización de edificación y planificación de espacios libres con fase de ideas. Se prevé un número máximo de participantes de 20. La ejecución del concurso se rige por las RPW 2013 en su versión actual, introducidas en Renania-Palatinado mediante decreto del Ministerio de Finanzas",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261999IN",
+"alt": [
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20261999IN",
+"num": "COAVN-20261999IN"
+}
+]
 },
 {
 "num": "867584-2026",
@@ -55308,13 +55327,13 @@
 "title": "IEA 2027 OPENS: BUILT AND UNBUILT ARCHITECTURE JUDGED ON ITS OWN MERIT",
 "buyer": "",
 "country": "POL",
-"pub": "2026-12-14",
+"pub": "2026-12-21",
 "deadline": "",
 "place": "",
 "url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/iea_2027_opens_built_and_unbuilt_architecture_judged_on_its_own_merit",
 "source": "architektura.info",
 "proc": "",
-"desc": "",
+"desc": "Architecture & Design Community has opened entries for the International Excellence Awards 2027. Architects and studios can submit realised buildings as well as competition entries, concepts and st...",
 "first_seen": "2026-12-15",
 "title_es": "IEA 2027 ABRE: ARQUITECTURA CONSTRUIDA Y NO CONSTRUIDA JUZGADA POR SU PROPIO MÉRITO"
 },
@@ -57230,7 +57249,7 @@
 "title": "Acuerdo marco de servicio de control de calidad de las obras de edificaciones de la DAT Oeste dependientes de la Consejería de Educación, Ciencia y Universidades",
 "buyer": "Consejería de Educación, Ciencia y Universidades",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-21",
 "deadline": "2027-01-22 23:59",
 "place": "",
 "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicio-control-calidad-obras-edificaciones-dat-oeste-dependientes",
@@ -57400,7 +57419,7 @@
 "buyer": "Région Nouvelle Aquitaine - Site de Poitiers",
 "country": "FRA",
 "pub": "2026-12-20",
-"deadline": "",
+"deadline": "2027-02-18T12:00",
 "place": "dép. 86",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123027",
 "source": "BOAMP",
@@ -57408,7 +57427,15 @@
 "desc": "Procédure Restreinte · Maîtrise d'oeuvre",
 "first_seen": "2026-12-20",
 "title_es": "Lycée Bouloux (86) - Concours de dirección de obra para la construcción de un aprisco de engorde de corderos, nuevo establo para vacas, deconstrucción de una antigua pocilga y renovación",
-"desc_es": "Concours restreint · Dirección de obra"
+"desc_es": "Concours restreint · Dirección de obra",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/894392-2026",
+"num": "894392-2026"
+}
+]
 },
 {
 "num": "886274-2026",
@@ -57591,5 +57618,351 @@
 "first_seen": "2026-12-21",
 "title_es": "Un polo cultural unitario para la ciudad de Ivrea",
 "desc_es": "concurso de ideas · Concurso de ideas · Dotación: 90.000 euros · Entrega de trabajos antes del 26 de febrero de 2027, 12:00 · Museo, biblioteca, depósito de colecciones y espacios públicos en un único sistema cultural: esta es la visión que la Fundación Guelpa, con el Municipio de Ivrea, solicita a los proyectistas para el complejo de piazza Ottinetti, en el centro histórico"
+},
+{
+"num": "890711-2026",
+"title": "Italia – Servicios de diseño arquitectónico – Ponte della Cultura",
+"buyer": "ROMA CAPITALE - DIPARTIMENTO ATTUAZIONE URBANISTICA",
+"country": "ITA",
+"pub": "2026-12-22",
+"deadline": "2027-03-10T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "oth-mult",
+"desc": "Oggetto del presente Concorso di progettazione è l'acquisizione di un progetto con livello di approfondimento pari a quello di un Progetto di Fattibilità Tecnico-Economica per la realizzazione di un ponte ciclopedonale e per la micromobilità elettrica tra il quartiere Magliana e Valco San Paolo, con la conseguente individuazione del soggetto vincitore al quale, previo reperimento delle risorse economiche necessarie, affidare, con procedura negoziata senza bando, la fase successiva della progettazione.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/890711-2026",
+"source": "TED",
+"first_seen": "2026-12-22",
+"title_es": "Italia – Servicios de diseño arquitectónico – Ponte della Cultura",
+"desc_es": "Objeto del presente Concurso de proyectación es la adquisición de un proyecto con nivel de profundización igual al de un Proyecto de Viabilidad Técnico-Económica para la realización de un puente ciclopeatonal y para micmovilidad eléctrica entre el barrio Magliana y Valco San Paolo, con la consiguiente identificación del sujeto ganador"
+},
+{
+"num": "893003-2026",
+"title": "Alemania – Servicios de arquitectura y servicios conexos – Nichtoffener hochbaulicher Realisierungswettbewerb mit Ideenteil \"Neubau Feuerwehr\" Höhn",
+"buyer": "Verbandsgemeindeverwaltung Westerburg Neumarkt 1 56457 Westerburg diese vertreten durch den Verbandsgemeindebürgermeister Markus Hof",
+"country": "DEU",
+"pub": "2026-12-22",
+"deadline": "2027-01-19T10:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Das Verfahren wird als einphasiger, nichtoffener hochbaulicher Realisierungswettbewerb mit Ideenteil durchgeführt. Eine maximale Teilnehmerzahl von 20 wird angestrebt. Der Durchführung des Wettbewerbs liegen die RPW 2013 in der aktuellen Fassung, eingeführt in Rheinland-Pfalz durch den Erlass des Ministeriums der Finanzen vom 22. Mai 2013 sowie durch die Verwaltungsvorschrift vom 01. Juni 2014, zugrunde. Die Anwendung und Anerkennung der RPW 2013 ist für die Ausloberin und Teilnehmer sowie alle übrigen Beteiligten verbindlich, soweit diese Auslobung nicht ausdrücklich davon abweicht. Ausloberin, Teilnehmer sowie alle am Verfahren Beteiligten erkennen den Inhalt dieser Auslobung an. An der Vorbereitung dieses Wettbewerbs hat der Ausschuss Wettbewerb und Vergabe der Architektenkammer Rheinland-Pfalz beratend mitgewirkt. Die Auslobung wurde dort unter der Nummer 0/00/26 registriert. Im Anschluss an das Wettbewerbsverfahren wird ein VgV-Verhandlungsverfahren ohne Teilnahmewettbewerb zunächst mit dem ersten Preisträger durchgeführt. Im Falle des Scheiterns dieser Verhandlungen wird ein Verhandlungsverfahren mit allen weiteren Preisträgern durchgeführt.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/893003-2026",
+"source": "TED",
+"first_seen": "2026-12-22",
+"title_es": "Alemania – Servicios de arquitectura y servicios conexos – Nichtoffener hochbaulicher Realisierungswettbewerb mit Ideenteil \"Neubau Feuerwehr\" Höhn",
+"desc_es": "El procedimiento se lleva a cabo como concurso de realización arquitectónica de un edificio no abierto, monofásico, con parte de ideas. Se aspira a una participación máxima de 20 concursantes. El procedimiento se rige por las RPW 2013 en su versión actual, introducidas en Renania-Palatinado mediante el decreto del Ministerio de Finanzas del 22 de mayo de 2013 y por"
+},
+{
+"num": "891351-2026",
+"title": "Polonia – Servicios de arquitectura, construcción, ingeniería e inspección – Konkurs architektoniczno-urbanistyczny na opracowanie koncepcji architektonicznej wraz z zagospodarowaniem terenu dla inwestycji pn. Budowa placówki oświatowej przy ul. Białołęckiej",
+"buyer": "Miasto Stołeczne Warszawa Dzielnica Białołęka",
+"country": "POL",
+"pub": "2026-12-22",
+"deadline": "2027-01-22T13:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Konkurs polega na wykonaniu koncepcji architektonicznej budynku szkoły podstawowej wraz z infrastrukturą towarzyszącą przy ul. Białołęckiej 231 w Warszawie, składającego się z 40 oddziałów dla uczniów w klasach I-VIII. Szczegółowy zakres i warunki udziału w konkursie zawiera Regulamin konkursu dostępny na stronie prowadzonego postępowania konkursowego.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/891351-2026",
+"source": "TED",
+"first_seen": "2026-12-22",
+"title_es": "Polonia – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso arquitectónico-urbanístico para la elaboración de concepto arquitectónico con acondicionamiento del terreno para la inversión denominada Construcción de centro educativo en calle Białołęckiej",
+"desc_es": "El concurso consiste en la elaboración de una concepto arquitectónico del edificio de escuela primaria con infraestructura acompañante en calle Białołęckiej 231 en Varsovia, compuesto de 40 secciones para alumnos en clases I-VIII. El alcance detallado y condiciones de participación en el concurso se encuentran en el Reglamento del concurso disponible en la página del procedimiento concursal"
+},
+{
+"num": "890841-2026",
+"title": "Alemania – Servicios de urbanismo – Nichtoffener städtebaulicher Realisierungswettbewerb mit vorgeschaltetem Auswahl - / Losverfahren \"Kirchenfeld II\", Feldkirchen",
+"buyer": "Kommunalunternehmen Feldkirchen (KUF)",
+"country": "DEU",
+"pub": "2026-12-22",
+"deadline": "2027-01-18T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "Wettbewerbsgegenstand ist die städtebauliche Planung eines innovativen und zukunftsfähigen neuen Wohngebiets am \"Kirchenfeld\" im Anschluss an den Ortskern von Feldkirchen. Hier soll auf einer Fläche von insgesamt ca. 5,21 ha vielfältiger und hochwertiger Wohnraum entstehen. Darüber hinaus sollen die Frei- und Gartenbereiche als integraler Bestandteil auch im Hinblick auf Nachhaltigkeit und Klimaresilienz sowie Sozialbindung- und Gefüge implementiert werden. Das Wettbewerbsgebiet umfasst die Flurstücke 350, 351, 362, 362/1, 363, 372 und 374 der Gemarkung Feldkirchen. Die Flurstücke 362, 372 und 374 stehen im Eigentum des Kommunalunternehmens Feldkirchen (KUF); für das Gesamtareal wird eine Entwicklung in Kooperation mit den privaten Eigentümern angestrebt. Das neue Gebiet im Osten des Ortes bietet die Chance der Erweiterung des von Einfamilienhäusern und Doppelhäusern geprägten bisherigen Siedlungsgebiets von Feldkirchen durch verdichtete Bebauung. Für die Lösung der Bauaufgabe sind innovative Konzepte für den gesamten Lebenszyklus der Gebäude gewünscht, insbesondere in Bezug auf Wirtschaftlichkeit, Funktionalität, Barrierefreiheit und sozialer Durchmischung. Besonderes Augenmerk liegt auch auf Vorschlägen für eine zukunftsfähige Lösung für den ruhenden Verkehr sowie auf den Belangen des Klimaschutzes bzw. der Klimaanpassung. Teilnahmeberechtigt sind Architekten, Stadtplaner und Landschaftsarchitekten. Zwingend vorgeschrieben ist eine Bewerbergemeinschaft für Landschaftsarchit",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/890841-2026",
+"source": "TED",
+"first_seen": "2026-12-22",
+"title_es": "Alemania – Servicios de urbanismo – Nichtoffener städtebaulicher Realisierungswettbewerb mit vorgeschaltetem Auswahl- / Losverfahren \"Kirchenfeld II\", Feldkirchen",
+"desc_es": "Objeto del concurso es la planificación urbanística de una zona residencial innovadora y orientada al futuro en \"Kirchenfeld\" en continuación con el núcleo urbano de Feldkirchen. Aquí debe crearse espacio residencial variado y de alta calidad en un área total de aproximadamente 5,21 ha. Además, las áreas libres y de jardín deben desarrollarse como componente integral"
+},
+{
+"num": "PLACE-AIC.2026.SER.10",
+"title": "Servicios de dirección facultativa y coordinación de seguridad y salud de las obras de modificación del Laboratorio de Investigación de Sistemas Energéticos para Vehículos Eléctricos, ubicado en la parcela 2A-3 del Compl",
+"buyer": "Fundación AIC Automotive Intelligence Center -Comisión Ejecutiva",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-19 09:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776778/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "94963",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14249086&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14249088&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71240000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-1/2026 OPP",
+"title": "Enajenación de bienes inmuebles titularidad de la Agencia de\r\nVivienda y Rehabilitación de Andalucía mediante oferta pública\r\npermanente correspondiente al mes de diciembre de 2026",
+"buyer": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2029-01-31 11:00",
+"place": "",
+"url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042517",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "2476538",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · 50 · CPV 70111000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-ADM1-2026-0000004790",
+"title": "Asistencia técnica para la redacción del proyecto de culminación de la rehabilitación sostenible del caserío del Parque de Garaio y acondicionamiento como centro de interpretación de la ZEC de los embalses del Zadorra.",
+"buyer": "Diputación Foral de Álava-Diputado/a de Desarrollo Económico, Innovación y Reto Demográfico",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2026-12-23 23:59",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso769992/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "34155",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14243880&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14243882&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71200000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-CONSER-0353/2026",
+"title": "Constitueix l'objecte de la present licitació la convocatòria i desenvolupament\nd'un Concurs de Projectes amb intervenció de Jurat, sota lema i amb participació\noberta, d'acord amb el que preveu la normativa de contracta",
+"buyer": "Ajuntament de Reus",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-20 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/08285855-1749-4261-b0a3-de27b32d2b70/300977753",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "concurso",
+"value": "35422",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302935774/8BAC1B77CAE65D19C38FD185802347C6",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302935775/4A62D6F81FE562947FBCEEC446A06030"
+],
+"desc": "Concurso de proyectos · Servicios · CPV 71242000, 71000000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-CONTR 2026 0000419258",
+"title": "asist. técnica para redacción de memoria valorada, ebss, df y coord. sys",
+"buyer": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-25 13:59",
+"place": "",
+"url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042844",
+"source": "PLACE (CCAA)",
+"proc": "",
+"kind": "licitación",
+"value": "11027",
+"cur": "EUR",
+"docs": [],
+"desc": "999 · Servicios · CPV 71242000, 71200000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-3463/2026",
+"title": "Redacción del Proyecto de Ejecución y Dirección Facultativa de la rehabilitación de las cubiertas y envolventes de las pistas exteriores PP1 y PP2 del polideportivo de Arrigorriaga (Bizkaia)",
+"buyer": "Ayuntamiento de Arrigorriaga-Alcalde",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-22 13:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776750/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "120210",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14235187&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14235188&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71240000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-AZPILUR24/2026",
+"title": "Contrato para la Redacción del Proyecto y la Dirección de las Obras de Creación de un Hub Orientado a la Economía Azul en el Ámbito de Egidazu (Puerto de Ondarroa).",
+"buyer": "AZPILUR EUSKADI, S.A.M.P.-Consejo de Administración",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-29 13:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso773987/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "100000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14233580&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14233582&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71240000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-SE102000CO2026082",
+"title": "L’objecte és la licitació dels serveis de redacció del projecte, direcció d’obra i direcció d’execució de l’habilitació d’uns espais per a un TechLab al Campus Diagonal-Besòs de la Universitat Politècnica de Catalunya.",
+"buyer": "Universitat Politècnica de Catalunya",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-25 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b7d94728-2d0b-41c5-9356-da78d035a84e/300971001",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "40000",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302933871/500ADBE31B84175CF35ED40E61D4B535",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302932802/01AC47B5AD4C8F28200B2DCC4BF2DD43"
+],
+"desc": "Abierto · Servicios · CPV 71240000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-CONTR 2026 0000415243",
+"title": "asistencia técnica para redacción de mv, ebss, df y csys de las obras c1b1",
+"buyer": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-21 14:59",
+"place": "",
+"url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042765",
+"source": "PLACE (CCAA)",
+"proc": "",
+"kind": "licitación",
+"value": "11027",
+"cur": "EUR",
+"docs": [],
+"desc": "999 · Servicios · CPV 71242000, 71200000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-CSI-2027-25",
+"title": "Servei d'assistència tècnica per a la redacció del projecte bàsic i executiu, posterior direcció d'obra i coordinació de seguretat i salut per la creació d'un Centre de Naixement al Servei d'Obstetrícia i Ginecologia en ",
+"buyer": "Consorci Sanitari Integral",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-22 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/9badb519-13ca-4021-809f-70c2428ea404/300977121",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "18261",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302933447/9E4BEB4D7C06006CCACD7DB822897D96",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302933448/0E2AA9EBDCE9F50B433E955BDB08F2BC"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71000000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-A/SER-008602/2026",
+"title": "Redacción de proyectos de obras de crecimiento de la red educativa: \"Construcción nuevo instituto de Educación Secundaria, Bachillerato y Formación Profesional en Valdemoro\", \"Construcción nuevo instituto de Educación Se",
+"buyer": "Consejería de Educación, Ciencia y Universidades",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-22 23:59",
+"place": "",
+"url": "https://contratos-publicos.comunidad.madrid/contrato-publico/redaccion-proyectos-obras-crecimiento-red-educativa-construccion-nuevo-instituto",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "963210",
+"cur": "EUR",
+"docs": [
+"https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/pcap_0.pdf"
+],
+"desc": "Abierto · Servicios · CPV 71200000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-245.2026.007",
+"title": "Servicio de dirección de las obras relativas al documento refundido de los proyectos de reurbanización, desdoblamiento de colector e implantación de una red tranviaria unificada en la Avenida Diagonal. Fase 2 (Pg. St. Jo",
+"buyer": "Barcelona d'Infraestructures Municipals SA",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-01-28 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c88362c0-4d70-4bf1-97a3-f30cc7281739/300975431",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "6889822",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302928717/2ECE002DD21447C8935FC473DA04C787",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302928719/168542A1261AE2FB3EE97A1A7116DFAE"
+],
+"desc": "Abierto · Servicios · CPV 71520000",
+"first_seen": "2026-12-22"
+},
+{
+"num": "PLACE-HM-2027-17",
+"title": "Concurso de proyectos con intervención de un jurado para seleccionar la mejor propuesta para la contratación de los servicios de redacción y elaboración del proyecto básico de la tercera fase de ampliación del Hospital d",
+"buyer": "Consorci Mar Parc de Salut de Barcelona",
+"country": "ESP",
+"pub": "2026-12-21",
+"deadline": "2027-02-02 11:00",
+"place": "Barcelona",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/39f5e3c7-9c35-42c6-a173-dde100a19ab9/300970409",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "concurso",
+"value": "2479338",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302925710/FECDB600E7E81D04C777212FB0BB4ECC",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302925711/143B6B7155583B1C84C325542FC242D2"
+],
+"desc": "Concurso de proyectos · Servicios · CPV 71242000, 71520000",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/886902-2026",
+"num": "886902-2026"
+}
+],
+"first_seen": "2026-12-22"
 }
 ]
