@@ -841,17 +841,31 @@
 "buyer": "Ayuntamiento de Villamediana de Iregua",
 "country": "ESP",
 "pub": "2026-09-04",
-"deadline": "",
+"deadline": "2027-01-18 23:59",
 "place": "Villamediana de Iregua (La Rioja)",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261345ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "28500",
 "cur": "EUR",
 "desc": "Presupuesto: 28.500,00 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
 "first_seen": "2026-09-12",
-"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261345ES"
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261345ES",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=a9zDHHY4elAm%2B3jvoAMRVqk0lruwUd6UluTSSZvvnZ8wi13iKtq/YgWqj/w%2BEcyo36yMg6VGtMj1E9cHbCRreJjs%2BcnSKXD/IPeWOugDS6wC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6oyHwfNedpezjiiejThZNBQeaRWYByHcuTBxiHDmoof%2BiEBcjso/LybQsvnrmWT7fXC2omRbdMJBv4y2w6sAockdWdIq/R3pLw9e7ZSCidyCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n4wYgCG0ujc9J4Y9ISnMoIJekvFH2FT9/GIGrfNixs5x9bE5z/BYpZHIhpLnaUSjHpRuKCoGtxS9LESniFveTA6KLsxJBwI0UXVTFTuVRZoC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/BRTLvgTD7j1uBWvrL0c5GnVDPY%2BIF3Q3Y9aCSrcsxbWhfYaVKwSqEuVU46yXStpjR9yR9nApxacisD2Ng6XNci07vU3yBVPGw2z3KuUIb61aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=87Egb0QjuMjAd3LRQWH1n/nJwCZYpdzmovGjNFXRf12jwUvUqn0aIH2gF9UxCI4/fe4dUJMFTk3bSQFbltl41q%2BhkxfaG7mqodmc5G/%2BZ0w//q7NB2iMZvNyf0xrJmjt"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nTU20rWayFVQFSeKCRun4Q%3D%3D",
+"num": "PLACE-3515/2026"
+}
+]
 },
 {
 "num": "COAVN-20261346ES",
@@ -3109,7 +3123,7 @@
 "title": "CATEGORÍA 4: Redacciones de proyectos y/o direcciones facultativas y otros servicios de arquitectura, construcción, ingeniería e inspección con valor estimado entre 180.001 € y 240.000 €.",
 "buyer": "Consejo de Gobierno Insular del Cabildo Insular de Tenerife",
 "country": "ESP",
-"pub": "2026-12-07",
+"pub": "2026-12-23",
 "deadline": "2029-08-04 23:59",
 "place": "Canarias",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kXmTZC5vFfGcCF8sV%2BqtYA%3D%3D",
@@ -3121,8 +3135,8 @@
 "docs": [
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F2x36n79ul7fY7J/wMbn7J/YwtzQz142gute2af7LABfz/1MtNQPLg95P3tWoH706p%2BFCmXAaB6NlIwFHPyHrBcf%2BybIs0zc6trtL7p13zY//q7NB2iMZvNyf0xrJmjt",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=AAfgENEAD8VRvr2ndaJafKd72tJtU9U0%2BRCiZJvHvvOiSYnzotpRhDY6WuF9is5sG6JooAO/xdMimeeMlj6%2BFYRhNN5%2BgWfAqUf03Bx5rEWB0nvVKRzfe4rpHcnlPhSZ&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=WyWJcJG9Te8BKwoXr3IX9qNYXlro7LsvbDqo3iTdiX5XhsPE6zZleJOtymP%2BRlTrKlJ%2B2ECjYwh0s/IUwGDGbfcEpDnk2Yc8S/zCO8Qis7MZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=U6eIwGzn/UbRAsTDyRrKVvVEmtQuw%2BezIarcufNjevUicBkIbjmA/pmvVm%2Bvcod%2B0aK0wrQ%2BPSlbZjSr7Oyqti1wjT3LMmzX/xjEdjEeoHWB0nvVKRzfe4rpHcnlPhSZ"
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=U6eIwGzn/UbRAsTDyRrKVvVEmtQuw%2BezIarcufNjevUicBkIbjmA/pmvVm%2Bvcod%2B0aK0wrQ%2BPSlbZjSr7Oyqti1wjT3LMmzX/xjEdjEeoHWB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=WyWJcJG9Te8BKwoXr3IX9qNYXlro7LsvbDqo3iTdiX5XhsPE6zZleJOtymP%2BRlTrKlJ%2B2ECjYwh0s/IUwGDGbfcEpDnk2Yc8S/zCO8Qis7MZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
 ],
 "desc": "Restringido · Servicios · CPV 71240000, 71000000",
 "first_seen": "2026-09-12"
@@ -4136,7 +4150,7 @@
 "title": "Categoría 3: Redacciones de proyectos y/o direcciones facultativas y otros servicios de arquitectura, construcción, ingeniería e inspección con valor estimado entre 120.001€ y 180.000 €.",
 "buyer": "Consejo de Gobierno Insular del Cabildo Insular de Tenerife",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-23",
 "deadline": "2029-08-04 23:59",
 "place": "Tenerife",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BQYQSHHzXLdPpzdqOdhuWg%3D%3D",
@@ -4408,7 +4422,7 @@
 "title": "Categoría 2: Redacciones de proyectos y/o direcciones facultativas y otros servicios de arquitectura, construcción, ingeniería e inspección con valor estimado entre 60.001 € y 120.000€.",
 "buyer": "Consejo de Gobierno Insular del Cabildo Insular de Tenerife",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-23",
 "deadline": "2029-08-04 23:59",
 "place": "Canarias",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XcibYRcXFTm2gkLQ8TeYKA%3D%3D",
@@ -4452,7 +4466,7 @@
 "title": "Categoría 1: Redacciones de proyectos y/o direcciones facultativas y otros servicios de arquitectura, construcción, ingeniería e inspección con valor estimado inferior a 60.000 €.",
 "buyer": "Consejo de Gobierno Insular del Cabildo Insular de Tenerife",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-23",
 "deadline": "2029-08-04 23:59",
 "place": "Tenerife",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Njgxd%2FwenFv%2Fa9DgO%2BoYKQ%3D%3D",
@@ -4464,8 +4478,8 @@
 "docs": [
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EefrYcss8qoEcSfFd2mIesQ0/lLX/tF5ezdiIjIDz4JHoZH3TdRuGKUhStKcyPI4euLbsti4rCZ98hqOrZxAKA5067Rp41f36kQx//JBSCFJOVDbGCDM%2BMigrvuVS7Rv",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=IH3L9EnQ8QVGvNDb57jgFwPlxoXcyZnl6AKphs%2BKzMko9niyI49AvE013DYns4EZc2hXY7IJcSdKVXBon0sA3HQVs0Sv103VmDKLyIbW2boZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=kQ4Oy1DWeANzCHqH532SV2QFmwKuUwBlXjN3ebnqGHYSN/LSfe%2BW/U6FldDpaFvGU4EDOieTRVX8gNkwXwbKh1bysM5q1SMZccwTXJ5eGKj6CYyL7SIrUOBFfNf52ZqA&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4Od%2BhMumHxPMo3r9D5SIgvHXZgO0Vrptxcc4KupXgddPCfpuMarJYgVh7oZYdffPZU/bHXY1SYzQIxg9UQ3WudTI4HEzfgRx1Aaap74sr0iB0nvVKRzfe4rpHcnlPhSZ"
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4Od%2BhMumHxPMo3r9D5SIgvHXZgO0Vrptxcc4KupXgddPCfpuMarJYgVh7oZYdffPZU/bHXY1SYzQIxg9UQ3WudTI4HEzfgRx1Aaap74sr0iB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=kQ4Oy1DWeANzCHqH532SV2QFmwKuUwBlXjN3ebnqGHYSN/LSfe%2BW/U6FldDpaFvGU4EDOieTRVX8gNkwXwbKh1bysM5q1SMZccwTXJ5eGKj6CYyL7SIrUOBFfNf52ZqA&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
 ],
 "desc": "Restringido · Servicios · CPV 71240000, 71000000",
 "first_seen": "2026-09-12"
@@ -11482,7 +11496,7 @@
 "title": "Acuerdo marco de servicios de asistencia técnica en materia de redacción de proyectos y dirección de obras para la Dirección de Infraestructuras.",
 "buyer": "Gobierno de Zaragoza",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-23",
 "deadline": "2027-01-07 12:59",
 "place": "Zaragoza",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RM7i71u%2ByBgzjChw4z%2FXvw%3D%3D",
@@ -25747,8 +25761,8 @@
 "title": "Obras de la Fase I del edificio de usos múltiples en la Plaza de la Villa de Las Navas del Marqués (Ávila)",
 "buyer": "Consejería Delegada de Montes de las Navas, S.A.",
 "country": "ESP",
-"pub": "2026-11-23",
-"deadline": "2026-12-09 23:59",
+"pub": "2026-12-23",
+"deadline": "2027-01-11 23:59",
 "place": "Ávila",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OMRt7LRRybjgL1BHd3qjQA%3D%3D",
 "source": "PLACE",
@@ -25757,8 +25771,9 @@
 "value": "956267",
 "cur": "EUR",
 "docs": [
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=21Ul73qZjyHOjtkK7pYyipH3ybj6H3DV4ZKKt2%2BoIdeVRYTG3AlNAtrSPGnHpxlf%2Bx3MHU5nK5Q5%2Buby8h2iZCerrs%2Bc1vLk6ZXAdy2J4tHVTD3T98KC0nSgQFM0q%2B5s",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3RlEOggsicN8owteC1XeB7ykE/9vXudfuW4EXTC3VvILjIHhWf3%2B62%2B/PLSzE9N/DNDeCAHNVOuDl/3FA1019lnfLkRa01TEQwoI9vuYB/cC1/zDIE0Kw/PWNnLS0Z0z"
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5E5YzDK0ufkVHsEX1navCSrdN/Wz8vPbuHvfEOLAXDs7S1k%2BjvZNJenfeg1PooLEPmFPz89erAbhB0UXfyDSUcLSQDO%2BT19Zfg8Jl4ICJjtt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=73d7I6ZJbKvZjtYSUkvHVQa%2BkYDxDPjHd18IvPzS82XS5hsUNe9tDi4qshokes2uYSj%2BbZqs5/u21652HWEWK/5LZQcxbHCnUuW%2BTuQA3iP3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vjjVzWodNeAzM7V3HXtCGMqFxOgLkIp4QM/aAI2zWm514hxY1XKSvYq0vsxJ%2BQelmz5P5wDAiGDzmlh4m0%2BV3/K1ngNqpg0H4tvaNVWUrD2B0nvVKRzfe4rpHcnlPhSZ"
 ],
 "desc": "100 · 8 · CPV 45210000",
 "first_seen": "2026-10-19",
@@ -33129,8 +33144,8 @@
 "title": "Contrato para la redacción del proyecto de recrecido de taludes de la fase V del Depósito Controlado de Colmenar Viejo, Estudio de Impacto Ambiental y demás documentación para solicitar modificación sustancial de la AAI ",
 "buyer": "Junta de Gobierno de la Mancomunidad de Municipios del Noroeste",
 "country": "ESP",
-"pub": "2026-11-06",
-"deadline": "2026-11-23 19:00",
+"pub": "2026-12-23",
+"deadline": "2027-01-14 19:00",
 "place": "Madrid",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XLhqg6J2VBt%2BF6L2uCfUWg%3D%3D",
 "source": "PLACE",
@@ -33139,9 +33154,9 @@
 "value": "119000",
 "cur": "EUR",
 "docs": [
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=arAk9L4DqlFt63nb28JoXJaCbaMk5DD41VNqptSCT5jBAywwgJmdwETm4Y4xveUYncULOrX/4jpwAPvu37WaTOk7c4ja0QkfmZQvbLpTO9T3GVhXrFFqN7yFncy7YfRK",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gn3wrGmLj6KIGit3bUm4gYPFk/6RPDPfP2eK1YzMrA94ru%2B08fD9N7GTt3QIW3/J9mHBFUL6d0TutFlruk9VyJ0rYsnE63x0lavsXPwTpOaHAj0WEJrB5sP7amrh2jBD",
-"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XuTwjMY97XNBb7llccMQ1avrfi7GE4R9fxMs60TZzYIeQDEx%2BrE2TjelNn1CfN/T7ZnJEv0l2d/H0mLFny/HJ8fZ0TCZXi5HDfFaPyt2jcr3GVhXrFFqN7yFncy7YfRK"
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KpDsseSmxzlrlAkNiAoksx96g6UkfMqhYSmLuZeCSQ2vcLxvfseKs7eGAnTaMyNGhb5AbKDvqzCVULOvmjG//1/GfjeOVrGRqTZKbe1N43/3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=48fM7/eG148VGpR1QNCvWFaS4HgPL8uKnNTeJJq4ESZ9i5kBFJrHt4SI%2B2aiKH4TFCrS3QGi8zlzF0GPYGuOazdVOgNUAXV22EqbI5neyW%2B1aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=taN%2BgoeLJ6yy6rdkcheDoSZfReCMnM8mzRoIu3wq1RaKIcjEH%2B7DvOJPI73ovfZce0xnKPRMglGNlaKpDC%2BFBVdo7LNMeTzuTj3yO6Aoplh45ClyWkoJ44mKM70IFcOu"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71000000",
 "first_seen": "2026-11-02"
@@ -40782,8 +40797,8 @@
 "title": "Concurso de Proyectos, con intervención de Jurado, para la Recuperación de las Bajadas Cubiertas del Palacio Real de Madrid y su conexión con el Campo del Moro.",
 "buyer": "Secretaría General de Agenda Urbana, Vivienda y Arquitectura",
 "country": "ESP",
-"pub": "2026-11-19",
-"deadline": "2027-01-25 14:00",
+"pub": "2026-12-23",
+"deadline": "2027-02-25 14:00",
 "place": "Madrid",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uN%2FqF64YcKMIYE3ZiZ%2BxmQ%3D%3D",
 "source": "PLACE",
@@ -40804,11 +40819,11 @@
 "alt": [
 {
 "source": "COAVN estatal",
-"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261801ES",
-"num": "COAVN-20261801ES"
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262091ES",
+"num": "COAVN-20262091ES"
 }
 ],
-"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261801ES"
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262091ES"
 },
 {
 "num": "PLACE-CMBIT1626_CP",
@@ -45615,7 +45630,7 @@
 "title": "Servicio de redacción del Proyecto de renovación del Ramal de Mazarrón Puerto (MU/Mazarrón)",
 "buyer": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-22",
 "deadline": "2027-01-27 13:00",
 "place": "Murcia",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cpXylOG1xxT10HRJw8TEnQ%3D%3D",
@@ -48348,6 +48363,11 @@
 "source": "PLACE",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9982E2NWASpVq4S9zvaQpQ%3D%3D",
 "num": "PLACE-743/2026"
+},
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vKWvwfBQGid4zIRvjBVCSw%3D%3D",
+"num": "PLACE-1714/2026"
 }
 ]
 },
@@ -49226,8 +49246,8 @@
 "title": "Servicio de redacción de proyecto, estudio de seguridad y salud, certificado de eficiencia energética y dirección de obras de sellado del perímetro de ventanales y otras actuaciones para mejora de la envolvente del edifi",
 "buyer": "Consejería de Economía, Empleo y Transformación Digital",
 "country": "ESP",
-"pub": "2026-12-11",
-"deadline": "2026-12-28 23:59",
+"pub": "2026-12-22",
+"deadline": "2027-01-07 23:59",
 "place": "Badajoz",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uUoE74cDAmTIGlsa0Wad%2Bw%3D%3D",
 "source": "PLACE",
@@ -49499,8 +49519,8 @@
 "buyer": "Dirección General de Administración Local y Despoblación",
 "country": "ESP",
 "pub": "2026-11-27",
-"deadline": "",
-"place": "",
+"deadline": "2027-01-18 09:30",
+"place": "Navascues",
 "url": "https://hacienda.navarra.es/sicpportal/mtoFichaAnuncioPrevisto.aspx?cod=261127105711EB289165",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -49509,7 +49529,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71300000, 71317210, 71221000, 71247000",
-"first_seen": "2026-11-28"
+"first_seen": "2026-11-28",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260424N",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260424N",
+"num": "COAVN-20260424N"
+}
+]
 },
 {
 "num": "PLACE-DO. UR-20242",
@@ -53821,8 +53849,8 @@
 "title": "Redacción del Proyecto de Rehabilitación Fase II del Convento de San José (Caravaca De La Cruz) para Uso Turístico y Cultural, y Dirección Facultativa de las obras, incluyendo la Coordinación de Seguridad y Salud.",
 "buyer": "Instituto de Turismo de la Región de Murcia (ITREM)",
 "country": "ESP",
-"pub": "2026-12-10",
-"deadline": "2026-12-30 23:59",
+"pub": "2026-12-23",
+"deadline": "2027-01-08 23:59",
 "place": "Murcia",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JqR5r3uyyHZ4zIRvjBVCSw%3D%3D",
 "source": "PLACE",
@@ -54227,7 +54255,7 @@
 "title": "Servicio de Arquitectura e Ingeniería por equipo facultativo,\r\npara la Redacción de los Proyectos de obra nueva y la Dirección de las Obras para la Construcción del nuevo Consultorio\r\nAuxiliar de Sant Jordi, como edifici",
 "buyer": "Departamento de Salud de Vinaroz. Dirección Económica-Gerencia",
 "country": "ESP",
-"pub": "2026-12-09",
+"pub": "2026-12-22",
 "deadline": "2026-12-28 23:59",
 "place": "Castellón/Castelló",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lQBWmTrY8vE2wEhQbcAqug%3D%3D",
@@ -55101,7 +55129,7 @@
 "title": "Proyectos y dirección de obras de la ampliación de talleres en las instalaciones de TUSSAM.",
 "buyer": "Comisión Ejecutiva de Transportes Urbanos de Sevilla, SAM",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-22",
 "deadline": "2027-01-05 14:00",
 "place": "Sevilla",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o7j39cWsK6NrSd8H4b2soA%3D%3D",
@@ -57059,7 +57087,7 @@
 "country": "ESP",
 "pub": "2026-12-18",
 "deadline": "2027-01-13 18:00",
-"place": "",
+"place": "Arrasate",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771833/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -57071,7 +57099,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14200243&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71000000",
-"first_seen": "2026-12-19"
+"first_seen": "2026-12-19",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260421G",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260421G",
+"num": "COAVN-20260421G"
+}
+]
 },
 {
 "num": "PLACE-OC03/26",
@@ -57791,7 +57827,7 @@
 "country": "ESP",
 "pub": "2026-12-21",
 "deadline": "2027-01-19 09:00",
-"place": "",
+"place": "Amorebieta-Etxano",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776778/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -57803,7 +57839,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14249088&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71240000",
-"first_seen": "2026-12-22"
+"first_seen": "2026-12-22",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260427B",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260427B",
+"num": "COAVN-20260427B"
+}
+]
 },
 {
 "num": "PLACE-1/2026 OPP",
@@ -57890,7 +57934,7 @@
 "country": "ESP",
 "pub": "2026-12-21",
 "deadline": "2027-01-22 13:00",
-"place": "",
+"place": "Arrigorriaga",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776750/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -57902,7 +57946,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14235188&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71240000",
-"first_seen": "2026-12-22"
+"first_seen": "2026-12-22",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260426B",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260426B",
+"num": "COAVN-20260426B"
+}
+]
 },
 {
 "num": "PLACE-AZPILUR24/2026",
@@ -57911,7 +57963,7 @@
 "country": "ESP",
 "pub": "2026-12-21",
 "deadline": "2027-01-29 13:00",
-"place": "",
+"place": "Ondarroa",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso773987/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -57923,7 +57975,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14233582&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71240000",
-"first_seen": "2026-12-22"
+"first_seen": "2026-12-22",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260425B",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260425B",
+"num": "COAVN-20260425B"
+}
+]
 },
 {
 "num": "PLACE-SE102000CO2026082",
@@ -58201,7 +58261,7 @@
 "title": "Redacción del Proyecto de Ejecución, en desarrollo del proyecto básico que se facilita, y Dirección Facultativa de la obra para la adecuación de la parcela y la reforma interior del albergue juvenil de Arbejal, en Palenc",
 "buyer": "Consejería de Desregulación, Familia y Ayudas Sociales de la Junta de Castilla y León",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-22",
 "deadline": "2027-01-29 15:00",
 "place": "Palencia",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=K%2Foo5rEs%2FXt%2FP7lJ7Fu0SA%3D%3D",
@@ -59187,7 +59247,7 @@
 "title": "30.1312/26; CV-V-26013 Control y vigilancia de la obra OC-V-26013; Rehabilitación del firme de la autovía V-30, del p.k. 0+000 al 10+500, margen derecha, calzada principal y vía colectora-distribuidora. Provincia de Vale",
 "buyer": "Dirección General de Carreteras",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-23",
 "deadline": "2027-04-01 19:00",
 "place": "Valencia/València",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jGq5xoAdy4J%2FR5QFTlaM4A%3D%3D",
@@ -59278,8 +59338,8 @@
 "title": "Redacción del proyecto, estudio de seguridad y salud, dirección facultativa y coordinación de seguridad y salud de obras de prevención de inundaciones y adaptación al cambio climático, profundización de arroyo Sotillo y ",
 "buyer": "Junta de Gobierno Local del Ayuntamiento de Alcalá del Valle",
 "country": "ESP",
-"pub": "2026-12-18",
-"deadline": "2027-01-02 23:59",
+"pub": "2026-12-23",
+"deadline": "2027-01-07 23:59",
 "place": "Cádiz",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4RVThREm43vVGIpKDxgsAQ%3D%3D",
 "source": "PLACE",
@@ -59292,7 +59352,7 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lSLCuEx9aRwzjUzw6RgOSSLpV2ox1A3vOKNQ/JQXpwYNYViobcqiTnorQneGJ2BNOZ/JoDD5jRUti9ycmPIMi0g6k9qiKkB7wMYYvQepRR8C1/zDIE0Kw/PWNnLS0Z0z",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LOGicybgZFjQU15GYJvxQUK3TwkzNShSBveX0HEZMUjzpMIfYfheN/fDydPfNLxcFad6Cb66ldfiB1HShGimmsto8WP6r6e/azuP3FwzcV8ZyAJWGsSt0OzTSTyw9JAs"
 ],
-"desc": "Abierto · Servicios · CPV 71240000, 71300000, 71313000, 71322000",
+"desc": "Abierto · Servicios · CPV 71240000, 71322000, 71300000, 71313400",
 "first_seen": "2026-12-23"
 },
 {
@@ -59374,7 +59434,7 @@
 "title": "Prestación del servicio de vigilantes de seguridad en el edificio del CENTRE D'ART IVAM-CADA-ALCOI",
 "buyer": "Junta de Gobierno del Ayuntamiento de Alcoy",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-23",
 "deadline": "2027-01-08 12:00",
 "place": "Alicante/Alacant",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KxR6Wpjk%2B6mHCIsjvJ3rhQ%3D%3D",
@@ -59440,7 +59500,7 @@
 "title": "Servicio de vigilancia y seguridad del edificio de las Cortes de Castilla y León y seguridad externa de altos cargos",
 "buyer": "Mesa de las Cortes de Castilla y León",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-22",
 "deadline": "2027-01-15 23:59",
 "place": "Valladolid",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TEBAU4%2B46CiHCIsjvJ3rhQ%3D%3D",
@@ -59544,7 +59604,7 @@
 "title": "Servicio de seguridad y vigilancia de las instalaciones del Edificio Administrativo de Servicios Múltiples de Cáceres.",
 "buyer": "Consejería de Educación, Ciencia y Formación Profesional",
 "country": "ESP",
-"pub": "2026-12-17",
+"pub": "2026-12-22",
 "deadline": "2027-01-04 23:59",
 "place": "Cáceres",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u7jFQPk8DVzIGlsa0Wad%2Bw%3D%3D",
@@ -59823,7 +59883,7 @@
 "title": "Servicio de vigilancia y seguridad en el edificio de la Delegación de Economía y Hacienda en Salamanca y otras unidades administrativas de la Administración del Estado, sito en Pl. de la Constitución, nº 1, de Salamanca.",
 "buyer": "Persona Titular de la Delegación de Economía  y Hacienda en Salamanca",
 "country": "ESP",
-"pub": "2026-12-16",
+"pub": "2026-12-23",
 "deadline": "2027-01-15 14:00",
 "place": "Salamanca",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pkpxoUG5Lty7JOCXkOhcDg%3D%3D",
@@ -60144,7 +60204,7 @@
 "country": "ESP",
 "pub": "2026-12-22",
 "deadline": "2027-01-26 14:00",
-"place": "",
+"place": "Zuia",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767405/es_doc/index.html",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -60156,7 +60216,15 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14265221&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71240000",
-"first_seen": "2026-12-23"
+"first_seen": "2026-12-23",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260431A",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260431A",
+"num": "COAVN-20260431A"
+}
+]
 },
 {
 "num": "PLACE-16149334",
@@ -60408,6 +60476,860 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71242000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-566/2026",
+"title": "el contrato tiene por objeto la contratacion de los servicios profesionales para la redaccion de Proyecto Basico y de Ejecucion Direccion Facultativa y Coordinacion de seguridad y salud  para la construccion de seis vivi",
+"buyer": "Alcaldia del Ayuntamiento de El Castillo de las Guardas",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-06 23:59",
+"place": "Sevilla",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YgEUEqJCjk3ECtSnloz%2BZQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "48560",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A5zh2%2BYo4AXH6/jV/9Wpl5X845Ve4w8WYcXPAT6bYRxXnbjfXMLbTm7gF8zXZs2JJWNFF6aB9I6yBQWXDkacOFAWbdSth%2BgbsndoV/Y//Zp7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qerKtE3ixTnxcgbgBLKVjl2qLOql%2BJIZi0DygmKVuw9ctOtRnrTlusfwB2ksPVXvlyAuY0Sr9fLihxh9dhtZcqsPLeBiXCZzY%2Bg3xSoueurVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IYldEG3dV41gI75mbgKsr9QBOYXXDwRw8yB5TPqXFbcApmN7WVqjg8UdU3qqdwZuYaU4NAnP33ARukLzn6QElkLlOfbz9oqXtVG68XwXQ3j6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ljdIZD%2B%2BRcaGSkmgxSUGQ3tLanlUWywEuLhlKQGnW674Fa/r%2ByICSOOhRjI/0XGZ/uKDDfZRyvRYRAoBFdVi88kcvjaU/AcNIkjfePnWTCGCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=y1cCjWnjZODyYjwncvCA9jh1k/LCwEUJYbmYHgbmT7zj6n18bbmzGSwEKbg9jFsD0iyu76IgNRETNrRlsaa2%2BLRD7gT00%2BT1FSQHIZAvppfDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IrYBlC1i3GIznHQ8eJ3OFEAmNXq314T9bwqPlag3nQxHLaRANBdyjLTPnV9JOuYdv1xZH5mxgAvWmJfkjBtvpOv7S0PKqL5yKDS4Qfm7iEH3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fWh/oFEtvOL4fshOilgm6EWRhA5iMmRLBEMKU%2BIqbNNAxRmSw2JbaJXbeZ%2BTGLp5/h85X4JPATqDExPycAw36Q19/QDC6MWV5bfMiBsJDFwC1/zDIE0Kw/PWNnLS0Z0z"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000, 71317210, 71242000, 71247000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262086ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262086ES",
+"num": "COAVN-20262086ES"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260419N",
+"title": "Contrato de servicios para la redacción del proyecto de ejecución y en su caso, dirección facultativa y coordinación de seguridad y salud de unidades de hospitalización en el centro B del Hospital Universitario de Navarr",
+"buyer": "Servicio Navarro de Salud - Osasunbidea",
+"country": "ESP",
+"pub": "2026-12-17",
+"deadline": "2027-02-01 23:59",
+"place": "Pamplona",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260419N",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260419N",
+"source": "COAVN Euskadi-Navarra",
+"proc": "abierto",
+"kind": "licitación",
+"value": "1036000",
+"cur": "EUR",
+"desc": "Presupuesto: 1.036.000,00 Euros (IVA excluido) · Publicado en: www.navarra.es (17/12/2026)",
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261216150128725AF9D3",
+"num": "PLACE-3184_INF 2026-11"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260420N",
+"title": "Contrato de servicios para la redacción del proyecto de ejecución y en su caso, dirección facultativa y coordinación de seguridad y salud, de la reforma ampliación del servicio de urgencias y nuevo servicio derehabilitac",
+"buyer": "Servicio Navarro de Salud - Osasunbidea",
+"country": "ESP",
+"pub": "2026-12-17",
+"deadline": "2027-02-04 23:59",
+"place": "Tudela",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260420N",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260420N",
+"source": "COAVN Euskadi-Navarra",
+"proc": "abierto",
+"kind": "licitación",
+"value": "803500",
+"cur": "EUR",
+"desc": "Presupuesto: 803.500,00 Euros (IVA excluido) · Publicado en: www.navarra.es (17/12/2026)",
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612161434148C957F93",
+"num": "PLACE-3184_INF 2026-05"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260422G",
+"title": "Asistencia técnica para elaborar y redactar un nuevo Plan Director para la restauración y mejora de la conectividad de los espacios naturales en el entorno de la Bahía de Txingudi",
+"buyer": "Gobierno Vasco - Eusko Jaurlaritza",
+"country": "ESP",
+"pub": "2026-12-17",
+"deadline": "2027-01-25 14:00",
+"place": "Hondarribia",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260422G",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260422G",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "120000",
+"cur": "EUR",
+"desc": "Presupuesto: 120.000 euros (IVA excluido) · Publicado en: www.euskadi.eus (17/12/2026)",
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260423N",
+"title": "Redacción proyecto y Dirección ObraAccesibilidad del Barrio Lizarra",
+"buyer": "Estella Ayuntamiento",
+"country": "ESP",
+"pub": "2026-12-18",
+"deadline": "2027-01-04 23:59",
+"place": "Estella",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260423N",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260423N",
+"source": "COAVN Euskadi-Navarra",
+"proc": "abierto",
+"kind": "licitación",
+"value": "42794",
+"cur": "EUR",
+"desc": "Presupuesto: 42.794,01 Euros (IVA excluido) · Publicado en: www.navarra.es (18/12/2026)",
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261218122330BB73B0B7",
+"num": "PLACE-3023_245526J"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260428A",
+"title": "Oferta de empleo público del Ayuntamiento de Vitoria-Gasteiz para el año 2026",
+"buyer": "Ayuntamiento de Vitoria-Gasteiz",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "",
+"place": "Vitoria-Gasteiz",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260428A",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260428A",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: B.O.T.H.A. (23/12/2026)",
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260429A",
+"title": "Acuerdo 851/2026, de 9 de diciembre, del Consejo de Gobierno Foral. Aprobar la segunda oferta de empleo público de la Diputación Foral de Álava para el año 2026",
+"buyer": "Diputación Foral de Alava",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "",
+"place": "Vitoria-Gasteiz",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260429A",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260429A",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: B.O.T.H.A. (23/12/2026)",
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260430G",
+"title": "Aprobar la Oferta de Empleo Público para el año 2026, en los términos que se recogen en el anexo",
+"buyer": "Hernani Ayuntamiento",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "",
+"place": "Hernani",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260430G",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260430G",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Publicado en: B.O.G. (23/12/2026)",
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260432N",
+"title": "Redacción del proyecto y, en su caso, dirección de obra para la reforma de los edificios de El Ferial y La Contienda en Larra-Belagua financiado con fondos europeos provenientes del programa: INTERREG VI-AESPAÑA-FRANCIA-",
+"buyer": "Navarra Impulsa Cultura, Deporte y Ocio, S.L (NICDO)",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-18 12:00",
+"place": "Larra-Belagua",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260432N",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260432N",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "",
+"cur": "",
+"desc": "Presupuesto: 54.000,00 Euros (IVA excluido) · Publicado en: www.navarra.es (23/12/2026)",
+"first_seen": "2026-12-23"
+},
+{
+"num": "COAVN-20260433B",
+"title": "Servicio de redacción de proyecto técnico para ejecución de itinerario accesible",
+"buyer": "Elantxobe Ayuntamiento",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-22 14:00",
+"place": "Elantxobe",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260433B",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260433B",
+"source": "COAVN Euskadi-Navarra",
+"proc": "",
+"kind": "licitación",
+"value": "354641",
+"cur": "EUR",
+"desc": "Presupuesto: 354.641,75 euros (IVA excluido) · Publicado en: www.euskadi.eus (23/12/2026)",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PA-34743",
+"title": "Altopascio (LU), rilancio del centro storico a partire da via Cavour",
+"buyer": "",
+"country": "ITA",
+"pub": "2026-12-23",
+"deadline": "2027-02-15",
+"place": "Toscana",
+"url": "https://www.professionearchitetto.it/concorsi/notizie/34743/altopascio-lu-rilancio-del-centro-storico-a-partire-da-via-cavour",
+"source": "professionearchitetto.it",
+"proc": "",
+"kind": "concurso",
+"desc": "concorso di idee · Concorso di idee · Montepremi: 9.000 euro · Consegna entro il 15 febbraio 2027, ore 12 · Il Comune di Altopascio (Lucca) ha bandito un concorso di idee in unica fase per rigenerare il centro urbano, a partire da via Cavour. Si cercano soluzioni flessibili per ripensare pavimentazioni, arredo urbano, verde e mobilità, sostenere il commercio di vicinato, garantire l'accessibilità e ricucire le relazioni con il patrimonio storico.",
+"first_seen": "2026-12-23",
+"title_es": "Altopascio (LU), relanzamiento del centro histórico a partir de via Cavour",
+"desc_es": "concurso de ideas · Concurso de ideas · Premio: 9.000 euros · Entrega antes del 15 de febrero de 2027, 12:00 · El Comune di Altopascio (Lucca) ha convocado un concurso de ideas en fase única para regenerar el centro urbano, a partir de via Cavour. Se buscan soluciones flexibles para repensar pavimentaciones, mobiliario urbano, espacios verdes y movilidad, apoyar el"
+},
+{
+"num": "PLACE-1035/2026",
+"title": "Redacción proyectos básicos y de ejecución, dirección facultativa de obras y coordinación de seguridad y salud para reforma de los caminos:Casa Catana,Tierras Nuevas,Las Rejas, Guariño, La Torre, Los Pajaritos. La Ponza,",
+"buyer": "Alcaldía del Ayuntamiento de San Juan del Puerto",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-07 23:59",
+"place": "Huelva",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=g0e4fZKZyniTylGzYmBF9Q%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "146481",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=idlA0fBBB8tKVLDAe0Az5pqC%2Bsr1QZzHcY1AXu44svd4sE3mkmGnzbio/5uBno6IPLUlumAYKIXQtr8YKEJRCT4T6v5L5QQxMjrzbw0818q1aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DnVZlAVxGn8N1dyqm9N5k%2B7gF4qdJxMpUPS8hn462VwOA7lqxsxgQ8SY7UxKEPYv%2Bwc6nWW4j%2BXrp%2BE54e54uj0ks9r8VyYljdrjh5ScbnHfdyQgZAdTm3EfcUAC7CJ6"
+],
+"desc": "Abierto · Servicios · CPV 71200000, 71242000, 71240000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-5620/2026",
+"title": "Contracte de serveis consistent en la redacció del projecte de xarxa municipal de refugis climàtics d'Inca.",
+"buyer": "Junta de Gobierno del Ayuntamiento de Inca",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-07 23:59",
+"place": "Illes Balears",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HnGR58mI7QTIGlsa0Wad%2Bw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "42688",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zju//pSjtVmXVLF2GjyHetTZ1DKlN0r3igQz3DB5U2OaB3JSJ6hSTFkm4go8VpefxC/0n2FzCqWn4y1mCHxis/YGev4CtNcVgydKvV8y1vf3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WvONQBzJ5qpTw58UktMWP7Tf0ebs4/YqdZ1lFq2Tl1O4U4H9PbnVH%2BE6qgGXumTfG15Kj71epWodylCsXXh5a3oentXUKOetjdS11h2D9k33GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gVxf7%2Bz1RwRCTn3PxK4RRNNkoCarisJ/i6PMVL2PSNvqhtV2NjfDGFR7%2BPNdKDQTfViGBAq8yXQAAxJE6i2iueCjyArn%2BtkQ7EVh0wv0%2BWGB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qYpqfbBOlb9OEXX2FAM/AAyIRsrau973WG3X6mU3jjAXeEwVP%2BiV/RraU96XOZCpfaeWr8inYW5%2BvSopAZa4QnkLxnNoIp94jzewd7HldnOB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3JAvpyrbFa9B6NkbtYZc9Cs8p78/xWL4rF2ZCf%2BKB4HbX0qKjWB90pTQU8eY/dLdHg7IgB7QL5o9qL348TmMADhw3V8RVjHsbUrEj9Yumuz3GVhXrFFqN7yFncy7YfRK"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71420000, 71410000, 90712100",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-15/2026",
+"title": "Servicio de seguridad de los edificios de titularidad o adscritos al Instituto Municipal de Desarrollo Económico y Empleo de Córdoba.",
+"buyer": "Consejo Rector del Instituto Municipal de Desarrollo Económico y Empleo de Córdoba",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-07 23:59",
+"place": "Córdoba",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EeKlkOeIoGMwYTJJ03sHog%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "81468",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=isBkKGmbyIqYs4AouU/K5WksF4IyevOVF651EAdEKEauhcap2vTbBk9xxzylqhlhnnZS/y3nqb/4DMgdieQIe5junGwUUDsmIfFT6SDAKs36CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2eI8%2Byp8mvuHI3E9yOVcL4q/9LXK0Qfw5elc/vXg/e79kyqu8MNeshqgeiZ5DX%2BdIbSdz1iAM0oa7nOoYP29iAA8pNTeE6dTukDCnHd6g%2BGHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VlZCiyKrvkEbZs%2BN/j4tt4rOOUSmGsWz37pRfhO7Crsmw9IwuJJuDTbQD5qCFFNiM/ms%2BvZVHdgtXiZmRYpNSOr14YKuL2f/dIV4Sbo7kC2HAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TTjBsy9i6z6uCW9CegetiBJB7lqaXPqOV17Vcu94Cj8yrY22U6bn7FiiE191RQSbo4iLssaWsGN0ZDkoBHFb3rdxYrMHekmL1iY8BQSCGxVt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9A6e90uzu3%2BPhILdVCExdIsJnjXhZ66EAbjufCPjQQzIGfpYPqlzwXesmfE/Cu4xl75NppDFDaavGjZJ0X4DdVhWcEcijcC4VKI3ebGUNpfVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZQ/VHP7Tptmpc2My/UY41GW68uTreUhkDiz/z3VbfcJ1fryV/IgIKIrYAlTJF03IR6HCUa72dRiWoU8gSaQs3tFhuN2mFort%2BvhLNKRST6545ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=icjdM4WqVUsK6e7iuRZVlZx%2B3zWScc5a%2BoMuZ7dsGBFOIFkRWWo1mwFyYVAVbZF%2BBgwyHcqncF/QJi2aPQbhX8JC3vguiqr9nRKxqDmf/eyB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/twa5bhjAH7OcLqUH0WbdPPwj0n%2BIl2Ay6d4QIQqyMmMXm4VgvN8/Fyzt2BKivx3ZKNfONyxsDIv7CJs2PBf7%2Bo45IP32oczLay19g53uzRJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZzC%2B7F1pXl//qVYf7jMdv/C%2BqyoBq7Ecmm7Pal1E567Jr%2BALI4gGr24pTBNT90Ylu8nVJfLh%2Bp7o5bKVEN4X8VTrUnDba54b2dCJDI4mlc8//q7NB2iMZvNyf0xrJmjt"
+],
+"desc": "Abierto · Servicios · CPV 79710000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-B41632266-2026/000141-PeAS",
+"title": "Asistencia técnica para la redacción del Proyecto de modificación de la agrupación de vertidos de la cuenca de La Alunada de El Viso del Alcor.",
+"buyer": "Gerencia de Aguas de Huesna SL.",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-11 23:59",
+"place": "",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X53Z6QMRJKgadbH3CysQuQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "35956",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fT5MHVtoOjI2sjd2y3EOt/eMwBt1qX1qk22LVaKKTwDUTahKKK%2BpssXFfx1qnchj%2BCPpG1ymFGws9WfisEYEp27O2LNcHzLDoW/BaIaPyvVt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=D78o%2BEYuI/aGzuguXeYaE0zEUl8U9dJTrYgv1%2BCTUEX8%2BsSh8VzkyQgKtRhp%2BVViYmKga%2BVjFYZ2eGgKWYXZ46dqLeVFMV/ZnGUoidFC36BJOVDbGCDM%2BMigrvuVS7Rv"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71242000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-6576/2026",
+"title": "Servicios de redacción de proyecto de Urbanización, Reparcelación y Asistencia Técnico-Jurídica en el ámbito de actuación \"AA-Valdelacueva\" del PGOU de Meco.",
+"buyer": "Alcaldía del Ayuntamiento de Meco",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-20 23:59",
+"place": "Madrid",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TGVztrNQe0h6nTs9LZ9RhQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "280000",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=B9La4HDVeleszJ1lSsxVV6ks%2BrVCNH9KABRl2QVuKHwR683Sl/4JdNqWB51WSPHf95vmVgBNEkYkCe27j50kUGMvYs8PJ7oV0up%2BTwf5l7h7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8%2BNy/zDb/c/n7TsJ/CfYuyyDz8sXfPC6aLcHrbNRCn1qcD1wjnYASSfdJEKnVixtv5z5BcmdjP1KfzjGYE4%2Buol8R045p2UIbl9Vdpbkn0Ft/o8fNevwsujgRzaBbugn"
+],
+"desc": "Abierto · Servicios · CPV 71410000, 71242000, 71351810, 71300000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262096ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262096ES",
+"num": "COAVN-20262096ES"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-SER/2026/0000136256",
+"title": "La dirección de ejecución de obra DEO del proyecto denominado Reforma De Cancha Deportiva CEIP Almacigo. T.M. Guía De Isora",
+"buyer": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-08 23:59",
+"place": "Canarias",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iqDGHB1bbpx%2FR5QFTlaM4A%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "7072",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=funxe032b5GUOL2%2Bjq9TbEyK2cMuULzAypO8pXiTefOqZGe6m1Jcll/Hy4%2Bg4BUNmFIM2XLggvEJup1VFXCT3dE2Ra4%2Bdxb0l99YEuVEe%2B/6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mhT%2BnC0qi4vWxMsp93b1UY00eePC/3Bh0%2B2sn9qbhLsnQFmB3MCr5Fv0CVa78LWezmI/I1gpRJGqCWob/wWew8Rq7SybB52Ms3l4Mtuo1QaHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ii6SDDx6IdkBd6g/WOvbyAkRXa0Ck%2Bv8nklw5oOoNoyXY4JqKiBFwdFzSN8G4eVsr96t3hzoT6AKYJkkl1AvlFcbtrvuixEdj3q/kvS5CQkZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mnEZGLOrahjyX02af6FrQbXWhInBXztSi1D5iIjib6Sqd7/WNg/0lNRHWoVEisT5U/mb63za%2Bxg9rCvrnsXCihUdJYUgBKwhwHRQFb2IrDPfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/%2BNhtIbkvyV2tiJpGRE1T/vIGRbzlxTPz/4mXHdC19S1uJ4TzczNd87PK3GspALSQSg40MtWDCPf4C46DmNb3qEq4Osimfoe4gmLqliXwI57QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bn61gHOSVAdBWxejRy7SSDe5N3/FKF4yIG6Rmi5l9w%2BJ8HZkDOwrV7TSyfdjZ3/idwY2CVWbQPFPjK1SBIM9bN59Px0FVYJHF02i%2BEjAS/RJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rnUOJkaTwKfVSojoLrvJtMWCGpKY8gha2TimaCN88RXxLDB2t2Niaz4tiSPoGsW4qwnA/udm4Z6yIWClVbmbOcn96RRT%2BE%2BeRTogDZyF8iFt/o8fNevwsujgRzaBbugn"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71000000, 71200000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-AYAL-2026000255",
+"title": "Servicios de: Redacción del Anteproyecto para la Remodelación de la Calle Granada (Tramo entre Puerta Purchena y Avda. Federico García Lorca) y Redacción del Proyecto, Dirección Facultativa y responsable del contrato par",
+"buyer": "Junta de Gobierno del Ayuntamiento de Almería",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-02-10 23:59",
+"place": "Almería",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rpBd3Mx5xuvjHF5qKI4aaw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "78699",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TTSmhM45rP/%2B%2B3jBldvhMMeoFygCWcG6omHS4k4Mhd8KCbTQXrD8HLihKiSzjk%2Bzk9U1GMoyAjMNw76XWtYgWzVhz/b0sWcdQkj94ovsKVAC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=isTtO/QSA41Eu365qCNInwK%2BwJkXSJQTVctPI8BFxGT6u0kN1GifxPt2kCsYLYwBKjOIolZUUPW8sjGT8hG4Z9IwjlMj86nFzO8k8z1UsOFJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uEfUPZOD0SsUyh%2BV%2BR/6GzacXrp2FJz%2BHg40nsyklPiHbHJMNT09hMPJhydgUpuAT/pv4v%2BJhf910tRUB6AJ%2B9e9NiwJZE0z6F8LDvHIkEh45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KZLnRwEIKA9qCaFNDvJEVZ6Hp8eofLATNyO4DQjnn%2B8n9os%2Bp%2BpzngUnb35aG7RlNHZb8tID%2Bo7xRpqeMhgjvCwF7zazJFRVu6uN0XCrgYQ//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dE7XGp9tI9LZAOuAvLnT2ccdvNTuoxivltC9DfZELVmh1qiyNKYOZ%2BYhx38SoCeEnbdiuVMfaZEypY6jDZDNLzlJ4Cyf6n8TjqGdmRhwvsV7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AyMjb1NYXNXLKgZgMgs%2B7iH99KKm7SB4BaUyTLGAnt6cTkHMhFUA3EUNCJkWlNI6G/Iyv43LsgVjRz6bFz64WNEPYAi9rO45Hz1Rut3e5JN45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WgBydkc0rNkVzLJTQbfMZol0IahE/R/93UeIFsm2nQBwCrDeRlCyOdVZ/8GZrS0GMXT0RX2tUnIlu6CeFfBLgHkr%2BvN1RNYAQTaN3Dme17ht/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9kELR3FHX4XUo47J6d%2Blc7O/crN2DHyXlhDJH39K6iOJ2Ay4rPqD7a/uvk7nujWzkE6woyjdKTxA1NypS7tOfIL14B6qFTAvOKFxTF7BWcU//q7NB2iMZvNyf0xrJmjt"
+],
+"desc": "Abierto · Servicios · CPV 71310000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-P4100200G-2026/000049-PEAS",
+"title": "Adaptación a la normativa vigente del proyecto básico y de  ejecución existente",
+"buyer": "Alcaldia del Ayuntamiento de Alanís",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-18 23:59",
+"place": "",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Af8Wn%2FRbOMJJ8Trn0ZPzLw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "24793",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jikdtFpMYSjDG8WrYbchLc/MsFDZSwNlc/O9wAcn/7YXmJK2KNLtjABLKKwILJjAYP2mXqsI/YKyy8XtiYqjR5vNm6InloEZ9dBn2wYqSLsZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Y1PD7T9wJXAhMwI1SJjYhWrBD8qj0NJgG8T%2BGlB19ydp4nkrHehCHrTui4IyL6oNJWV6P4KbZT9BJcb4%2BWwpysC4To%2BkDt8Z2hMUHEYRrejfdyQgZAdTm3EfcUAC7CJ6"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71356200, 71240000, 71242000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-P4107600A-2026/000014-PEA",
+"title": "Redacción del Proyecto , Dirección Facultativa y Coordinación de S/S de las obras de Reconstrucción, Mejora y Ampliación de Saneamiento de Calle Trasera Ramón y Cajal, Trasera Calle Puerto y Calle Francia",
+"buyer": "Alcaldía del Ayuntamiento de Pruna",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2026-12-31 14:00",
+"place": "",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZIt0krh2dXnIGlsa0Wad%2Bw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "190082",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=cPI/uysNBTUb7%2B7SXGqMwesUq6H%2BxkxOVyUSwdb8YzuunltKu68UveJCoTGsmBcGE0rYeACuc8y8IphWby5SWuP7IpaOhEBx6jcHF6N6qScZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LMv/Msrt0BS/Nc0X9wZ%2B9bksHcl%2BVy10BNlR7fqQlZg5d47Tkwo88Jpsb77gqoKpjHxSIBaDfFl9S/64K0PyTLTzm8Z6qYUG5HZAcAIBEM5JOVDbGCDM%2BMigrvuVS7Rv"
+],
+"desc": "Abierto · Servicios · CPV 71242000, 71317210, 71520000, 71320000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-Patrimonio 55.1",
+"title": "Servicio de Seguro de daños, incendios y robos en edificios y bienes municipales del Excmo. Ayuntamiento de Andújar",
+"buyer": "Alcaldía del Ayuntamiento de Andújar",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-11 14:00",
+"place": "Jaén",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WWPRXgoYk%2BDL1rX3q%2FMAPA%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "50500",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2XUsAwKMa6y3uWVk7iy8Bks6qYF4dAYIHl7a5DSwaZGoKiFiQNijNbgtQ1/HfnMZDEkVzRLjnh312ERr%2BVGYAEGc78Gy6LSRNOlZnqxOuJw//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rZERL3Ql0k3l3jczFd%2Bm3GL11UF0rR%2BbwL%2BOPIpk9n%2BP0A%2BWKMboRojt6PzOwI45ZFy5TYpU2vIWJR3dkKX%2B25BL4xdFqloEttq2Q8qCI8n3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfFRuevoZKvjxVobbhZX0g9s0PqShTXUflJ1X0TU4ZIwEuC72n8qR1pEwJvdILJFi2YlSfl9lWqXbgTv6JtnztK/fkqSpI8v0%2B%2BxzOhSSptJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tZIZKolR9tGVj8UKz2JExW%2BF2hyGK3QAqpxcd4/5YwNBts6cdkWn1wFWpwq0UyzgA9wKd3VfjfYkdmrOiG24JmDRHeWhKvGxdmA1QHuo04ZJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=oQtdqn7uFzJ89zbGkdBo5296dV7zPz5UTktlEhtsrxyVN5VxyOT3Bt9BjoT6fNpZffbK//BwXTZBS2P2k7QCTmyxwOCZ9AssGlU8s1IBoPnDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=w%2BzBoK0VcM5TTl1Ug5kE8fIQrIjoRcBYxVDzNgQVbGXfjd5w%2B3ddLR8z4cFhrjYg5K5NqV95SVmMPLaRyGdRIP1B%2BvUthO49hBPACOmqxHCCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QwdLlaHfF2SwfXaoLQHdY3d4ILnwT5qJDHjgWH/SMy2qk4Ktfa3dV9qTxveXp6XFJ6EWWFyVghunPPmrEBfgZXxUf4P4udNG4R5G%2B5gUebaCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2qjhJ%2BDrSZ63SbZfu/k/4kAKleVIXk4G6sL7vBlYU88owFGArvCU9G2Q8TNsL6f7NR3%2BJYemfeEpt6pfPeb9bNBlVm3VbqqGzGeElNqe%2BBjVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lCds5t7I/YCzdCpZW04V2LbrKwpkJkgaL/ZQPu/GneLUaFlHFxa4bEuxNPHfKRJjkbjQ8dBYDMYNWrJv78zC4%2BUgZ9GAgoYlaHId%2Bf2LYq1t/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OdEOnQSRxiruZ5bB8QBUJ0b9A1ri3Ccun1Ewv1pZcs6WlZ8CcwHmMSm9BZlqaajeHTZG8BIyCUsI%2BsfwjC4RD6uI8uSW7hF6pvIImUX5G297QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QvJVxZNfl6FlKa6iNbifhKNk5cwTwr7AIo7mW0RsUIn7AZfcuAFgAFXTireflflj7SlzsfXIDYlrHE3e/dsIo4GSsb2RwWTl/kqew7XgzPb6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aQiZsJ4MySJ9ZqTU1C8Lm7Qwsuppiu9Ta2nD6dfXAavkovm0PjLS1MKffdUiCR85GHNqDdyvQw2HjlaYPoMsX48rzv4JbB%2BLJJy0ihgaLkBJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ybnMFwD01eelb6o42x%2BnJQI9UDUHim1KIOnCLz0S0mJO%2BKcW9%2BTZ4l5RUzsjgQpmwzEB8evBRbpD/Gx5q3T%2BSTidSitr5TntqMtjp97qKAlJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7gW9TzHB0DAx58oJhfLu%2BTO3RXA4FL44%2Bkcgnq%2B1vqZ4YvQ3W6HcBI6SxcLHVJ6oc/QAsiAb6bOCAG6KtEECOrnOcn2EQesuikQp6NH35AWB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BQGZ1sYMu4wl%2BtBbqrYdocE/ZWI2ZrgceMT7xj7cj0yzs6ZQa3tSe/TPo/umvhssp6U9pCmlXPQFddbsxoU92NHmDfIypbLqnjAipTpXSYj6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZhYRLAAE20E1Np1VZpskaZbXrN7mEVxZhuzpPprsij3ZYBhQ4NGMLOJOLYesj2%2B0WvUegSykAI/%2B2uJZynUuu5pirIigpybL7B0GlRac6cBt/o8fNevwsujgRzaBbugn"
+],
+"desc": "Abierto simplificado · 8 · CPV 66510000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-582026114800",
+"title": "Apoyo a la dirección facultativa de las obras de la fase 1 del Campo de Pruebas Avanzadas del CETEDEX",
+"buyer": "Dirección General del INTA",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-26 11:00",
+"place": "Jaén",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E65919vB%2BK94zIRvjBVCSw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "800000",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kVTECiRAPv8gOngTQoJCXyQ2lgOc4jy%2BANJl%2BL3cE%2BycRLKeeE7ubt7p2crB7l0v55EoU8vY2ZNNzIR8eIc/YXCX5%2BqAOd9mtOTAkF38gHnfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2mcb8v4/LsF9jc8Mg6Qd1n6wKtoVZE59z2MxR%2B0zwPfqo3ROkaJnkaMcSzzTNKvVzfzJJU2S3Y6a6qu9pji3XX2ALxFACod2y/rAEQP8TwxJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tlnNkDaZxcx2eBLwj8MwhkbXft6jcthQ5vzuWQ1pQRg3aAMVPMbIfE%2BE0HftZW0Mq5OXmQJ7CDwItEoZRCwuWdJsuyRV27OEIopuDoum61UZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9wuCl1eb6aE1FOuIyYZ6z1W2eeJu1HUwFQgg6mWluumkHZPeMgFpI8ZDfAkKNeodW%2BzsgFqnQ7uZ4wkNgmeCinZIZlVH3vUaqJzileCw5YHDdQD9RyhUmzT4jZ2In4zL"
+],
+"desc": "Abierto · Servicios · CPV 71000000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262097ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262097ES",
+"num": "COAVN-20262097ES"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-3443/2026",
+"title": "El contrato tiene por objeto la prestación de la asistencia técnica para la realización del estudio hidrológico e hidráulico, documentación ambiental, redacción de proyecto de construcción de balsa de laminación, direcci",
+"buyer": "Alcaldía del Ayuntamiento de Campillos",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-05 23:55",
+"place": "Málaga",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HwlvTABoI%2B%2FL1rX3q%2FMAPA%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "450800",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Hk7/q/PJKgOagV71dR8Q2jG6WzsgGQsSSBqBxe39z9mYQ63u8yNQT1dL693C3Jfyyybpu9aNRfAulMTGGWKAXNV%2BZfaYZwd7FNLoZL/aSCn6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9ebvb88Vs9DxvHh9Zz/N%2Byd61S8o9GyGUUOEJaytY0/lDssPhdayWMCq9ORRKomh4t0wP4xDB/hHTp7vYL5b/9SKGN2hTM2OYQX%2B1OmVKIf3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QOXm2O5CDAu%2BIemTumNkjp1ZgZ5SKyNQeECxD6ARvKb90/PypaOTEEpH59bzHhgVzKlRllyA1RZz91c34THuh46mDg2SMW0Yw37H/BqOhsiHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P05xWnlGVjQ7G5QhSrBefOW2Ic%2BbuNJWlY4N7GfGQSTpoUFN1R%2Bu45FWn%2BVvb93eM7PgGrqzxo4gWZxFx0jCrHS4BcZl4mO8reMbaafjh9I//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vMC0lxMqmFIYYyHE9B5%2B/Cef77IeSTjhtcq2x1QhegpPfMsrh7%2Bn6vzEvr8FcrCB8o1DvSQIzYfFS2CbFZl8HyBsc9PJOCIjBjNc5LxkrW6B0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2utqsTmOcbCznFfPxXSMLi4oSDEdLSH/Jpy8xIRyYSPo1HxQXJC6Gq9DFuahN2JMomxH/bw7TNlSXcvRNMNTImKxyFcwe6/io/NIil7Yq/aCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RaT7W0D/Xo7K9lWSEXVhF49oN%2BfE48Dp/H7Ub9WCoK8IO3HEEePGKZtq%2BqgzxaIE7ITeP5oxFh02eVhegAY83HWUx96pg3Xj/e0hBUIyehd45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bgk6x1FXCU2NI3Au7TEk0uYYU0KjNsbH01AGJtw2qh5ylWyDb02XYsNCRvnv4slc98%2BDfpGc8k2muZEf/YzOEymmkKi9vHxPliY/MyapA1l45ClyWkoJ44mKM70IFcOu"
+],
+"desc": "Abierto · Servicios · CPV 71356200",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-1566/2026",
+"title": "Servicio de Dirección de obra y coordinación de seguridad y salud de obras de demolición del edificio de Consultas Externas, pabellón D, del Hospital Clínico Universitario de Valencia.",
+"buyer": "Departamento de Salud de Valencia Clínico. Dirección Económica-Gerencia",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-15 15:00",
+"place": "Valencia/València",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UHWUHJr6HDiExvMJXBMHHQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "27693",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=i0hKfovuaGe%2BKQoNgEWqz71z9vCp/I8JcnWMVnPCX6GyOcRFfdLt%2B/mBdp/6Tv4sAtDIuLG4kuG6pRRnuxaV%2BTSiVieUttCbPtlTYy6yUIY//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kKE2XM22NtkChElCJhUhX47dNhZ/ksmep/jJxPS%2ByiV2TuAJH%2BRLEgPdX4OhZCShG2gZZ1CH3DxRm5sG6mxXbRPiihq040RhO2gxoQy16zc//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gyHkBpmyVoS/bUQsQIMiimx%2BtmPAmERjc6qzCobJha%2BaHOuTOKBQJEYebKGB0jlB97nNtchwsFg1Nrv%2ByBNLt5RJ66IGlCTzFZTDC1iPbrCCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkAbrFqKEzsf2lHCqtt8YYmCvl99vLpirjAHwHFdyeIuQzWoIwKGHdxpfEvWBuUhnLoD54SNm0xebqiVWrcZlQUy1aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eas3y0Sf7eciAUpg7Nad59vL07YQ8fx0oL1GgcV6bjsY5Gow2oj9dtAISxIBVSgS1giqiZ6In8iixw/8Mh2EE8gPVpR0Fua9bcPuvbRqgqv3GVhXrFFqN7yFncy7YfRK"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000, 71317210",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-SERV-ABR_SMPL/2026000488",
+"title": "Contrato del servicio de redacción de proyecto, dirección de obra y coodinación de seguridad y salud para las obras de demolición del antiguo edificio CPR (Centro de profesores y recursos) en la pedan",
+"buyer": "Junta de Gobierno del Ayuntamiento de Molina de Segura",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-07 14:00",
+"place": "Murcia",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ff2aJzRn5dl%2BF6L2uCfUWg%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "6804",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nwYnG5UXlUCdvrrblS2NzSBQ6sA3dJ2cqq7mnBo5n4oYVe0iJeYyOtYbYrXqR/hEbM6NBVM0oadaGhuDGWki4a2fECTh2K/UfXFR%2BQmvA6e1aXEvq3KHa/AEHgtDrQw0",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IiGJ/iYzznjnh59cJbwzWMLCqK9oWFRGX%2B3LyyHypl7YPFrJQkZFnUvyLdc5topbCMmMYcBrJAT9L3S1vT8IJ8/hzCLo2LLa2OPVcEzlwVBJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=50Th1QZRFHSUD5r3VdlYAO5PeKR1N1aYVEzsIL1oWd%2B4ax2kbfLkiO%2BgoDkmj25IPeg7%2BndzxHOTTVwe9mpzzEhdlN37eeSBN5nLMOXiWQxt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/nD63Z7Ap/aH0nh4XQgfGwwWYn32z76/M%2Bh8nO%2B4LeBqkE2IktmNbc9DjAvxplmqhHWYv8Zr22kEoyMw6vkK9zMXXXKhIp0I/dvOZ3zvoVYC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MPk6/HF5qnVP1sGqAHKI3uVOSPOKuCZS44FZB9gv7SLRjZ%2B2cPvw0pg/sOrHZatTkSUmqb/Sdn0fggqO4fQv4TEBExl0AkFxGBIuxvxBe54//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=z5KVM%2B9qtFXa9yYBt/%2BRPzXWRHPUQO6EAN23gGewp9TE2pQ4YxaU2dmIyK2W%2Bwf2KtIkMJ0eo%2BzqqJOVrsIomNetcs65XupdWTF2Az25ii0C1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GMxoF%2BgwfmGFRKKfhxRMlkuxlZN1kln208iXEUD2rxTrqc6ZWt/aDcZD6J71lOvxdPzHq8DjwZmCYL/qy7apX4Nl14ndPO4%2BcIn5lB%2BJjypt/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pzo/iv5WVVpa4WEcAjpuAw4QLXyjMSoQq%2BjPwQop9xBLj1JqYNoaSOyD%2B3aZ1XPNDZGeV/NorIPNwg7gHPAdSZ7ka6V423eA9vG3BiHIjTG1aXEvq3KHa/AEHgtDrQw0"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71310000, 71520000, 71221000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-2720-441",
+"title": "A prestación do servizo de asistencia técnica nas obras de Rehabilitación e transformación do contorno urbano da Gran Vía, entre a rúa Gerona e a rúa Tarragona, dentro do plan de actuación integrado Vigo Vertical Travesa",
+"buyer": "Junta de Gobierno del Ayuntamiento de Vigo",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-07 23:59",
+"place": "Pontevedra",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=80EBbT4XfCEeIBJRHQiPkQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "155273",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0x8Jr0LXA5pFm0c9g0xyCQP1TxuwhADwZMBoGF36f7pagdZPR6ui3c2%2BBRQI3MNtRIhuIw4YTN/HFPU4/ve98rORikqcxxgdooyoRGOV0mEZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eDXl0/bmuDQcXx2nSz5rdf7X1rqpmxRbUOd4gfhgRetKoeETIG7kPPcDo6BOPAiNM8XUa12yyRwxGGOW87b8mz3EW/9e068a1mAOtFTVKmWCx2e6p7hqtlp2aFupgHMr"
+],
+"desc": "Abierto · Servicios · CPV 71247000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-48/2022-16",
+"title": "Reparación y puesta en funcionamiento de 4 ascensores ERRP La Paterna. Edificio 23.",
+"buyer": "Sociedad Municipal de Gestión Urbanística de Las Palmas de Gran Canaria, S.A. (GEURSA)",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-12 15:00",
+"place": "Gran Canaria",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C%2Fw%2Bo724P4x9Zh%2FyRJgM8w%3D%3D",
+"source": "PLACE",
+"proc": "",
+"kind": "licitación",
+"value": "53333",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=W0jfwxRMdeFqlX9nEtqujcWwYIe27euSCtfROPZg/E9KeJdzcNICXGQXEhSRT3ebDhsoS7EBYqKnG9rTU1NqfOTxQKKVJCmDHtMZ3T1cSbjfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nUbD8gX2mKNx2H64/3PqboqPYCuYnrRY8GFr1Tcl%2BNeNWRB7IzmwV1l8AXNCkHtCEu2LGXlBFsolwSaSAfI9Z0AtWIdzZSzM0OMrH2oProP3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=67gXogtCW7pohIDRDHQP4vLxFpKlkbVg7SPlcBIGmGmG4nDEGje19UgcCp9%2BmRPlky3CkrjaRFRSj4ZSKzT51no7d94EPSMD5gjXnrlFj/6HAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n44AYdR2WuAnD91Dz/ZmKi4XV7udf%2BS4LIakJS49GB0HBCxzP6A0P2u6MNlKhG/GF2wal7yan9ObImsP8IngWFj%2B%2BfhuNG692vPGl1XMtiv6CYyL7SIrUOBFfNf52ZqA"
+],
+"desc": "14 · Servicios · CPV 50750000, 42419510",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-SCT2026000150",
+"title": "Contratación del servicio de redacción de proyecto, dirección facultativa y coordinación de seguridad y salud para la creación de sombras en el aparcamiento público de la Avenida de la Constitución",
+"buyer": "Junta de Gobierno del Ayuntamiento de Santa Cruz de Tenerife",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-07 23:59",
+"place": "Tenerife",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a5ZkDEiRDDV6nTs9LZ9RhQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "63044",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3i64T3t6q88UiyiRG%2B1wbH8XLg4Xc9Qxa1qxVWB3coaXhKiwWgEJOieGKDnI5pfvNKxguCLdTpHfHTkyf21JmJI/KLeaj/G9xRBmPwU0djH3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=x%2BE4PqPgzqMilmiS/0z9BCXyMoyFVuGf8Z3hjMP1A5p1UWa%2ByaVcBoAonyKg8ta8LzXkb0fpuagc4Epi42vEq0QauToWsnXjNMazwAz7nP73GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=h3ernJNaaJ8e602LnWH3/2/MmfzAfPvtVRwvtUbBkSorwS2uyEz5kiArQxuKl2/EFG/DrUwqURmAJQukn5tWPSl2KD2IR2bLWgG3TQ2U1ssZyAJWGsSt0OzTSTyw9JAs"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71000000, 71240000, 71520000, 71630000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-12774-320",
+"title": "a prestación dos servizos de mantemento e reparación dos ascensores e plataformas salvaescaleiras de persoas dos locais e edificios municipais dependentes da Área de Participación Cidadá relacionados no Anexo I do PPTP",
+"buyer": "Junta de Gobierno del Ayuntamiento de Vigo",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-14 23:59",
+"place": "Pontevedra",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PG2PO%2FGm8IicCF8sV%2BqtYA%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "18018",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6GI6VkMrEFrIp%2BRDxhOJ19ZAl%2ByNE2MfPJN9G86hFFB9wkndIpo02kSa3oQppACcKRsCZh7sttsz9zfodndy00RH9GXj/XSwL07BBK%2BSpj4C1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rWKwxkPweB4Kr0aUJuTzhyfprl9ZA0L5mMj0101YfVZNJNrh0pOu557POsCNAStvysv4Sp%2BH3eBXmeP5rBX/TrR93dxUCbqI0Tll%2BuHuhe4C1/zDIE0Kw/PWNnLS0Z0z"
+],
+"desc": "Abierto simplificado · Servicios · CPV 50750000, 50700000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-11554/2026",
+"title": "Servicio asistencia técnica para obtención de información de campo, documentación patrimonial y apoyo técnico al Ayuntamiento de Écija en revisión de las fichas del Catálogo del Plan Especial Protección, Reforma Interior",
+"buyer": "Junta de Gobierno del Ayuntamiento de Ecija",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-07 23:59",
+"place": "Sevilla",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N%2F0JzeKPEk6P66GS%2BONYvQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "82644",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ywjSOl4/gDtMzprHn4WKGcwcVvXCn8uC5Ite3fPGNJHUgLDHzWucEw3gkFEccr52U1KO8pEX0UsvASwHxSrnYEIZanuntd7%2Bjlxc2gOB0bnfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=orNh1flC2p9SqpZ5W545zkpFkt7bxKNNBA14ILoLZ5Qu1CDTcFR0CRTBtcuLxN2zcHtM3%2BiQb37gkTjN2Ya10MqCbbdtiujWofPbH09Gi3GHAj0WEJrB5sP7amrh2jBD"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262083ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262083ES",
+"num": "COAVN-20262083ES"
+}
+],
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-A 29/2026",
+"title": "Servicio de recogida, transporte y gestión final de los residuos de los edificios de la UNED en la Comunidad de Madrid, por lotes",
+"buyer": "Rectorado de la Universidad Nacional de Educación a Distancia",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-18 23:59",
+"place": "Madrid",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2m91iiHyXNe2gkLQ8TeYKA%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "40246",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7SfJagxWYIuQ%2BPatvkup9zGcskYnn712KGutruKo8KA7gSamDgTFYHp016aPvPL%2B/smmdA6jBL5PVIPV10gL6RehmcBmCGXZoe8ebEQ1%2BpmCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=upDPj6F00qzlUU/LlhoXxVP0jHbrI3jC8aC%2B0XThwy1cQGsyMFFT4rQoVDBrM8AvWJkGzkVOp853vr7Dn8MQHydtDtOhCWzsIdihnqMWxQIC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2NNu8F2wkehz2FUreOvO4wDLHgFyXG9s796X/sxnWpwr%2BUEF%2BXF/kFHB17MTATPSnaRBGLYrn%2Bhqrn4dTH%2Bm09GEz8a1UxCVM29J%2BZD73jp7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZzC%2B7F1pXl//qVYf7jMdv6512qIZ4131Nfg/2nWiMDoLbKUDmkwX1J2lulIHT1WgmxLkgNQt/ktdt4zECrUBuAC4IHA2s%2B2ME9O//b4QqQh7QB3HKyQaFUExmUVQCerk"
+],
+"desc": "Abierto · Servicios · CPV 90520000, 92512100, 90511000, 90511400",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-C2026_01",
+"title": "Contratación de los servicios de recepción y centralita del edificio del Centro Europeo de Empresas e Innovación del Principado de Asturias, sito en el Parque Tecnológico de Asturias (Llanera).",
+"buyer": "Dirección de la Asociación Centro Europeo de Empresas e innovación del Principado de Asturias",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-11 14:00",
+"place": "Asturias",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s%2FH3tnna26d%2BF6L2uCfUWg%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "58000",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YDKMH41mGEwS556GAH8EWJXrF7hk4VdLkLff5fg1Wg/K69CgPu3/Iujooywotto27WDJ74Oz0YBHnLbJ1AAubpJeGv%2BJ8xELB5doBfMxP1eB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7tpS7qGZoC9MGEqk8P/%2Be41eltJg/Yv%2BXZ1nhkHyCcgSe9Xcr/oX0dKfpDUYCj5Gie8L7BtBEXCKwMTRMk%2Bdtvs8rfw9xtaRvTmCiECCfbWHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VjyJ5S3QptwBN9X%2B2ILYx9zym4Y9apSxpvKfg5YkkYgIpjKyV4GQlt0r/PLPuFAulnScV84tjaEW73L7/FgrZCmmrZ3SyfHp5Z0ijREYeMM//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=349/JiGwhStIOslDbQmtiy0lL9yiCXCy87a5v%2B4dWx35prlXpiBEJySoHu%2BYrZWg5mDZTJjPerG1stgMWuPs8muPE2/EJTwBl0nYrZkqtwWHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gPF9nAq1Wtp83YIgYqFYpv%2B3C63latPP9yaJxtG9ZZKbfYs0HnOIoJfDwIKjYQa7zO5HM%2BYgmuyyE9q1yri6Vb7jIW09HDgaEJKAo7UrrKGB0nvVKRzfe4rpHcnlPhSZ",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=senTltySKSA7NAz6LwIIDOBMYyvd%2BRMda5kvnh5bfIV3nQvy%2BJWIAHcKgGp2lxA%2BgRGVV6spL9PxkZPK8hPY6QaA/vP/8QmH7cMElyIv/a4C1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Et3oRiw9SgS/grMz2sLZSV1jNSuqu90MGGlQY1eo52tc12VZJvaJVh4PHUK3zCj0dghDYEaP8LWGZX%2B%2BjuErULO4T6XQJc5nSHrITfOhCCfVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=B%2BlYJbok0Bz4CthTuazR%2BQVE1CaABsInVUFdMZvzJlrHlMSkjEv0srFGywogqYBcilYj8rK26urJ7fNLwOOm9uTrHZvg6B%2B47c4w8C6ZRtM//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ePx4ZVLtsGAoba0mfcdgcIbeKBbg1DETTFXLgfL70oKF4qzWVhwYUND85sIdV0rTilgJKN7wNVsLqI/vWLSKCHuXvt2k0iJqQ0BvOecGSKv3GVhXrFFqN7yFncy7YfRK"
+],
+"desc": "Abierto · Servicios · CPV 79992000, 79000000, 79510000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-2026-0749",
+"title": "Asistencia técnica para la redacción de proyecto (anteproyectos, básicos, ejecución, estudios de seguridad y salud) y en su caso, dirección de obras y coordinación de seguridad y salud y actividades empresariales para lo",
+"buyer": "Paradores de Turismo de España, S.M.E., S.A.",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-02-11 14:00",
+"place": "Madrid",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=scwaZS%2F6f%2B836J9Lctlsuw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "100000",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=hePCGvfj9jhPx/tPgP%2By4ZgMNiYPDyE53FHROMwsG0NWXbfC4ShggWNGrMIw6ZFCQNaLLppRC7eJ3t3y2zL%2B1nH4a5/6GFB1MTLFZqjaliTVTD3T98KC0nSgQFM0q%2B5s",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ql8UU6aYNg7mcHHMMvgrQh7JjxBfd34QzDi7OJL9sethg65IG226%2B29eKcW9AtmoIj%2BScUhBDL3O/FEabFGAsVfd/MW%2BQcRU4rw03jiyTxU//q7NB2iMZvNyf0xrJmjt"
+],
+"desc": "Abierto · Servicios · CPV 71000000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-TSA0084581",
+"title": "[UT1] Alquiler de maquinaria y material auxiliar de obra para actuaciones de rehabilitación de la nave de Salazón en Salvora (Ribeira, A Coruña), con cargo al Plan de Recuperación, Transformación y Resiliencia (PRTR), fi",
+"buyer": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-18 12:00",
+"place": "A Coruña",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HnIGkJ%2FdQ6trhBlEHQFSKA%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "92800",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QevX5%2B2oIipNC6d1mt7zZO803e5f7Tdo9OcCKldHJgYp/PmXlAefg6%2BZ2RTdR3LLkNboXuRJ7kh5iGne4In3tMD9Fv2D8mCG2Ex382k/fubDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NI0Z%2BOtqLDO69CmHqqhcxTdTIaK9ehHX5c2NMf3dove2p0IWNsOPJrA1Ykk3XR94%2B/D469%2BXF2svwx09PyuYRpTYbY/UvvNpI63Oagn%2BG9LVTD3T98KC0nSgQFM0q%2B5s"
+],
+"desc": "Abierto simplificado · Suministros · CPV 43310000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-SER/2026/0000136257",
+"title": "Dirección de Obra y la Coordinación del equipo facultativo (DO) del proyecto denominado Reforma De Cancha Deportiva CEIP ALMACIGOT.M. Guía De Isora.",
+"buyer": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-08 23:59",
+"place": "Canarias",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DJl7QiZgGZaIzo3LHNPGcQ%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "7426",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LxpL6N4hmEZIj1hFXo/QIE5DUI3S2xBoFOGhFeNDrEMjEsf8f6NCmtDHhtLToevaFXaOjpyba4UpsMMVDUxHYwTPEKjqVqdqYYUr/lfzv6CCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BK6C7IZZHNoZdr877lA05kqkxWx8JL5c%2BKvyLuO0MCwoXYAkcyVUkvhSeHmTUCWyVxnwdbOEzQJt4p6/Xu0MfqH7TtI%2BJrdDht4HEFJ%2Bpult/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=auSeO4AQjHHY1b9WWkWNwTj4iKSJNzMnSrfSKmz2h7tD0Ou%2BqJ6CasQUh/60seGlCY5q9iF365AeFMLjTjt0TJlW4lB9q7wd7IZltflaPkpJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=foXrR6qPVymRhLPDNuS5k8uaDZYcKLVOTozbBHJ1DL%2Bu7I/SDTcAUmOXeCIrDfqyjWUYuzuTKLXzImoE406JNlRwU8rKHzeZiNiCyCeME1d45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=duvrXpj2GOEOtzJviq1JOhzx2Xa%2BFqg3JP6RbZ6wCdWJyZbaIglfbmjhEVC%2BRq6MzO7JmJLuDy3W28cTCzVKw5kkpFodV9WAcskUw4ojeYHfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J%2B72DRsLk96qTOBYTPmsR2O4ElrQjau/hYNEQcu6abkYUGZezDs%2B6NIFZBMcXSAqjLzElXjSlDwetO0okMSX4X5ic2IskOzV1rvWrRx2mho//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LxmVLWUHDpFBjmK1E%2Be3fCxK%2BIULKGAHF6N/Q9rUN%2BsU9/7Qv13BbF3FmyFfJEHSkC2nQ%2B0%2BMEW2D2U79Qu%2BxQC9v78c8FC9uXgdam4S1G9t/o8fNevwsujgRzaBbugn"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71000000, 71200000",
+"first_seen": "2026-12-23"
+},
+{
+"num": "PLACE-2026/53",
+"title": "Redacción del proyecto de ejecución y dirección facultativa y coordinación de seguridad y salud para las obras de transformación de vaso recreativo de la piscina cubierta El Cerro",
+"buyer": "Alcaldía del Ayuntamiento de Coslada",
+"country": "ESP",
+"pub": "2026-12-22",
+"deadline": "2027-01-07 23:59",
+"place": "Madrid",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=um6%2FcHSb1v5VkTabT%2FRM8A%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "49025",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=la6xa%2B51i3hS6UFVpvIPAaYxIRXzyC8YwocUZbpm/YuPmxv2csv72l2tcvdb53dp1C40jQZFResAihR3SIl46kq27Mm1wwr7OpBV%2BRLZcGp7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qe%2BLTEe9JIimJrFgNFvD65yHqJPPZ09xyCiAMXiQrEADeWNgEO6F1XuLetRCfRdqZ%2BYwYhsO0aahQaT3ix5UrrwEoVJSbjxHZiqj5ewZ9Kv3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=j2x8p%2BIuDJYRdXBc1nsCBNIEAVr43eDrMo9CUm7sm7RGz6jDfEz8f02BcABe0zkhkzj7uxmWuXfT4K5NZHAMcrU3HVr8OoFPDxdPgrpLARHDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=V5RDuHZmrmPVq//9brQnmI3ARpnp1tOGh0oEn5xoBkz0kCTLgcFuAvScLceKeLZ00OT%2B424HPXoa0nYHJeC8fqSBYR1FocYGSmeFAv7auuoZyAJWGsSt0OzTSTyw9JAs"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71200000, 71317200, 71240000, 71247000",
 "first_seen": "2026-12-23"
 }
 ]
