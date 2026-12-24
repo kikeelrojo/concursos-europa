@@ -22696,7 +22696,7 @@
 "title": "Enajenación de bienes inmuebles titularidad de la Agencia de Vivienda y Rehabilitación de Andalucía mediante los procedimientos de Subasta y Concurso público de ofertas de compra de suelo residencial para construir vivie",
 "buyer": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
 "country": "ESP",
-"pub": "2026-11-20",
+"pub": "2026-12-23",
 "deadline": "2027-01-14 14:00",
 "place": "",
 "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014459",
@@ -55764,12 +55764,20 @@
 "cur": "",
 "proc": "restricted",
 "desc": "Le présent concours restreint concerne le projet de construction d'un nouveau groupe scolaire d'une capacité totale de 19 classes et accueillant une unité localisée pour l'inclusion scolaire. Le programme représente 4 681 m² de SDO, incluant des espaces d'activités communs ou dédiées aux temps périscolaires, un restaurant scolaire avec office satellite et l'aménagement de cours et abords végétalisés",
-"place": "",
+"place": "Francheville (Francia)",
 "url": "https://ted.europa.eu/es/notice/-/detail/873211-2026",
 "source": "TED",
 "first_seen": "2026-12-16",
 "title_es": "Francia – Servicios de arquitectura y servicios conexos – Dirección de obra para la reconstrucción del grupo escolar Bel Air en Francheville",
-"desc_es": "El presente concours restreint se refiere al proyecto de construcción de un nuevo grupo escolar con capacidad total de 19 aulas y que acoge una unidad localizada para la inclusión escolar. El programa representa 4.681 m² de SDO, incluyendo espacios de actividades comunes o dedicados a tiempos periescolares, comedor escolar con office satél"
+"desc_es": "El presente concours restreint se refiere al proyecto de construcción de un nuevo grupo escolar con capacidad total de 19 aulas y que acoge una unidad localizada para la inclusión escolar. El programa representa 4.681 m² de SDO, incluyendo espacios de actividades comunes o dedicados a tiempos periescolares, comedor escolar con office satél",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262015IN",
+"alt": [
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262015IN",
+"num": "COAVN-20262015IN"
+}
+]
 },
 {
 "num": "870717-2026",
@@ -57161,8 +57169,8 @@
 "title": "Proyecto de ejecución y dirección facultativa de las obras de ampliación del CEIP AMASSORRAIN IKASTOLA HLHI de Donostia (Gipuzkoa)",
 "buyer": "Gobierno Vasco-Dirección de Gestión Económica",
 "country": "ESP",
-"pub": "2026-12-18",
-"deadline": "2027-01-15 10:00",
+"pub": "2026-12-23",
+"deadline": "2027-01-29 10:00",
 "place": "Donostia-San Sebastian",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770215/es_doc/index.html",
 "source": "PLACE (CCAA)",
@@ -57171,8 +57179,8 @@
 "value": "380000",
 "cur": "EUR",
 "docs": [
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14171470&R01HNoPortal=true",
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14171471&R01HNoPortal=true"
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14286016&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14286017&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71200000",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260417G",
@@ -57893,18 +57901,18 @@
 "title": "Constitueix l'objecte de la present licitació la convocatòria i desenvolupament\nd'un Concurs de Projectes amb intervenció de Jurat, sota lema i amb participació\noberta, d'acord amb el que preveu la normativa de contracta",
 "buyer": "Ajuntament de Reus",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-23",
 "deadline": "2027-01-20 23:59",
 "place": "",
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/08285855-1749-4261-b0a3-de27b32d2b70/300977753",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/08285855-1749-4261-b0a3-de27b32d2b70/300981003",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
 "kind": "concurso",
 "value": "35422",
 "cur": "EUR",
 "docs": [
-"https://contractaciopublica.cat/portal-api/descarrega-document/302935774/8BAC1B77CAE65D19C38FD185802347C6",
-"https://contractaciopublica.cat/portal-api/descarrega-document/302935775/4A62D6F81FE562947FBCEEC446A06030"
+"https://contractaciopublica.cat/portal-api/descarrega-document/302948123/8BAC1B77CAE65D19C38FD185802347C6",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302948124/4A62D6F81FE562947FBCEEC446A06030"
 ],
 "desc": "Concurso de proyectos · Servicios · CPV 71242000, 71000000",
 "first_seen": "2026-12-22"
@@ -60202,7 +60210,7 @@
 "title": "Servicios de redacción del proyecto de ejecución, dirección facultativa de las obras y elaboración del estudio de seguridad y salud para la renovación de un tramo de la red municipal de abastecimiento de agua del municip",
 "buyer": "Ayuntamiento de Zuia-Alcalde",
 "country": "ESP",
-"pub": "2026-12-22",
+"pub": "2026-12-23",
 "deadline": "2027-01-26 14:00",
 "place": "Zuia",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767405/es_doc/index.html",
@@ -60212,8 +60220,8 @@
 "value": "74380",
 "cur": "EUR",
 "docs": [
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14265220&R01HNoPortal=true",
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14265221&R01HNoPortal=true"
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14273995&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14273996&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71240000",
 "first_seen": "2026-12-23",
@@ -61331,5 +61339,406 @@
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71200000, 71317200, 71240000, 71247000",
 "first_seen": "2026-12-23"
+},
+{
+"num": "901990-2026",
+"title": "Francia – Servicios de arquitectura para edificios – Marché de maîtrise d’œuvre 2026-22-PI-CSV",
+"buyer": "UG 06",
+"country": "FRA",
+"pub": "2026-12-24",
+"deadline": "2027-01-29T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "La consultation concerne le marché de maîtrise d’œuvre pour la reconstruction du SMR le Clos Saint-Victor à Joué-lès-Tours (37). Le projet porte sur la reconstruction du Centre de Réadaptation Fonctionnelle Le Clos Saint-Victor sur un nouveau site à Joué-lès-Tours. L’objectif est de créer 105 lits d’hébergement en SSR et 40 places d'hôpital de jour ainsi que les espaces de rééducation et de réadaptation nécessaires à l'usage du site.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/901990-2026",
+"source": "TED",
+"first_seen": "2026-12-24",
+"title_es": "Francia – Servicios de arquitectura para edificios – Mercado de dirección de obra 2026-22-PI-CSV",
+"desc_es": "La consulta concierne el mercado de dirección de obra para la reconstrucción del SMR Le Clos Saint-Victor en Joué-lès-Tours (37). El proyecto aborda la reconstrucción del Centro de Readaptación Funcional Le Clos Saint-Victor en un nuevo emplazamiento en Joué-lès-Tours. El objetivo es crear 105 camas de alojamiento en SSR y 40 plazas de hospital de día"
+},
+{
+"num": "901442-2026",
+"title": "Noruega – Servicios de diseño técnico – Competition: Contract for Consultancy and Engineering Design Services for Grenland Treatment Facility (GRA).",
+"buyer": "PPM PROSJEKT OSLO AS",
+"country": "NOR",
+"pub": "2026-12-24",
+"deadline": "2027-01-29T11:00",
+"kind": "licitación con concurso",
+"value": "200000000.00",
+"cur": "NOK",
+"proc": "open",
+"desc": "As of 2026, the Grenland treatment plant project will be carried out as a collaboration between Skien, Porsgrunn and Bamble municipalities, where Porsgrunn municipality is the contracting authority in the preliminary project phase. The project is in a transitional phase where an inter-municipal company (IKS) shall be established, which, provided a political decision in autumn 2026, shall take over the role of contracting authority from 1 January 2027. Parallel to this transition, a permanent builder organisation shall be established that shall safeguard the planning, procurement and execution of the project.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/901442-2026",
+"source": "TED",
+"first_seen": "2026-12-24",
+"title_es": "Noruega – Servicios de diseño técnico – Concurso: Contrato de servicios de consultoría y diseño técnico para la instalación de tratamiento Grenland (GRA)",
+"desc_es": "A partir de 2026, el proyecto de la planta de tratamiento Grenland se llevará a cabo como una colaboración entre los municipios de Skien, Porsgrunn y Bamble, donde el municipio de Porsgrunn es la autoridad contratante en la fase del proyecto preliminar. El proyecto está en una fase de transición donde se debe establecer una empresa intermunicipal (IKS), que, siempre que"
+},
+{
+"num": "BOAMP-26-124264",
+"title": "CONCOURS RESTREINT DE MAITRISE D'OEUVRE SUR ESQUISSE Construction du Centre Technique Municipal de la Commune de Marnaz",
+"buyer": "Commune de MARNAZ",
+"country": "FRA",
+"pub": "2026-12-24",
+"deadline": "",
+"place": "dép. 74",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124264",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Etude",
+"first_seen": "2026-12-24",
+"title_es": "concours restreint de maîtrise d'oeuvre sobre esquisse – Construcción del Centro Técnico Municipal de la Comuna de Marnaz",
+"desc_es": "Procedimiento Restringido · Estudio"
+},
+{
+"num": "BOAMP-26-124101",
+"title": "CONCOURS DE MAÎTRISE OEUVRE POUR L'OPERATION  \"CONSTRUCTION DU BÂTIMENT VILLE HÔPITAL\" AU PROFIT DU CENTRE HOSPITALIER INTERCOMMUNAL BRIGNOLES-LE LUC EN PROVENCE",
+"buyer": "Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer",
+"country": "FRA",
+"pub": "2026-12-24",
+"deadline": "",
+"place": "dép. 83",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124101",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-24",
+"title_es": "concours de maîtrise oeuvre para la operación \"Construcción del edificio Ciudad Hospital\" a favor del Centro Hospitalario Intercomunal Brignoles-Le Luc en Provence",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "BOAMP-26-124455",
+"title": "Concours retreint de maîtrise d'oeuvre sur esquisse + pour la restructuration - extension du stade de la Libération à Boulogne-sur-Mer",
+"buyer": "MAIRIE DE BOULOGNE SUR MER",
+"country": "FRA",
+"pub": "2026-12-24",
+"deadline": "",
+"place": "dép. 62",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124455",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-24",
+"title_es": "concours restreint de maîtrise d'oeuvre sobre esquisse + para la reestructuración-ampliación del estadio de la Liberación en Boulogne-sur-Mer",
+"desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "PLACE-2026/0033799",
+"title": "Redacció de 17 projectes executius per a l’obertura i manteniment de la franja exterior de protecció d’urbanitzacions i altres nuclis de població",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-02-01 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/0cffb764-59c0-49e3-a218-a03bc25b2a68/300980777",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "34946",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302947786/6E7BD06949A3DCF3E6FD23DDC5762D0F",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302947789/F9D8049D55ECD47A697D805D725484A5"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71245000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-SE/14/26",
+"title": "Redacción del Proyecto de Ejecución y Dirección Facultativa de las obras de ampliación del IES ZUBIRI-MANTEO BHI de Donostia (Gipuzkoa)",
+"buyer": "Gobierno Vasco-Dirección de Gestión Económica",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-22 09:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768427/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "500000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14285518&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14285519&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71200000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-914065/26",
+"title": "Servei consistent en l’assistència tècnica per la redacció de projectes i direcció d’obres del projecte de la reurbanització i millora de la mobilitat de l’Av. del Mar entre Av. d’Europa i el carrer dels Tellinairies de ",
+"buyer": "Àrea Metropolitana de Barcelona",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-13 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/6e1dcf1e-e9df-4b9b-af22-08c758552ccc/300979247",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "28371",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302941809/3212E7030E1DD47757DBA0AEC7C5B6F1",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302941828/8FA1F5674ECDCEF67904526507B7A6F5"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-B031-2026-00002",
+"title": "Servicio de redacción de proyecto técnico para ejecución de itinerario accesible",
+"buyer": "Ayuntamiento Elantxobe-Pleno",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-22 14:00",
+"place": "Elantxobe",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3782587/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "354641",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14284726&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14284727&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71242000",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260433B",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260433B",
+"num": "COAVN-20260433B"
+}
+],
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-08A_2026",
+"title": "Contrato de servicio para la redacción del proyecto técnico, dirección facultativa y coordinación de seguridad y salud de la obra de “Mejora de la accesibilidad en el polideportivo municipal de Ribera Baja”",
+"buyer": "Ayuntamiento de Ribera Baja -Alcaldía",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2026-12-25 14:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770130/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "15000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14284486&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14284487&R01HNoPortal=true"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71200000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-2026/0043043",
+"title": "Redacció d’un màxim de vuit programes memòria d’intervenció integral per accedir al finançament previst a la Llei 11/2022, de 29 de desembre, de millorament urbà, ambiental i social dels barris i les viles, dividits en 3",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-25 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/e4c2fbba-5f05-4252-8534-765a440ec11c/300981021",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "200460",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302948378/5DC5516A4DAFCBA478CFE6DEB59AB071",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302948380/69CC8122334F9BCBEB70F99FEB277550"
+],
+"desc": "Abierto · Servicios · CPV 90713000, 71410000, 71240000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-A/SUM-024261/2026",
+"title": "Instalación y puesta en marcha de una Unidad de Producción de Radiofármacos (Unidad PRADO), formada por ciclotrón y sus laboratorios asociados, para el Servicio Madrileño de Salud, de acuerdo con lo indicado en el Pliego",
+"buyer": "Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-02-04 23:59",
+"place": "",
+"url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-mixto-suministro-instalacion-puesta-marcha-unidad-produccion",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "11808043",
+"cur": "EUR",
+"docs": [
+"https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/pa_sum_212026_pcap_ciclotron.pdf",
+"https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/pa_sum_212026_ppt.pdf"
+],
+"desc": "Abierto · Suministros · CPV 45215100, 71240000, 31643000, 33100000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-A/SER-060917/2026",
+"title": "El objeto de este contrato es la prestación del servicio de terapia asistida con perros, mediante un programa de terapia asistida con perros para pacientes de las unidades de Cuidados Psiquiátricos Prolongados (UCPP), Un",
+"buyer": "Hospital Universitario José Germain",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-12 23:59",
+"place": "",
+"url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-terapia-asistida-perros-hospital-universitario-jose-germain-aser",
+"source": "PLACE (CCAA)",
+"proc": "",
+"kind": "licitación",
+"value": "29591",
+"cur": "EUR",
+"docs": [
+"https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/3._27_pcap_944_servicios_abierto_simplificado_abreviado_censurado.pdf",
+"https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/4._pliego_de_prescripciones_tecnicas_del_contrato_de_terapia_asistida_con_perros_2027_censurado_0.pdf"
+],
+"desc": "999 · Servicios · CPV 85320000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-2026/0011421",
+"title": "Redacció i lliurament de l’actualització de divuit (18) Plans municipals de Prevenció d'Incendis forestals (PPI) de municipis de la demarcació de Barcelona, en compliment de la Normativa vigent en matèria de prevenció d’",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-02-01 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c377b252-61e5-4441-81f1-28f4f1ab5ddc/300979778",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "62873",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302943664/43BA4CF9905F863E1BC194E47DD9F1C6",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302943689/4CCC0869AC1B2AD6077E3719F727BA45"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71245000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-8071_EXP 26-24-03",
+"title": "Redacción del proyecto y, en su caso, dirección de obra para la reforma de los edificios de El Ferial y La Contienda en Larra-Belagua financiado con fondos europeos provenientes del programa: INTERREG VI-A ESPAÑA-FRANCIA",
+"buyer": "Representante legal de NICDO.",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-18 12:00",
+"place": "Larra-Belagua",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223102937B8F4D4BC",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "54000",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71000000",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260432N",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260432N",
+"num": "COAVN-20260432N"
+}
+],
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-2026/0031844",
+"title": "Treballs de suport dels expedients d’Expropiació",
+"buyer": "Diputació de Barcelona",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-18 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/cbcc7a12-1aec-4b1b-89ec-04389e3bbad2/300980071",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "822840",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302944399/963D351B07D252EA6D4EB500BAE38D78",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302944400/148956488BF5344C24713E2D8904C451"
+],
+"desc": "Abierto · Servicios · CPV 71241000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-TA. PT-CPB-25123 i PC. PC-CPB-25123",
+"title": "Contrato de servicios para la asistencia técnica para la redacción del proyecto de trazado y proyecto constructivo \"Mejora del nudo ala C-55 en el PK 11+500. Enlace aéreo. Monistrol de Montserrat”. Claves: PT-CPB-25123 y",
+"buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-02-08 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/26b2b0f3-0cef-410a-84b3-40e1f6df7069/300978735",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "757957",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302939618/41BB79C7E3C14272998ADDF08DA731EF",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302939619/6066333476508B7C5C064DA9AF07F8A8"
+],
+"desc": "Abierto · Servicios · CPV 71242000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-607.2026.083",
+"title": "Servicios de redacción del proyecto de construcción y adecuación interior del local situado en la plaza de l'Esvoranc número 1, 2, 3, 4 para acoger el Casal Infantil Municipal La Torre, en el barrio del Carmel, en el Dis",
+"buyer": "Barcelona d'Infraestructures Municipals SA",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-27 13:00",
+"place": "Barcelona",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/6514520c-5edc-484b-8f04-76fce8bc7d70/300979644",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "58390",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302943196/E719C2578DCF3B21A1DD704B307C7D8D",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302943207/6376876787E1B4622ADCF73B84037DF7"
+],
+"desc": "Abierto · Servicios · CPV 71240000",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262095ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262095ES",
+"num": "COAVN-20262095ES"
+}
+],
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-CCS12026000089",
+"title": "El objeto del Sistema Dinámico de Adquisición (en adelante, SDA) es la selección de empresas con las capacidades técnicas y materiales suficientes que podrán participar en las licitaciones para la adjudicación de los con",
+"buyer": "Ajuntament d'Olot",
+"country": "ESP",
+"pub": "2026-12-23",
+"deadline": "2027-01-22 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/ba0da683-491a-4ee1-a563-9d86895a16ed/300978832",
+"source": "PLACE (CCAA)",
+"proc": "seleccion",
+"kind": "licitación",
+"value": "0",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302941484/2A166DED54288BFBBC6B62A6EFC5D530",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302941485/6816EA9E5897A83055606B1948BC5AB3"
+],
+"desc": "Restringido · Servicios · CPV 71310000, 71240000, 71350000",
+"first_seen": "2026-12-24"
 }
 ]
