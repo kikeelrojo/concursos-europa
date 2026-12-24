@@ -27728,7 +27728,7 @@
 "title": "Servicios para la redacción del anteproyecto global y de los proyectos de construcción para la remodelación de la estación de cercanías de Majadahonda y del edificio del aparcamiento (Madrid)",
 "buyer": "ADIF - Presidencia",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-24",
 "deadline": "2027-03-12 13:00",
 "place": "Madrid",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=e4ETIGiafSweC9GJQOEBkQ%3D%3D",
@@ -49699,7 +49699,7 @@
 "title": "servicios para la Redacción de Proyecto de Ejecución y Dirección de Obra de Espacio Dotacional Público en Antiguo Solar de Correos y Urbanización de su Entorno (Almería)",
 "buyer": "Comisión Ejecutiva de la Gerencia Municipal de Urbanismo del Ayuntamiento de Almería",
 "country": "ESP",
-"pub": "2026-11-30",
+"pub": "2026-12-24",
 "deadline": "2026-12-28 23:59",
 "place": "Almería",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZQaXKabRuUTmnwcj%2BxbdTg%3D%3D",
@@ -60678,12 +60678,19 @@
 "url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260432N",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260432N",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
-"value": "",
-"cur": "",
+"value": "54000",
+"cur": "EUR",
 "desc": "Presupuesto: 54.000,00 Euros (IVA excluido) · Publicado en: www.navarra.es (23/12/2026)",
-"first_seen": "2026-12-23"
+"first_seen": "2026-12-23",
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223102937B8F4D4BC",
+"num": "PLACE-8071_EXP 26-24-03"
+}
+]
 },
 {
 "num": "COAVN-20260433B",
@@ -61009,7 +61016,7 @@
 "title": "El contrato tiene por objeto la prestación de la asistencia técnica para la realización del estudio hidrológico e hidráulico, documentación ambiental, redacción de proyecto de construcción de balsa de laminación, direcci",
 "buyer": "Alcaldía del Ayuntamiento de Campillos",
 "country": "ESP",
-"pub": "2026-12-23",
+"pub": "2026-12-24",
 "deadline": "2027-01-05 23:55",
 "place": "Málaga",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HwlvTABoI%2B%2FL1rX3q%2FMAPA%3D%3D",
@@ -61739,6 +61746,77 @@
 "https://contractaciopublica.cat/portal-api/descarrega-document/302941485/6816EA9E5897A83055606B1948BC5AB3"
 ],
 "desc": "Restringido · Servicios · CPV 71310000, 71240000, 71350000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-33689/2026",
+"title": "El objeto del contrato es la redacción del proyecto técnico de señalización turística, comercial y direccional del municipio de Arrecife.",
+"buyer": "Alcaldía del Ayuntamiento de Arrecife",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-18 14:00",
+"place": "Lanzarote",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aFklYb3DVyR4zIRvjBVCSw%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "14500",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BWC5/o/bnqd693JaJU5ugXBSDUhPznIqwVc2uroZmtHapxX7GkPlMyaFs5OE8hZzG7qrplmMbqVfZmOKl/JPYvtTiXEm3CBxxgYDsuCaqUD3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IYkCbFJdyk3KfJyz2WcGn507cCXOQBsgRkDC6cyMm7v%2BMn9zRdybSHOG8oyUMhxy9BwQ1g71EBoNR3Jbd91fWyFjc/I%2BqFI/cY1LIKtoicgC1/zDIE0Kw/PWNnLS0Z0z",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Kss5siiMTykS8mjas8b1stL2HJ1bLp6ar1FS0TmVz%2BMVjDpnkmYlPoBvL77TO2UvlFZBKBccUX8aJUxrBp%2BerrDYN9k4bGyQq412m/pRtHLVTD3T98KC0nSgQFM0q%2B5s"
+],
+"desc": "Abierto · Servicios · CPV 71300000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-04101/2026/275-SEROB",
+"title": "Acuerdo Marco para la prestación de los servicios de arquitectura necesarios para las obras de demolición, conservación de las condiciones\r\nde seguridad, instalación de apeos, apuntalamientos u otras medidas excepcionale",
+"buyer": "Concejalía Delegada de Contratación del Ajuntament de València",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-25 23:59",
+"place": "Valencia/València",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zgNy7Ov7qbW7JOCXkOhcDg%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "200096",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ikb5KT/TP4v%2BpDUgR7GZ0j79wYDIDmWuSt9Rn48Ldub7muMaoNWUXD8m2WEUAKAkg5k8bU0ZS5vYosHHXC4SB46%2B8RSqL2Bm0PlFuiuL9wF45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BWC5/o/bnqd693JaJU5ugdIGCPEsTjWKk0FIWA0ZBP5G4UgPcIakV31yE97VUCU/fYbva6igY/LTfo9dJnfeaasvn4Lp4SKa4s/x8eeLYtbDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bZ9QB6d0nTuOk38PRT7fjEFvY0oJK13gjQMiumA3t6HjZiQt6dnEFDZQz1kaKsSrG3vIP3dBJKwRuDkLMGmFz91Zb8zvjmvPBzi6g7UrwB33GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OjrjeGxvSLdyubwRY5SsEWaNaZBqzT1ah3eynso25YjUe3BKwwJPIdEe5OZyaFAvIAE9btxKEgUzhejaFjOE3FYqChOApiseiIMKxUXmCo8ZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KrqEeG5CQOpHgxQRTzBJT8AqXZ1I31nQVenkGgs8AvRYx8HQY4NDImWVMDbOBT1HBOq8xfqyNRAriEEPI6DmMDigPKRJgjdWdEeDrSA41A/fdyQgZAdTm3EfcUAC7CJ6"
+],
+"desc": "Abierto · Servicios · CPV 71200000",
+"first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-2026/C004/000005",
+"title": "Servizo de limpeza de edificios, instalacións municipais e de limpeza e conserxería de centros escolares, culturais e deportivos municipais do Concello da Laracha",
+"buyer": "Junta de Gobierno Local del Ayuntamiento de A Laracha",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-25 19:00",
+"place": "A Coruña",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2QKn%2Bqd23lr9pbnDwlaUlg%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "964140",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2CN7dQBNC5XavzbUZ9vLHB2a4yv%2BW8BuSFXXW1qU%2BqC7aTK7Zpksuh04/rZ2nwYeYdtwMG/I%2BL1/drtR07KGuLHP0%2BQQnru88PX/Wuzw83v6CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=JBMIggXDflFDzjBiLlmc8smDolwl1kXkOuz5y7Jmf6ztvEh8Anz384DAA8SiU4kneK39us5D7N46eD9DTPsUW2k007wqUZ7Gwo7z5oaXRTd7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=la6xa%2B51i3hS6UFVpvIPAWKjVW0Gm5IByZRoQ8w6KVUduFG6v7z3n5JqYDtiJ6QS8wRaCqEXsG50vUG5xyTHeAB304x8/gLZkxjRuN7EjkmHAj0WEJrB5sP7amrh2jBD",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FCrXDTHwO6aoopCoHZZBRSs9eGaxBlb%2BLHJ3jmw3Nbf9aPMLeUH7NZyApAk2fMJ98EySSzCInfQGpi8x98vOIS0J9j1Yzhd05sp6MCbkcLp45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n%2B8KE9d5t6YQIBQmW63GnbnZjwwnmeHDTsqbXiAXwMEBNZIAdEYCdtKjyZiZjtwUvtKbJ4Gcakos9r5Oyl3YlY8aUjMGS6XDC%2Bvkt4kI1jd7QB3HKyQaFUExmUVQCerk",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ljdIZD%2B%2BRcaGSkmgxSUGQ9fLMTY84UbBO70bjnmdCNeUDmngjg6QG0cDqKbHxjggVqowCBE3t9TkkxDMNxlJDtQMziFCaGQwjqbimNeHltYC1/zDIE0Kw/PWNnLS0Z0z"
+],
+"desc": "Abierto · Servicios · CPV 90911200, 98341130",
 "first_seen": "2026-12-24"
 }
 ]
