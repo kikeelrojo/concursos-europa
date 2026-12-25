@@ -45063,7 +45063,20 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K5nOCdtKj8h2LhAANEYpl/XV/b8voIGsQsybhTURKcMK79O7bOflheVBMu0DOnfBPNKq0BctbIQIMWmFS/9fW7NVLLm3p8M%2BNQ8wdhe04Sp7QB3HKyQaFUExmUVQCerk"
 ],
 "desc": "Abierto · Servicios · CPV 71221000",
-"first_seen": "2026-11-22"
+"first_seen": "2026-11-22",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262062ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262062ES",
+"num": "COAVN-20262062ES"
+},
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262063ES",
+"num": "COAVN-20262063ES"
+}
+]
 },
 {
 "num": "PLACE-C/0084/A/26/6",
@@ -55875,12 +55888,23 @@
 "url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260412B",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260412B",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "61833",
 "cur": "EUR",
 "desc": "Presupuesto: 61.833,09 euros (IVA excluido) · Publicado en: www.euskadi.eus (14/12/2026)",
-"first_seen": "2026-12-16"
+"first_seen": "2026-12-16",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14150006&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14150007&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770146/es_doc/index.html",
+"num": "PLACE-OS102612.003"
+}
+]
 },
 {
 "num": "COAVN-20260413CV",
@@ -55893,12 +55917,23 @@
 "url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260413CV",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260413CV",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "301652",
 "cur": "EUR",
 "desc": "Presupuesto: 301.652,89 euros (IVA excluido) · Publicado en: www.euskadi.eus (15/12/2026)",
-"first_seen": "2026-12-16"
+"first_seen": "2026-12-16",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14162619&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14162623&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771552/es_doc/index.html",
+"num": "PLACE-28_26"
+}
+]
 },
 {
 "num": "COAVN-20260414B",
@@ -55911,12 +55946,23 @@
 "url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260414B",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260414B",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "45454",
 "cur": "EUR",
 "desc": "Presupuesto: 45.454,55 euros (IVA excluido) · Publicado en: www.euskadi.eus (14/12/2026)",
-"first_seen": "2026-12-16"
+"first_seen": "2026-12-16",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14158194&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14158195&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771690/es_doc/index.html",
+"num": "PLACE-94/26"
+}
+]
 },
 {
 "num": "COAVN-20260416G",
@@ -55965,12 +56011,23 @@
 "url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260418B",
 "coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260418B",
 "source": "COAVN Euskadi-Navarra",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "1621300",
 "cur": "EUR",
 "desc": "Presupuesto: 1.621.300 euros (IVA excluido) · Publicado en: www.euskadi.eus (16/12/2026)",
-"first_seen": "2026-12-16"
+"first_seen": "2026-12-16",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14175418&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14175419&R01HNoPortal=true"
+],
+"alt": [
+{
+"source": "PLACE (CCAA)",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001808/es_doc/index.html",
+"num": "PLACE-2026/01808"
+}
+]
 },
 {
 "num": "BOAMP-26-121852",
@@ -58115,18 +58172,18 @@
 "title": "Concurso de proyectos con intervención de un jurado para seleccionar la mejor propuesta para la contratación de los servicios de redacción y elaboración del proyecto básico de la tercera fase de ampliación del Hospital d",
 "buyer": "Consorci Mar Parc de Salut de Barcelona",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-24",
 "deadline": "2027-02-02 11:00",
 "place": "Barcelona",
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/39f5e3c7-9c35-42c6-a173-dde100a19ab9/300970409",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/39f5e3c7-9c35-42c6-a173-dde100a19ab9/300979842",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
 "kind": "concurso",
 "value": "2479338",
 "cur": "EUR",
 "docs": [
-"https://contractaciopublica.cat/portal-api/descarrega-document/302925710/FECDB600E7E81D04C777212FB0BB4ECC",
-"https://contractaciopublica.cat/portal-api/descarrega-document/302925711/143B6B7155583B1C84C325542FC242D2"
+"https://contractaciopublica.cat/portal-api/descarrega-document/302943884/FECDB600E7E81D04C777212FB0BB4ECC",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302943885/143B6B7155583B1C84C325542FC242D2"
 ],
 "desc": "Concurso de proyectos · Servicios · CPV 71242000, 71520000",
 "alt": [
@@ -58245,7 +58302,7 @@
 "buyer": "Consejería de Agricultura, Ganadería, Pesca y Desarrollo Sostenible. Dirección General de Medio Natural, Biodiversidad y Espacios Protegidos",
 "country": "ESP",
 "pub": "2026-12-23",
-"deadline": "2027-01-04 17:59",
+"deadline": "2027-01-25 17:59",
 "place": "Mengíbar (Jaén)",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262066ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262066ES",
@@ -61818,5 +61875,107 @@
 ],
 "desc": "Abierto · Servicios · CPV 90911200, 98341130",
 "first_seen": "2026-12-24"
+},
+{
+"num": "PLACE-3192_382/2026",
+"title": "Asesoramiento urbanístico Ayuntamiento de Cabanillas",
+"buyer": "Alcaldia del Ayuntamiento de Cabanillas",
+"country": "ESP",
+"pub": "2026-12-25",
+"deadline": "2027-01-13 14:00",
+"place": "",
+"url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261221101952941AE24D",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "50",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71410000",
+"first_seen": "2026-12-25"
+},
+{
+"num": "PLACE-ERPC-2026-77",
+"title": "Servei d'assistència tècnica per a la definició, anàlisi d'alternatives i redacció del projecte executiu de la pèrgola fotovoltaica del Parc Central de Girona.",
+"buyer": "Energies Renovables Públiques de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-22 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b5f8e917-fa78-4c6e-9d99-baf1c106736f/300982468",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "105000",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302953316/C21B05F6B823798F26E8AC19D2B79F63",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302953318/C06262D02C8F345B8C0E099C0D69A1C3"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71000000",
+"first_seen": "2026-12-25"
+},
+{
+"num": "PLACE-905890/26",
+"title": "Servei consistent en la redacció de projectes executius de substitució de sistemes tèrmics en equipaments per bombes de calor (2 lots).",
+"buyer": "Àrea Metropolitana de Barcelona",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-15 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/930daa5b-54d9-4f7b-b39f-561696be16ca/300982357",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "78800",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302952949/2CB20912FE9A51D129D59422F1B657D8",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302952950/08F445AF2B0A8A198B5B41E74098118B"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71300000",
+"first_seen": "2026-12-25"
+},
+{
+"num": "PLACE-905891/26",
+"title": "Serveis consistent en la redacció de projectes executius de substitució de sistemes tèrmics en equipaments per bombes de calor (2 lots)",
+"buyer": "Àrea Metropolitana de Barcelona",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-15 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b3d7c2c6-84b5-41ef-bbb8-09dc9dcd53dc/300980892",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "65800",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302953004/5C76036B7243FFC49F597430018C8004",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302953005/197BE98E80D769230385523D8E3D3A12"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71300000",
+"first_seen": "2026-12-25"
+},
+{
+"num": "PLACE-PC. MIB-23026",
+"title": "Contracte de serveis per a l'assistència tècnica per a la redacció del projecte constructiu \"Millora de l'evacuació de les andanes i vestíbuls de l'intercanviador d’Arc de Triomf (L1 d'FMB i Renfe)\". Clau: PC-MIB-23026",
+"buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-24",
+"deadline": "2027-01-25 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/f4bb93e3-cf45-44b2-927e-f1b0eb3a9631/300981519",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "82892",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302950065/0A93FFCE6646662860D285CFD1416334",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302950082/6CE3E204194775455C8A6E4949776983"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71242000",
+"first_seen": "2026-12-25"
 }
 ]
