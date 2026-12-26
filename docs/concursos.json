@@ -56213,12 +56213,20 @@
 "cur": "",
 "proc": "restricted",
 "desc": "Die Stadt Bad Salzuflen beabsichtigt im Rahmen des Städtebau-förderungsprogramms „Vielfältiges Schötmar“ die gestalterische und funktionale Aufwertung des Marktplatzes im Ortsteil Schötmar. Ziel ist die Entwicklung einer funktionalen, lebendigen, identitätsstiftenden und barrierearmen Ortsmitte mit erhöhter Aufenthaltsqualität. Zweck des Wettbewerbs ist die Suche nach guten Lösungsvorschlägen zur Umgestaltung des Marktplatzes und die Suche nach einem Team, welches geeignet ist, diese Lösungsvorschläge fachgerecht umzusetzen.",
-"place": "",
+"place": "Bad Salzuflen (Alemania)",
 "url": "https://ted.europa.eu/es/notice/-/detail/884482-2026",
 "source": "TED",
 "first_seen": "2026-12-18",
 "title_es": "Alemania – Servicios de arquitectura para instalaciones al aire libre – Realisierungswettbewerb Neugestaltung Marktplatz Schötmar (Bad Salzuflen)",
-"desc_es": "La Ciudad de Bad Salzuflen tiene la intención de llevar a cabo, en el marco del programa de fomento urbanístico \"Vielfältiges Schötmar\", la mejora formal y funcional de la plaza del mercado en el distrito de Schötmar. El objetivo es el desarrollo de un centro urbano funcional, dinámico, generador de identidad y accesible con mayor calidad de estancia. Propósito del concurso"
+"desc_es": "La Ciudad de Bad Salzuflen tiene la intención de llevar a cabo, en el marco del programa de fomento urbanístico \"Vielfältiges Schötmar\", la mejora formal y funcional de la plaza del mercado en el distrito de Schötmar. El objetivo es el desarrollo de un centro urbano funcional, dinámico, generador de identidad y accesible con mayor calidad de estancia. Propósito del concurso",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262040IN",
+"alt": [
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262040IN",
+"num": "COAVN-20262040IN"
+}
+]
 },
 {
 "num": "884700-2026",
@@ -57033,7 +57041,7 @@
 "country": "ESP",
 "pub": "2026-12-18",
 "deadline": "2027-01-04 23:59",
-"place": "",
+"place": "Estella",
 "url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261218122330BB73B0B7",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -57042,7 +57050,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71242000, 71247000",
-"first_seen": "2026-12-19"
+"first_seen": "2026-12-19",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260423N",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260423N",
+"num": "COAVN-20260423N"
+}
+]
 },
 {
 "num": "PLACE-CONTR 2026 0000397686",
@@ -62025,5 +62041,21 @@
 ],
 "desc": "Abierto · Servicios · CPV 71410000, 71400000, 71240000",
 "first_seen": "2026-12-25"
+},
+{
+"num": "BOAMP-26-124844",
+"title": "Concours restreint de maîtrise d'oeuvre pour la création d'un terrain de football synthétique avec tribune, club house et vestiaires à Sartrouville",
+"buyer": "Ville de Sartrouville",
+"country": "FRA",
+"pub": "2026-12-26",
+"deadline": "",
+"place": "dép. 78",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124844",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Ingénierie",
+"first_seen": "2026-12-26",
+"title_es": "Concours restreint de dirección de obra para la creación de un campo de fútbol sintético con tribuna, club house y vestuarios en Sartrouville",
+"desc_es": "Procedimiento Restringido · Ingeniería"
 }
 ]
