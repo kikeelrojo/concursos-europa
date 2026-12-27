@@ -52312,7 +52312,7 @@
 "country": "ESP",
 "pub": "2026-12-18",
 "deadline": "2027-01-04 17:59",
-"place": "",
+"place": "Mengíbar (Jaén)",
 "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040659",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -52321,7 +52321,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71300000, 71200000",
-"first_seen": "2026-12-04"
+"first_seen": "2026-12-04",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262066ES",
+"alt": [
+{
+"source": "COAVN estatal",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262066ES",
+"num": "COAVN-20262066ES"
+}
+]
 },
 {
 "num": "PLACE-ELANKI001SERV2027",
@@ -55452,7 +55460,7 @@
 "pub": "2026-12-21",
 "deadline": "",
 "place": "",
-"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/iea_2027_opens_built_and_unbuilt_architecture_judged_on_its_own_merit",
+"url": "https://architektura.info/pl/wiadomosci/konkursy_architektoniczne/iea_2027_opens_built_and_unbuilt_architecture_judged_on_its_own_merit",
 "source": "architektura.info",
 "proc": "",
 "desc": "Architecture & Design Community has opened entries for the International Excellence Awards 2027. Architects and studios can submit realised buildings as well as competition entries, concepts and st...",
@@ -56634,17 +56642,31 @@
 "buyer": "Ayuntamiento de Martos",
 "country": "ESP",
 "pub": "2026-12-18",
-"deadline": "",
+"deadline": "2027-01-08 23:59",
 "place": "Martos",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262035ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262035ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
 "value": "148760",
 "cur": "EUR",
 "desc": "Presupuesto: 148.760,33 euros (IVA excluido) · Publicado en: Plataforma de contratación del Estado",
-"first_seen": "2026-12-18"
+"first_seen": "2026-12-18",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZqnaPq0Kt0hZDdnnIVYt2mdAOTs0Uh2CbAn3UcUNcPSoU83zZOktFP3j9RvFiLBQ8A6Br/k0c3mfNtt1l7xGcLoKBIAIgpT7xw5hmith7c0//q7NB2iMZvNyf0xrJmjt",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=I93S3m16kh7ECX4tNDSH%2BJT5Ui8AdTo88UiVWfTGd9mGBWHYUi2uiWPmbaYkt3M9IXvbqUWl%2B6Ee8TwGrh9TYYUWKwHMwh5qoyHbE%2Brlo/yCx2e6p7hqtlp2aFupgHMr",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=niL8F/B1E4MOfAWLpXwbvHoRxjQ6quIP6wbxWUUu1vjWjyT040cPn8MmBxWViSC8NKmxVoy5sb/WH%2BFO5EgJv/1dLed3QMB5mDRy9K9CsnRJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=U0X6G8IdgvjUHEMOfb7yXgau5NDMYVZ51I7IgvQA33VIAkkUTt6hEMq0QJUNz/jtx8Z%2BmMICe%2Bz%2B%2B/2bhjVuUGBu/xlipfu8lbpsM6Gy7if3GVhXrFFqN7yFncy7YfRK",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Fe6UsSXGfnIOpMeNt2PRTPFMQa3uhdVWf0509kAHVigR9vLMQbBvUoNRGkpmkOjKfk6l9XCkzaIkoiS6NxaHkfliifUda2TDriPsy4GHnFAC1/zDIE0Kw/PWNnLS0Z0z"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aHk5F%2FV0PKu7JOCXkOhcDg%3D%3D",
+"num": "PLACE-2026/11872"
+}
+]
 },
 {
 "num": "COAVN-20262036ES",
@@ -58207,6 +58229,16 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262058ES",
 "num": "COAVN-20262058ES"
+},
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/900044-2026",
+"num": "900044-2026"
+},
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/886902-2026",
+"num": "886902-2026"
 }
 ],
 "first_seen": "2026-12-22",
@@ -60455,7 +60487,7 @@
 "country": "ESP",
 "pub": "2026-12-22",
 "deadline": "2027-02-01 23:59",
-"place": "",
+"place": "Pamplona",
 "url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261216150128725AF9D3",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -60464,7 +60496,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71240000",
-"first_seen": "2026-12-23"
+"first_seen": "2026-12-23",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260419N",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260419N",
+"num": "COAVN-20260419N"
+}
+]
 },
 {
 "num": "PLACE-3184_INF 2026-05",
@@ -60473,7 +60513,7 @@
 "country": "ESP",
 "pub": "2026-12-22",
 "deadline": "2027-02-04 23:59",
-"place": "",
+"place": "Tudela",
 "url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612161434148C957F93",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
@@ -60482,7 +60522,15 @@
 "cur": "EUR",
 "docs": [],
 "desc": "Abierto · Servicios · CPV 71240000",
-"first_seen": "2026-12-23"
+"first_seen": "2026-12-23",
+"coavn_url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260420N",
+"alt": [
+{
+"source": "COAVN Euskadi-Navarra",
+"url": "https://www.coavn.org/coavn/jsp/concursos/fichaConcurso_es.jsp?numeroRegistro=20260420N",
+"num": "COAVN-20260420N"
+}
+]
 },
 {
 "num": "PLACE-1004_0005-CP01-2026-000242",
@@ -61089,7 +61137,7 @@
 "title": "El contrato tiene por objeto la prestación de la asistencia técnica para la realización del estudio hidrológico e hidráulico, documentación ambiental, redacción de proyecto de construcción de balsa de laminación, direcci",
 "buyer": "Alcaldía del Ayuntamiento de Campillos",
 "country": "ESP",
-"pub": "2026-12-24",
+"pub": "2026-12-26",
 "deadline": "2027-01-05 23:55",
 "place": "Málaga",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HwlvTABoI%2B%2FL1rX3q%2FMAPA%3D%3D",
@@ -62015,7 +62063,7 @@
 "title": "Servicios de redacción de los instrumentos de ordenación urbanística general, Plan General de Ordenación Municipal (PGOM), y detallada, Planes de Ordenación Urbana (POU), del municipio de Alcalá la Real (Jaén).",
 "buyer": "Junta de Gobierno del Ayuntamiento de Alcalá la Real",
 "country": "ESP",
-"pub": "2026-12-25",
+"pub": "2026-12-26",
 "deadline": "2027-01-22 23:59",
 "place": "Jaén",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S%2B9n3SGFriw2wEhQbcAqug%3D%3D",
@@ -62039,7 +62087,7 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=67gXogtCW7pohIDRDHQP4jxpTDuXSj0VzDN/wFlgc3/byYf1rO6dCiUYqD1lgMmSZj1YD9msYdklG8XbW5/C6gt6GOYQltoh/Rcr32TdnPLDdQD9RyhUmzT4jZ2In4zL",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DFVj7FE7mmR%2B33nDCJrNpKRlAxd9N29sXtLr/VvyzdEFuHcNl%2BMCNW2r194psMRMcb5ALrP%2BdTaazUsiHT3S3q0RC6ABZnzrO/RVPMtx6lwC1/zDIE0Kw/PWNnLS0Z0z"
 ],
-"desc": "Abierto · Servicios · CPV 71410000, 71400000, 71240000",
+"desc": "Abierto · Servicios · CPV 71410000, 71240000, 71400000",
 "first_seen": "2026-12-25"
 },
 {
