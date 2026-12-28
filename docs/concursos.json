@@ -29499,18 +29499,26 @@
 },
 {
 "num": "PL-konkurs_architektoniczno_urbanistyczny_na_opracowa",
-"title": "Konkurs architektoniczno-urbanistyczny na opracowanie koncepcji przebudowy ulic w rejonie Mariensztatu w Warszawie.",
-"buyer": "",
+"title": "Konkurs architektoniczno-urbanistyczny na opracowanie koncepcji architektonicznej wraz z zagospodarowaniem terenu dla inwestycji pn. Budowa placówk...",
+"buyer": "Miasto Stołeczne Warszawa Dzielnica Białołęka",
 "country": "POL",
-"pub": "2026-10-26",
-"deadline": "",
+"pub": "2026-12-28",
+"deadline": "2027-01-22T13:00",
 "place": "",
-"url": "https://architektura.info/pl/wiadomosci/konkursy_architektoniczne/konkurs_architektoniczno_urbanistyczny_na_opracowanie_koncepcji_przebudowy_ulic_w_rejonie_mariensztatu_w_warszawie",
+"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/konkurs_architektoniczno_urbanistyczny_na_opracowanie_koncepcji_architektonicznej_wraz_z_zagospodarowaniem_terenu_dla_inwestycji_pn_budowa_placowki_oswiatowej_przy_ul_bialoleckiej",
 "source": "architektura.info",
-"proc": "",
-"desc": "",
+"proc": "restricted",
+"desc": "Konkurs polega na wykonaniu koncepcji architektonicznej budynku szkoły podstawowej wraz z infrastrukturą towarzyszącą przy ul. Białołęckiej 231 w Warszawie, składającego się z 40 oddziałów dla uczniów w klasach I-VIII. Szczegółowy zakres i warunki udziału w konkursie zawiera Regulamin konkursu dostępny na stronie prowadzonego postępowania konkursowego.",
 "first_seen": "2026-10-26",
-"title_es": "Concurso arquitectónico-urbanístico para la elaboración de un concepto de reconstrucción de calles en la zona de Mariensztatu en Varsovia."
+"title_es": "Concurso arquitectónico-urbanístico para la elaboración de un concepto de reconstrucción de calles en la zona de Mariensztatu en Varsovia.",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/891351-2026",
+"num": "891351-2026"
+}
+]
 },
 {
 "num": "BOAMP-26-103733",
@@ -58229,16 +58237,6 @@
 "source": "COAVN estatal",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262058ES",
 "num": "COAVN-20262058ES"
-},
-{
-"source": "TED",
-"url": "https://ted.europa.eu/es/notice/-/detail/900044-2026",
-"num": "900044-2026"
-},
-{
-"source": "TED",
-"url": "https://ted.europa.eu/es/notice/-/detail/886902-2026",
-"num": "886902-2026"
 }
 ],
 "first_seen": "2026-12-22",
@@ -62048,7 +62046,7 @@
 "buyer": "Ville de Saint Martin de Crau",
 "country": "FRA",
 "pub": "2026-12-25",
-"deadline": "",
+"deadline": "2027-01-28T12:00",
 "place": "dép. 13",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124774",
 "source": "BOAMP",
@@ -62056,7 +62054,15 @@
 "desc": "Procédure Restreinte · Maîtrise d'oeuvre",
 "first_seen": "2026-12-25",
 "title_es": "CONCOURS RESTREINT DE DIRECCIÓN DE OBRA PARA LA RENOVACIÓN-AMPLIACIÓN DE LA PISCINA DE SAINT-MARTIN-DE-CRAU",
-"desc_es": "Procedimiento Restringido · Dirección de obra"
+"desc_es": "Procedimiento Restringido · Dirección de obra",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/903929-2026",
+"num": "903929-2026"
+}
+]
 },
 {
 "num": "PLACE-7791/2026",
@@ -62096,7 +62102,7 @@
 "buyer": "Ville de Sartrouville",
 "country": "FRA",
 "pub": "2026-12-26",
-"deadline": "",
+"deadline": "2027-01-28T12:00",
 "place": "dép. 78",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124844",
 "source": "BOAMP",
@@ -62104,7 +62110,15 @@
 "desc": "Procédure Restreinte · Ingénierie",
 "first_seen": "2026-12-26",
 "title_es": "Concours restreint de dirección de obra para la creación de un campo de fútbol sintético con tribuna, club house y vestuarios en Sartrouville",
-"desc_es": "Procedimiento Restringido · Ingeniería"
+"desc_es": "Procedimiento Restringido · Ingeniería",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/903957-2026",
+"num": "903957-2026"
+}
+]
 },
 {
 "num": "BOAMP-26-125023",
@@ -62121,5 +62135,95 @@
 "first_seen": "2026-12-26",
 "title_es": "SGAMI33-2026-43-FCS - Concurso para un Contrato de Dirección de Obra para la construcción de un alojamiento transitorio para la Policía nacional en el sitio del cuartel CRS en Cenon (33)",
 "desc_es": "Procedimiento Restringido · Dirección de obra"
+},
+{
+"num": "904826-2026",
+"title": "España – Servicios de programación de software y de consultoría – Concurso de proyectos con intervención del jurado para la ejecución y escalado de pilotos de innovación en el Puerto de Sevilla",
+"buyer": "Autoridad Portuaria de Sevilla",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-01-25T13:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "open",
+"desc": "Concurso de proyectos con intervención del jurado para la ejecución y escalado de pilotos de innovación en el Puerto de Sevilla. El concurso se estructura en tres lotes independientes, cada uno correspondiente a un reto de innovación: -Reto 1. Optimización de la hora prevista de llegada a la Boya de Recalada n.º 1 Juan Sebastián Elcano, en Bonanza, mediante la mejora de la predicción de la ETA y la determinación de una RTA compatible con las ventanas de marea. -Reto 2. Seguimiento y optimización de los servicios portuarios de suministro de combustible y recogida de residuos MARPOL, mediante la identificación y seguimiento de vehículos y conductores y su vinculación con las operaciones previstas. -Reto 3. Supervisión automatizada de operativas críticas mediante drones, incluyendo la medición de superficies ocupadas, vigilancia perimetral, monitorización de vertidos y la monitorización del entorno de buques de pasaje.",
+"place": "Sevilla",
+"url": "https://ted.europa.eu/es/notice/-/detail/904826-2026",
+"source": "TED",
+"first_seen": "2026-12-28"
+},
+{
+"num": "903757-2026",
+"title": "Francia – Servicios de arquitectura para edificios – CONCOURS DE MAITRISE D'OEUVRE POUR LA CONSTRUCTION DE 48 LOGEMENTS COLLECTIFS ENVIRON - PARC D'ACTIVITE EUREKA - LOT A - MONTPELLIER",
+"buyer": "ALTEMED",
+"country": "FRA",
+"pub": "2026-12-28",
+"deadline": "2027-02-05T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "restricted",
+"desc": "La présente consultation concerne un concours restreint de Maitrise d'oeuvre en application des articles L.2125-1 2° et R.2162-15 à R.2162-26 du Code de la Commande Publique. Il s'agit du lancement de la première phase du concours afin de sélectionner quatre candidats pour présenter une étude architecturale (phase 2). Le projet sera situé Parc d'activité Euréka sur le site de l'ancien hôtel des entreprises du Millénaire à Montpellier",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/903757-2026",
+"source": "TED",
+"first_seen": "2026-12-28",
+"title_es": "Francia – Servicios de arquitectura para edificios – CONCOURS DE MAITRISE D'OEUVRE PARA LA CONSTRUCCIÓN DE APROXIMADAMENTE 48 VIVIENDAS COLECTIVAS - PARQUE DE ACTIVIDADES EUREKA - LOTE A - MONTPELLIER",
+"desc_es": "La presente consulta concierne un concours restreint de Maitrise d'oeuvre en aplicación de los artículos L.2125-1 2° y R.2162-15 a R.2162-26 del Código de la Contratación Pública. Se trata del lanzamiento de la primera fase del concurso para seleccionar cuatro candidatos que presenten un estudio arquitectónico (fase 2). El proyecto se ubicará en Parque de ac"
+},
+{
+"num": "PL-terminal_miejskiej_mobilnosci_powietrznej_w_nowym_",
+"title": "Terminal Miejskiej Mobilności Powietrznej w Nowym Jorku",
+"buyer": "",
+"country": "POL",
+"pub": "2026-12-28",
+"deadline": "",
+"place": "",
+"url": "https://architektura.info/layout/set/mail/wiadomosci/konkursy_architektoniczne/terminal_miejskiej_mobilnosci_powietrznej_w_nowym_jorku",
+"source": "architektura.info",
+"proc": "",
+"desc": "",
+"first_seen": "2026-12-28",
+"title_es": "Terminal de Movilidad Urbana Aérea en Nueva York"
+},
+{
+"num": "PL-cpdi_africa_competition",
+"title": "CPDI Africa Competition",
+"buyer": "",
+"country": "POL",
+"pub": "2026-12-28",
+"deadline": "",
+"place": "",
+"url": "https://architektura.info/layout/set/mail/wiadomosci/konkursy_architektoniczne/cpdi_africa_competition",
+"source": "architektura.info",
+"proc": "",
+"desc": "The CPDI Africa Competition invites professionals and students from the global design community to develop contemporary prototypes guided by the CPDI Africa 5 Elements of African-Centered Architecture—a framework rooted in authentic design expressions across African ethnic identities.",
+"first_seen": "2026-12-28",
+"title_es": "Competencia CPDI Africa",
+"desc_es": "La Competencia CPDI Africa invita a profesionales y estudiantes de la comunidad global de diseño a desarrollar prototipos contemporáneos guiados por los 5 Elementos de Arquitectura Centrada en África de CPDI Africa—un marco enraizado en expresiones de diseño auténticas a través de identidades étnicas africanas."
+},
+{
+"num": "PL-konkurs_na_opracowanie_koncepcji_architektoniczno_",
+"title": "Konkurs na opracowanie koncepcji architektoniczno-urbanistycznej rynku w Margoninie.",
+"buyer": "",
+"country": "POL",
+"pub": "2026-12-28",
+"deadline": "",
+"place": "",
+"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/konkurs_na_opracowanie_koncepcji_architektoniczno_urbanistycznej_rynku_w_margoninie",
+"source": "architektura.info",
+"proc": "",
+"desc": "Rekomendacja SARP Bieżące",
+"alt": [
+{
+"source": "sarp.warszawa.pl",
+"url": "https://sarp.warszawa.pl/sarp_konkurs/konkurs-na-opracowanie-koncepcji-architektoniczno-urbanistycznej-zagospodarowania-rynku-w-pultusku/",
+"num": "SARP-konkurs-na-opracowanie-koncepcji-archite"
+}
+],
+"first_seen": "2026-12-28",
+"title_es": "Concurso para la elaboración de concepto arquitectónico-urbanístico de la plaza en Margonin.",
+"desc_es": "Recomendación SARP Vigente"
 }
 ]
