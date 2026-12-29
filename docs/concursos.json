@@ -57686,12 +57686,20 @@
 "cur": "",
 "proc": "oth-mult",
 "desc": "Gegenstand des Realisierungswettbewerbs ist - die Planung eines Neubaus für eine Kita mit drei Kindergarten- und einer Krippengruppe mit einer Fläche von ca. 1.200 m2 BGF. Geschätzte Baukosten KG 300+400: ca. 3,4 Mio. EUR netto. - die Gestaltung der Freianlagen für Kindergarten und Kinderkrippe mit ca. 1.300 m2 Fläche. Geschätzte Baukosten KG 500: ca. 500.000 EUR netto.",
-"place": "",
+"place": "Tauberbischofsheim (Alemania)",
 "url": "https://ted.europa.eu/es/notice/-/detail/886274-2026",
 "source": "TED",
 "first_seen": "2026-12-21",
 "title_es": "Alemania – Servicios de arquitectura para edificios – Kindergarten St. Martin, Tauberbischofsheim - Realisierungswettbewerb nach RPW 2013 im VgV-Verfahren",
-"desc_es": "Objeto del Realisierungswettbewerb es la planificación de una nueva construcción para una guardería con tres grupos de jardín de infancia y un grupo de guardería con una superficie de aproximadamente 1.200 m² BGF. Costos de construcción estimados KG 300+400: aproximadamente 3,4 millones EUR neto. La disposición de las áreas libres para guardería y parvulario con aproximadamente 1.300 m² de superficie. Costos de construcción estimados KG 500:"
+"desc_es": "Objeto del Realisierungswettbewerb es la planificación de una nueva construcción para una guardería con tres grupos de jardín de infancia y un grupo de guardería con una superficie de aproximadamente 1.200 m² BGF. Costos de construcción estimados KG 300+400: aproximadamente 3,4 millones EUR neto. La disposición de las áreas libres para guardería y parvulario con aproximadamente 1.300 m² de superficie. Costos de construcción estimados KG 500:",
+"coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262060IN",
+"alt": [
+{
+"source": "COAVN internacional",
+"url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=IN&numeroRegistro=20262060IN",
+"num": "COAVN-20262060IN"
+}
+]
 },
 {
 "num": "889601-2026",
@@ -60324,7 +60332,7 @@
 "title": "Servicios de redacción del proyecto de ejecución, dirección facultativa de las obras y elaboración del estudio de seguridad y salud para la renovación de un tramo de la red municipal de abastecimiento de agua del municip",
 "buyer": "Ayuntamiento de Zuia-Alcalde",
 "country": "ESP",
-"pub": "2026-12-23",
+"pub": "2026-12-28",
 "deadline": "2027-01-26 14:00",
 "place": "Zuia",
 "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767405/es_doc/index.html",
@@ -60334,8 +60342,8 @@
 "value": "74380",
 "cur": "EUR",
 "docs": [
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14273995&R01HNoPortal=true",
-"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14273996&R01HNoPortal=true"
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14302269&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14302275&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71240000",
 "first_seen": "2026-12-23",
@@ -62137,7 +62145,7 @@
 "buyer": "SGAMI SUD-OUEST",
 "country": "FRA",
 "pub": "2026-12-26",
-"deadline": "",
+"deadline": "2027-03-12T12:00",
 "place": "dép. 33",
 "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125023",
 "source": "BOAMP",
@@ -62145,7 +62153,15 @@
 "desc": "Procédure Restreinte · Maîtrise d'oeuvre",
 "first_seen": "2026-12-26",
 "title_es": "SGAMI33-2026-43-FCS - Concurso para un Contrato de Dirección de Obra para la construcción de un alojamiento transitorio para la Policía nacional en el sitio del cuartel CRS en Cenon (33)",
-"desc_es": "Procedimiento Restringido · Dirección de obra"
+"desc_es": "Procedimiento Restringido · Dirección de obra",
+"kind": "concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/906774-2026",
+"num": "906774-2026"
+}
+]
 },
 {
 "num": "904826-2026",
@@ -62463,6 +62479,166 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IPQrQrhJ28//ZS%2BS%2BX8AIXa3hFxoIGlBZQ1KrD6phiF8YMnySReQIjKWCWkgaPoTT6prZlVylH68I2lWC3zq5RO/9zySSWrlKwZBUgxOUmqCx2e6p7hqtlp2aFupgHMr"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71243000, 71321000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "905019-2026",
+"title": "Polonia – Servicios de diseño arquitectónico – Konkurs na opracowanie koncepcji architektonicznej krytej pływalni w Starym Sączu",
+"buyer": "SANDECZ Sp. z o.o.",
+"country": "POL",
+"pub": "2026-12-29",
+"deadline": "2027-01-19T12:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "oth-mult",
+"desc": "Przedmiotem Konkursu jest opracowanie koncepcji architektoniczno-funkcjonalnej dla przedsięwzięcia pn. „Budowa krytej pływalni miejskiej w Starym Sączu” wraz z infrastrukturą towarzyszącą i zagospodarowaniem terenu. Koncepcja powinna uwzględniać wymagania programowe określone w Opisie zadania konkursowego, istniejące uwarunkowania lokalizacyjne, planistyczne, konserwatorskie, techniczne i ekonomiczne oraz wymagania dotyczące przyszłego funkcjonowania obiektu. Maksymalne planowane łączne wynagrodzenie za wykonanie usługi projektowej stanowiącej przedmiot zamówienia pokonkursowego wynosi 1 600 000,00 zł brutto. Kwota obejmuje zamówienie podstawowe oraz nadzór autorski przewidziany w ramach prawa opcji. Zamawiający zakłada koszt realizacji inwestycji na poziomie nieprzekraczającym 40 000 000,00 zł netto. Maksymalny dopuszczalny koszt realizacji inwestycji, wynikający z pracy konkursowej wynosi 44 000 000,00 zł netto. Prace przekraczające 44 000 000,00 zł netto nie podlegają ocenie. Szczegółowe zasady Konkursu, w tym warunki udziału, kryteria selekcji i oceny prac oraz postanowienia dotyczące zamówienia pokonkursowego, określa Regulamin Konkursu wraz z załącznikami.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/905019-2026",
+"source": "TED",
+"first_seen": "2026-12-29",
+"title_es": "Polonia – Servicios de diseño arquitectónico – Concurso para la elaboración de concepto arquitectónico de piscina cubierta en Stary Sącz",
+"desc_es": "El objeto del Concurso es la elaboración de concepto arquitectónico-funcional para el proyecto denominado «Construcción de piscina municipal cubierta en Stary Sącz» junto con infraestructura complementaria y acondicionamiento del terreno. El concepto debe considerar los requisitos programáticos especificados en la Descripción de la tarea concursal, las condiciones de localización existentes, pl"
+},
+{
+"num": "PLACE-31_26",
+"title": "Servicios de redacción de los proyectos de ejecución y de actividad, dirección facultativa y coordinación de seguridad y salud durante las obras del Centro Tecnológico para la Industria Láctea de Euskadi (EEZT) en Markin",
+"buyer": "HAZI Desarrollo Rural Litoral y Alimentario-Director/a de HAZI",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-01-27 10:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777072/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "160000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14303447&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14303452&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71221000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "PLACE-PcPG/2026/829913",
+"title": "AXI-2027-0015: Contrato de servicio para la redacción del proyecto de construcción. Variante de Alba. PO-531-Trecho local N-550 (PO/26/149.01 - AT/021/2026).",
+"buyer": "Axencia Galega de Infraestructuras",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-01-22 23:59",
+"place": "",
+"url": "https://www.contratosdegalicia.gal/licitacion?N=829913",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "218581",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71000000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "PLACE-Exp. 22/2026",
+"title": "Servicios de redacción de proyecto ejecutivo y la posterior dirección facultativa de las obras de ampliación del Edificio IGTP MAR",
+"buyer": "Fundació Institut d'Investigació en Ciències de la Salut Germans Trias i Pujol",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-02-05 09:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/6f3389d1-5bf9-4e84-959a-34c2900b4862/300981915",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "278295",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302951994/A071A5724AF69E4725B66C8381D08A8A",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302951223/810BAA6D9D312362524F644082B9E3F0"
+],
+"desc": "Abierto · Servicios · CPV 71247000, 71000000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "PLACE-SER_OBE_2026_0035",
+"title": "Redacció del Pla Director de les muralles, església i castell de Gardeny, per poder complir amb el document necessari per a la subvenció atorgada de l’OSIC (Oficina de Suport a la Iniciativa Cultural) del Departament de ",
+"buyer": "Ajuntament de Lleida",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-01-13 10:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/41d4b732-dc1a-4dd2-b94a-4d5ad622f97d/300979297",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "51652",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956726/8182B6F8056C61943ED13C5FFD47E3EA",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956728/B121C88ECDCE565B7FB252B36B359A1D"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71351914, 92522200, 71242000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "PLACE-PC. PC-CPB-25040",
+"title": "Contracte de serveis per a l'assistència tècnica per a la redacció del projecte constructiu. Millora de la mobilitat al carrer Tarragona entre l’N-150 i el carrer de Balmes. Ripollet. Clau: PC-CPB-25040",
+"buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-01-25 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b80ba826-5f6d-493b-be60-56991c0a47c2/300983280",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "93302",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956124/7CDDA155A4600646E50A371AAB67FE0F",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956134/2FBB9EA0303AA2A1309EF4CBD26AD153"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71311000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "PLACE-X26028",
+"title": "Servicios de redacción de proyectos y otros estudios técnicos complementarios, así como la dirección de las obras correspondientes al nuevo parque de bomberos de Aritzeta (Usurbil).",
+"buyer": "Diputación Foral de Gipuzkoa-Consejo de Gobierno Foral",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-02-05 16:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776918/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "743760",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14300374&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14300378&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71221000",
+"first_seen": "2026-12-29"
+},
+{
+"num": "PLACE-PcPG/2026/829943",
+"title": "SER-2027-0017: ab-ser3-27-001 servicio de RPBEy DEL del nuevo centro de salud de Teo",
+"buyer": "Consellería de Sanidade- SERGAS",
+"country": "ESP",
+"pub": "2026-12-28",
+"deadline": "2027-02-02 23:59",
+"place": "",
+"url": "https://www.contratosdegalicia.gal/licitacion?N=829943",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "246846",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71221000",
 "first_seen": "2026-12-29"
 }
 ]
