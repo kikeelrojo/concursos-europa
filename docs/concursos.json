@@ -16932,8 +16932,8 @@
 "title": "0000452/2026 servicio de redacción de proyecto, estudio básico de seguridad y salud, dirección facultativa y coordinación de seguridad y salud para la instalación de energía solar fotovoltaica en distintos centros sanita",
 "buyer": "Servicio Andaluz de Salud",
 "country": "ESP",
-"pub": "2026-11-23",
-"deadline": "2026-12-04 14:00",
+"pub": "2026-12-29",
+"deadline": "2027-01-28 15:00",
 "place": "Cádiz",
 "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011656",
 "source": "PLACE (CCAA)",
@@ -16942,7 +16942,7 @@
 "value": "392147",
 "cur": "EUR",
 "docs": [],
-"desc": "Abierto · Servicios · CPV 71300000, 71500000",
+"desc": "Abierto · Servicios · CPV 71500000, 71300000",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20261482ES",
 "alt": [
 {
@@ -57508,7 +57508,7 @@
 "title": "a. Tipo: SERVICIOS.\nb. Descripción: realización de los trabajos deServicios de Redacción del Proyecto de Ejecución y Dirección Facultativa para la renovación de los Aparatos Elevadores del Edificio situado en la Calle Ad",
 "buyer": "Planifica Madrid, Proyectos y Obras, S.A.",
 "country": "ESP",
-"pub": "2026-12-18",
+"pub": "2026-12-29",
 "deadline": "2027-01-08 23:59",
 "place": "",
 "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/planifica-madrid-proyectos-obras-mp-sa-gp-as-0033-2026-s-servicios-redaccion",
@@ -57521,7 +57521,7 @@
 "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/pcap_gp-as-0033-2026-s_censurado.pdf",
 "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-12/gp-as-0033-2026-s_ppt_censurado.pdf"
 ],
-"desc": "Abierto simplificado · Servicios · CPV 71300000, 71520000, 71242000, 71240000",
+"desc": "Abierto simplificado · Servicios · CPV 71310000, 71520000, 71242000, 71240000",
 "first_seen": "2026-12-19"
 },
 {
@@ -57970,7 +57970,14 @@
 "source": "TED",
 "first_seen": "2026-12-22",
 "title_es": "Polonia – Servicios de arquitectura, construcción, ingeniería e inspección – Concurso arquitectónico-urbanístico para la elaboración de concepto arquitectónico con acondicionamiento del terreno para la inversión denominada Construcción de centro educativo en calle Białołęckiej",
-"desc_es": "El concurso consiste en la elaboración de una concepto arquitectónico del edificio de escuela primaria con infraestructura acompañante en calle Białołęckiej 231 en Varsovia, compuesto de 40 secciones para alumnos en clases I-VIII. El alcance detallado y condiciones de participación en el concurso se encuentran en el Reglamento del concurso disponible en la página del procedimiento concursal"
+"desc_es": "El concurso consiste en la elaboración de una concepto arquitectónico del edificio de escuela primaria con infraestructura acompañante en calle Białołęckiej 231 en Varsovia, compuesto de 40 secciones para alumnos en clases I-VIII. El alcance detallado y condiciones de participación en el concurso se encuentran en el Reglamento del concurso disponible en la página del procedimiento concursal",
+"alt": [
+{
+"source": "architektura.info",
+"url": "https://architektura.info/wiadomosci/konkursy_architektoniczne/konkurs_architektoniczno_urbanistyczny_na_opracowanie_koncepcji_architektonicznej_wraz_z_zagospodarowaniem_terenu_dla_inwestycji_pn_budowa_placowki_oswiatowej_przy_ul_bialoleckiej",
+"num": "PL-konkurs_architektoniczno_urbanistyczny_na_opracowa"
+}
+]
 },
 {
 "num": "890841-2026",
@@ -62679,8 +62686,8 @@
 "title": "SER-2027-0017: ab-ser3-27-001 servicio de RPBEy DEL del nuevo centro de salud de Teo",
 "buyer": "Consellería de Sanidade- SERGAS",
 "country": "ESP",
-"pub": "2026-12-28",
-"deadline": "2027-02-02 23:59",
+"pub": "2026-12-29",
+"deadline": "2027-02-01 23:59",
 "place": "",
 "url": "https://www.contratosdegalicia.gal/licitacion?N=829943",
 "source": "PLACE (CCAA)",
@@ -63146,5 +63153,304 @@
 ],
 "desc": "Abierto · Servicios · CPV 71322000",
 "first_seen": "2026-12-29"
+},
+{
+"num": "BOAMP-26-125225",
+"title": "CONCOURS DE MAITRISE D'OEUVRE POUR LA CONSTRUCTION DE LA GENDARMERIE DE BENERY, LOCAUX DE SERVICES ET TECHNIQUES (LST) AINSI QUE LES LOGEMENTS",
+"buyer": "Ville de Bonneville",
+"country": "FRA",
+"pub": "2026-12-30",
+"deadline": "",
+"place": "dép. 74",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125225",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-30",
+"title_es": "CONCURSO DE DIRECCIÓN DE OBRA PARA LA CONSTRUCCIÓN DE LA GENDARMERÍA DE BENERY, LOCALES DE SERVICIOS Y TÉCNICOS (LST) ASÍ COMO LAS VIVIENDAS",
+"desc_es": "concours restreint · Dirección de obra"
+},
+{
+"num": "BOAMP-26-125404",
+"title": "26V0409 - Restructuration et extension du stade des Arboras - Concours de maîtrise d'oeuvre restreint",
+"buyer": "VILLE DE NICE",
+"country": "FRA",
+"pub": "2026-12-30",
+"deadline": "",
+"place": "dép. 6",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125404",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"first_seen": "2026-12-30",
+"title_es": "26V0409 - Reestructuración y ampliación del estadio des Arboras - Concurso de dirección de obra restringido",
+"desc_es": "concours restreint · Dirección de obra"
+},
+{
+"num": "PLACE-2026/0024/073/05",
+"title": "Asistencia técnica a la Diputación Foral de Bizkaia para la redacción del proyecto, dirección de las obras, y coordinación de seguridad y salud de la renovación del sistema de climatización y de los espacios de la planta",
+"buyer": "Diputación Foral de Bizkaia-Diputado Foral de Hacienda y Finanzas",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-25 12:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3704594/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "150000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14315877&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14315875&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71356200",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-4-PA-76/2026-AT",
+"title": "Servicios para la redacción del proyecto de instalación de pantallas acústicas entre los PK 439+060 y 440+300 de la N-I en Irura en el sentido Irun (4-PA-76/2026-AT)",
+"buyer": "Diputación Foral de Gipuzkoa-Dirección General de Infraestructuras Viarias",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-15 18:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768285/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "59714",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14315143&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14315142&R01HNoPortal=true"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71311000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-CONTR 2026 0000389521",
+"title": "serv redacción proyecto y dirección facultativa reforma edificio san juan",
+"buyer": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-22 10:00",
+"place": "",
+"url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043585",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "162940",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71300000, 71310000, 71242000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-CRGV-2027-3",
+"title": "Redacció del Projecte d'urbanització de l'entorn de la fàbrica SAS i la casa Boleda a l'Hospitalet de Llobregat",
+"buyer": "Consorci per a la reforma de la Granvia i del Samontà a l'Hospitalet de Llobregat",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-25 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c268aee5-1044-4be0-887a-6309fe4383c4/300984336",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "41532",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302959921/AB63DAFE76D65D73675B7EA5D9564E25",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302959924/8BEE95220AF476BB76D3140F260F785C"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-CRGV-2027-4",
+"title": "Redacció del projecte d'urbanització del Parc de la Torrassa a l'Hospitalet de Llobregat",
+"buyer": "Consorci per a la reforma de la Granvia i del Samontà a l'Hospitalet de Llobregat",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-25 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/3e19301d-bf91-444c-8a82-ca3a097f6d13/300984419",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "120621",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302960352/ED90FB01BCC070294BF8E3B5A02189A2",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302960355/A11B0E0CB969F4BF2358ADD3233D5DD1"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-905889/26",
+"title": "Redacció del projecte i la direcció de les obres de la transformació urbana dels espais sota la C-31 inclòs en el Pla d'Actuació Integrada (PAI) Impuls Besòs i cofinançat pel Fons Europeu de Desenvolupament Regional (FED",
+"buyer": "Àrea Metropolitana de Barcelona",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-02-10 14:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/dc2c36e2-cb06-4272-a594-f10c34d9492d/300982265",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "concurso",
+"value": "160214",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956638/E78080FFEBC21A88648F9DC584B556F2",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956642/A7757B57FB66FD168251360F7E1F386D"
+],
+"desc": "Concurso de proyectos · Servicios · CPV 71240000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-B902-2026-00028",
+"title": "Servicio de Retirada, Transporte y Gestión de materiales con contenido en amianto en edificios e instalaciones municipales de Erandio (13LUR-2026/01476)",
+"buyer": "Ayuntamiento de la Anteiglesia de Erandio-Alcaldía",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-13 14:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3762249/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "45000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14314547&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14314550&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 90650000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-2026099EI",
+"title": "Redacción del proyecto de ejecución de la “la alternativa peatonal a Saratsuegi kalea – ascensor y pasarela”",
+"buyer": "Ayuntamiento de Eibar-Alcalde del Ayuntamiento de Eibar",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-19 18:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777117/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "30000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14314011&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14314006&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71242000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-PcPG/2026/829942",
+"title": "SER-2027-0018: ab-ser3-27-006 Servicio de RPBE y DEL del nuevo centro de salud de O Carballiño (Ourense)",
+"buyer": "Consellería de Sanidade- SERGAS",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-02-02 23:59",
+"place": "",
+"url": "https://www.contratosdegalicia.gal/licitacion?N=829942",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "593730",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto · Servicios · CPV 71221000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-4498/2026",
+"title": "Contracte de serveis per la redacció del projecte constructiu, coordinació de seguretat i salut en fase de projecte (incloent la redacció de l’estudi de seguretat i salut), d'una nova via ciclista, paral·lela a la carret",
+"buyer": "Ajuntament de Sant Fruitós de Bages",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-18 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/931e1218-bfda-4ebf-9704-a6c15e1203c1/300983332",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "32540",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956371/AC75F2167E0BA401925B78A1AF69ACD2",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302956402/2C447C339544D52A5AE36215F4077E73"
+],
+"desc": "Abierto · Servicios · CPV 71000000, 71242000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-TA. PT-CIB-21006",
+"title": "Contrato de servicios para asistencia técnica para la redacción del proyecto de trazado. Integración urbana de la C-58 en Ripollet. Clave: PT-CIB-21006",
+"buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-02-08 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/3bf542a5-0937-44de-a2ea-82aaffd8c5ac/300982742",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "395139",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302954608/F9CCE750EF82CAB1ACA10257F7C453FE",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302954609/69BA798F70607D0A75B99BF36F83B52F"
+],
+"desc": "Abierto · Servicios · CPV 71311000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-SER_OBE_2026_0033",
+"title": "El objeto de este expediente de licitación es la contratación del servicio para la redacción del Plan Integral de Gestión del Sistema de Saneamiento del sistema Lleida-Alpicat, de acuerdo con las especificaciones técnica",
+"buyer": "Ajuntament de Lleida",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-01-27 10:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/32774cb6-8ab0-4c99-808f-7f6ec590ed6b/300965641",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "368822",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302957075/C5C2378410B729886E31175045492752",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302957076/660C2E601146D72BE43065523ADB0D02"
+],
+"desc": "Abierto · Servicios · CPV 71318000, 79411000, 71322100, 71313000",
+"first_seen": "2026-12-30"
+},
+{
+"num": "PLACE-PC. PC-CIB-26108",
+"title": "Contrato de servicios para asistencia técnica para la redacción del proyecto constructivo. Mejora de seguridad vial como carretera 2+1 de la C-37 del PK 153+600 al 163+400. Torelló - San Pedro de Torelló. Clave: PC-CIB-2",
+"buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+"country": "ESP",
+"pub": "2026-12-29",
+"deadline": "2027-02-08 13:00",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b805271f-f1cb-439b-936b-772e7e0f5073/300982765",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "409781",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302955086/385170CA0E68B6A498ED77EFDDAC9CA1",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302955088/4C83B1935E33B9F2927F9B310FB2AC0E"
+],
+"desc": "Abierto · Servicios · CPV 71311000",
+"first_seen": "2026-12-30"
 }
 ]
