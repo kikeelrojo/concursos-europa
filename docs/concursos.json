@@ -57532,7 +57532,7 @@
 "title": "Acuerdo marco de servicio de control de calidad de las obras de edificaciones de la DAT Oeste dependientes de la Consejería de Educación, Ciencia y Universidades",
 "buyer": "Consejería de Educación, Ciencia y Universidades",
 "country": "ESP",
-"pub": "2026-12-21",
+"pub": "2026-12-30",
 "deadline": "2027-01-22 23:59",
 "place": "",
 "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-servicio-control-calidad-obras-edificaciones-dat-oeste-dependientes",
@@ -63236,7 +63236,7 @@
 "title": "serv redacción proyecto y dirección facultativa reforma edificio san juan",
 "buyer": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
 "country": "ESP",
-"pub": "2026-12-29",
+"pub": "2026-12-30",
 "deadline": "2027-01-22 10:00",
 "place": "",
 "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043585",
@@ -63246,7 +63246,7 @@
 "value": "162940",
 "cur": "EUR",
 "docs": [],
-"desc": "Abierto · Servicios · CPV 71300000, 71310000, 71242000",
+"desc": "Abierto · Servicios · CPV 71310000, 71300000, 71242000",
 "first_seen": "2026-12-30"
 },
 {
@@ -63296,18 +63296,18 @@
 "title": "Redacció del projecte i la direcció de les obres de la transformació urbana dels espais sota la C-31 inclòs en el Pla d'Actuació Integrada (PAI) Impuls Besòs i cofinançat pel Fons Europeu de Desenvolupament Regional (FED",
 "buyer": "Àrea Metropolitana de Barcelona",
 "country": "ESP",
-"pub": "2026-12-29",
+"pub": "2026-12-30",
 "deadline": "2027-02-10 14:00",
 "place": "",
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/dc2c36e2-cb06-4272-a594-f10c34d9492d/300982265",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/dc2c36e2-cb06-4272-a594-f10c34d9492d/300985824",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
 "kind": "concurso",
 "value": "160214",
 "cur": "EUR",
 "docs": [
-"https://contractaciopublica.cat/portal-api/descarrega-document/302956638/E78080FFEBC21A88648F9DC584B556F2",
-"https://contractaciopublica.cat/portal-api/descarrega-document/302956642/A7757B57FB66FD168251360F7E1F386D"
+"https://contractaciopublica.cat/portal-api/descarrega-document/302965252/E78080FFEBC21A88648F9DC584B556F2",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302965253/A7757B57FB66FD168251360F7E1F386D"
 ],
 "desc": "Concurso de proyectos · Servicios · CPV 71240000",
 "first_seen": "2026-12-30"
@@ -63864,6 +63864,167 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6GI6VkMrEFrIp%2BRDxhOJ14P47TgsJxMiVz54hvzqsPzCj8SjCegBSwgPwAzp1T3hA/qUTc5x8NCqTFkbTSQAwm0kB9EVRlVqkdw4/LXTYQSB0nvVKRzfe4rpHcnlPhSZ"
 ],
 "desc": "Abierto simplificado · Servicios · CPV 71240000, 71247000, 71317200",
+"first_seen": "2026-12-31"
+},
+{
+"num": "912037-2026",
+"title": "Portugal – Servicios de arquitectura, ingeniería y planificación – CONCURSO DE CONCEÇÃO PARA A ELABORAÇÃO DO PROJETO DE REQUALIFICAÇÃO DO QUINTALÃO DE FESTAS DE BARRANCOS",
+"buyer": "Município de Barrancos",
+"country": "PRT",
+"pub": "2026-12-31",
+"deadline": "2027-02-26T16:00",
+"kind": "concurso",
+"value": "",
+"cur": "",
+"proc": "oth-mult",
+"desc": "O presente concurso tem por objeto a seleção de 1 (um) trabalho de conceção para a elaboração do projeto de requalificação do Quintalão de Festas de Barrancos, promovido pela Câmara Municipal de Barrancos e assessorado pela Secção Regional do Alentejo da Ordem dos Arquitetos.",
+"place": "",
+"url": "https://ted.europa.eu/es/notice/-/detail/912037-2026",
+"source": "TED",
+"first_seen": "2026-12-31",
+"title_es": "Portugal – Servicios de arquitectura, ingeniería y planificación – CONCURSO DE CONCEÇÃO PARA LA ELABORACIÓN DEL PROYECTO DE REQUALIFICACIÓN DEL QUINTALÃO DE FESTAS DE BARRANCOS",
+"desc_es": "El presente concurso tiene por objeto la selección de 1 (un) trabajo de conceção para la elaboración del proyecto de requalificación del Quintalão de Festas de Barrancos, promovido por la Cámara Municipal de Barrancos y asesorado por la Sección Regional del Alentejo de la Orden de los Arquitectos."
+},
+{
+"num": "BOAMP-26-125728",
+"title": "Concours restreint de maîtrise d’œuvre pour la construction de l’Espace Famille Lamartine",
+"buyer": "Ville de Châtenay-Malabry",
+"country": "FRA",
+"pub": "2026-12-31",
+"deadline": "2027-02-19T12:00",
+"place": "dép. 92",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125728",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Maîtrise d'oeuvre",
+"kind": "licitación con concurso",
+"alt": [
+{
+"source": "TED",
+"url": "https://ted.europa.eu/es/notice/-/detail/913127-2026",
+"num": "913127-2026"
+}
+],
+"first_seen": "2026-12-31",
+"title_es": "concours restreint de maîtrise d'œuvre para la construcción del Espace Famille Lamartine",
+"desc_es": "Procedimiento Restringido · Maîtrise d'oeuvre"
+},
+{
+"num": "BOAMP-26-125694",
+"title": "255702 - CONCOURS DE MAITRISE D’OEUVRE POUR LA CONSTRUCTION D’UN GYMNASE ET RENOVATION/EXTENSION DES ECOLES JULES FERRY ET JEAN ROSTAND",
+"buyer": "Mairie de Bondy",
+"country": "FRA",
+"pub": "2026-12-31",
+"deadline": "",
+"place": "dép. 93",
+"url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125694",
+"source": "BOAMP",
+"proc": "seleccion",
+"desc": "Procédure Restreinte · Etude",
+"first_seen": "2026-12-31",
+"title_es": "255702 - CONCOURS DE MAITRISE D'OEUVRE PARA LA CONSTRUCCIÓN DE UN GIMNASIO Y RENOVACIÓN/AMPLIACIÓN DE LAS ESCUELAS JULES FERRY Y JEAN ROSTAND",
+"desc_es": "Procedimiento Restringido · Estudio"
+},
+{
+"num": "PLACE-X2026003863",
+"title": "Redacció del projecte basic i executiu, direcció de les obres i coordinació de seguretat i salut, de reforma i ampliació del magatzem de la brigada municipal, al municipi de Sils.",
+"buyer": "Ajuntament de Sils",
+"country": "ESP",
+"pub": "2026-12-30",
+"deadline": "2027-01-14 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/92a63eb9-dbea-4a68-97f0-162b34ead805/300981047",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "40350",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302949549/58E9425B154BD0DBBDC904762FF28FC8",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302949552/7ACEDC93DF4DA967017C349C172ED76B"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71317200, 71000000, 71520000",
+"first_seen": "2026-12-31"
+},
+{
+"num": "PLACE-PcPG/2026/829983",
+"title": "CMA-2027-0042: Servicio para asistencia técnica y realización de actividades de comunicación del proyecto RESTAURAMINHO: rehabilitación de ecosistemas, control de especies exóticas y conservación de biodiversidad del tra",
+"buyer": "Consellería de Medio Ambiente e Cambio Climático",
+"country": "ESP",
+"pub": "2026-12-30",
+"deadline": "2027-01-22 14:00",
+"place": "",
+"url": "https://www.contratosdegalicia.gal/licitacion?N=829983",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "39000",
+"cur": "EUR",
+"docs": [],
+"desc": "Abierto simplificado · Servicios · CPV 71356200, 79416000, 79411000",
+"first_seen": "2026-12-31"
+},
+{
+"num": "PLACE-KON_IS_0013_2026",
+"title": "Contrato de servicios para la redacción del proyecto de renovación y mejora de la urbanización de las calles Bizkaiko Jaurerria, Arresi y Matxitxako bidea, y su documentación asociada.",
+"buyer": "Ayuntamiento de Bermeo-Alcalde",
+"country": "ESP",
+"pub": "2026-12-30",
+"deadline": "2027-01-14 23:59",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777112/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "49586",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14318463&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14318453&R01HNoPortal=true"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71240000",
+"first_seen": "2026-12-31"
+},
+{
+"num": "PLACE-2026KOIR0001",
+"title": "servicio de redacción del proyecto de ejecución para el cambio de uso de la casa cural de Legorreta a equipamiento público.",
+"buyer": "Ayuntamiento de Legorreta-Alcaldesa",
+"country": "ESP",
+"pub": "2026-12-30",
+"deadline": "2027-01-22 14:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777189/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "55860",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14318112&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14318111&R01HNoPortal=true"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71000000",
+"first_seen": "2026-12-31"
+},
+{
+"num": "PLACE-109/2026",
+"title": "Servicio de vigilancia y seguridad privada, sin armas, del edificio del Ayuntamiento de Igualada, del Espacio Cívico Centro, Biblioteca, Piscina Molí Nou e IGNOVA",
+"buyer": "Ajuntament d'Igualada",
+"country": "ESP",
+"pub": "2026-12-30",
+"deadline": "2027-01-29 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/f996f523-c2ff-4b00-a629-2e8e6ccf2aaf/300983501",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "166221",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302957687/F60E25C181D5801CCA858AE88A344A67",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302957668/13C4A1A6A3185634BA9DA68D089014BC"
+],
+"desc": "Abierto · Servicios · CPV 79710000",
 "first_seen": "2026-12-31"
 }
 ]
