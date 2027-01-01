@@ -2613,7 +2613,7 @@
 "title": "Kultaranta-paviljonki (kutsukilpailu)",
 "buyer": "",
 "country": "FIN",
-"pub": "2026-01-18",
+"pub": "2027-01-18",
 "deadline": "",
 "place": "",
 "url": "https://www.safa.fi/kilpailu/kultaranta-paviljonki/",
@@ -10532,7 +10532,7 @@
 "title": "Liedon keskusta (yleinen kilpailu)",
 "buyer": "",
 "country": "FIN",
-"pub": "2026-03-31",
+"pub": "2027-03-31",
 "deadline": "",
 "place": "",
 "url": "https://www.safa.fi/kilpailu/liedon-keskusta/",
@@ -26269,7 +26269,7 @@
 "title": "Hämeen ammattikorkeakoulun keskustakampus (kutsukilpailu)",
 "buyer": "",
 "country": "FIN",
-"pub": "2026-04-12",
+"pub": "2027-04-12",
 "deadline": "",
 "place": "",
 "url": "https://www.safa.fi/kilpailu/hameen-ammattikorkeakoulun-keskustakampus/",
@@ -40068,7 +40068,7 @@
 "title": "Allas Pool (kutsukilpailu)",
 "buyer": "",
 "country": "FIN",
-"pub": "2026-03-12",
+"pub": "2027-03-12",
 "deadline": "",
 "place": "",
 "url": "https://www.safa.fi/kilpailu/allas-pool/",
@@ -58267,18 +58267,18 @@
 "title": "Servicio de dirección de las obras relativas al documento refundido de los proyectos de reurbanización, desdoblamiento de colector e implantación de una red tranviaria unificada en la Avenida Diagonal. Fase 2 (Pg. St. Jo",
 "buyer": "Barcelona d'Infraestructures Municipals SA",
 "country": "ESP",
-"pub": "2026-12-21",
-"deadline": "2027-01-28 13:00",
+"pub": "2026-12-31",
+"deadline": "2027-02-01 13:00",
 "place": "",
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/c88362c0-4d70-4bf1-97a3-f30cc7281739/300975431",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c88362c0-4d70-4bf1-97a3-f30cc7281739/300985588",
 "source": "PLACE (CCAA)",
 "proc": "abierto",
 "kind": "licitación",
 "value": "6889822",
 "cur": "EUR",
 "docs": [
-"https://contractaciopublica.cat/portal-api/descarrega-document/302928717/2ECE002DD21447C8935FC473DA04C787",
-"https://contractaciopublica.cat/portal-api/descarrega-document/302928719/168542A1261AE2FB3EE97A1A7116DFAE"
+"https://contractaciopublica.cat/portal-api/descarrega-document/302964210/0CD66B4350892B4F3FAC4E0570288AB4",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302964213/2D2D0ABB8CD751D0CB78688B7F665C05"
 ],
 "desc": "Abierto · Servicios · CPV 71520000",
 "first_seen": "2026-12-22"
@@ -58325,17 +58325,30 @@
 "source": "COAVN estatal",
 "proc": "abierto",
 "kind": "concurso",
-"value": "",
-"cur": "",
+"value": "1156127",
+"cur": "EUR",
 "desc": "Publicado en: DOUE",
 "alt": [
 {
 "source": "TED",
 "url": "https://ted.europa.eu/es/notice/-/detail/896041-2026",
 "num": "896041-2026"
+},
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uN%2FqF64YcKMIYE3ZiZ%2BxmQ%3D%3D",
+"num": "PLACE-2610CPRAE024"
 }
 ],
-"first_seen": "2026-12-23"
+"first_seen": "2026-12-23",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=47dHKqAqtfJ1wQ0TG75owQ0hVwfJYaXlN1IgKkswhCUUcDEwtqXbzMBzsa5eVacPWqTUjUUfrQYhT3y9uMdhudcs1Nnf8%2BiwqzYyP1K/PLQZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=btXSpFC1oiInmetBzPx4czNdaUzD8hseOkaebBqG%2BF1VGry9J1ZASF7X9Vh3AuMAiwYkYI/WLq0fwQoq6Jw/bt206wezBt9OLEp6bMrY195t/o8fNevwsujgRzaBbugn",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jyffJ4b%2BtTuu4P4BldkyHjwd4tZyXrc02yYfit0hBGH3zze3uOWPYou%2BJpT0qFoeb%2B/SUJCxAEnq5cT6aX56c89I5%2BMv4gCF%2B18BlPtfiMIZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QltoRKQxTwvuM6ZsecMbywR8L45ZFEd1fNwc1tItgd69878noiR8yVmaW6JnREslLXwsOUZ4wi7nL1iZ5lAq5Eqz18Fyc8ieQiw3TJYNwu36CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DHHifGn1CqX0dJ%2BQ%2BaFE7iAXHpB3TdPH9HjuRbYfVZzuJKDLqQgcq91vElZNsUGn8AmLQa31iHeA4k5zN%2BL8OOO%2BfHviG6KckhoY8d/1all45ClyWkoJ44mKM70IFcOu",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=L9ZqqcktaCGz%2Bes9ddeZuzBeDQa8OdEHHH3ees2GU5jWMZQx7R62YVvZOxwPq840wKiiA3SRq12P0g/6cDhA4ovwaAdZQ8S034umc77YZvbDdQD9RyhUmzT4jZ2In4zL"
+]
 },
 {
 "num": "894575-2026",
@@ -58400,17 +58413,30 @@
 "buyer": "Dirección General del INTA",
 "country": "ESP",
 "pub": "2026-12-23",
-"deadline": "",
+"deadline": "2027-01-26 11:00",
 "place": "Jaén",
 "url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262097ES",
 "coavn_url": "http://www.coavn.org/coavn/jsp/concursos/fichaConcurso_ei.jsp?idAmbitoTerritorial=ES&numeroRegistro=20262097ES",
 "source": "COAVN estatal",
-"proc": "",
+"proc": "abierto",
 "kind": "licitación",
-"value": "",
-"cur": "",
+"value": "800000",
+"cur": "EUR",
 "desc": "Presupuesto: Valor estimado, IVA excluido: 1 226 666,67 EUR · Publicado en: DOUE",
-"first_seen": "2026-12-23"
+"first_seen": "2026-12-23",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kVTECiRAPv8gOngTQoJCXyQ2lgOc4jy%2BANJl%2BL3cE%2BycRLKeeE7ubt7p2crB7l0v55EoU8vY2ZNNzIR8eIc/YXCX5%2BqAOd9mtOTAkF38gHnfdyQgZAdTm3EfcUAC7CJ6",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2mcb8v4/LsF9jc8Mg6Qd1n6wKtoVZE59z2MxR%2B0zwPfqo3ROkaJnkaMcSzzTNKvVzfzJJU2S3Y6a6qu9pji3XX2ALxFACod2y/rAEQP8TwxJOVDbGCDM%2BMigrvuVS7Rv",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tlnNkDaZxcx2eBLwj8MwhkbXft6jcthQ5vzuWQ1pQRg3aAMVPMbIfE%2BE0HftZW0Mq5OXmQJ7CDwItEoZRCwuWdJsuyRV27OEIopuDoum61UZyAJWGsSt0OzTSTyw9JAs",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9wuCl1eb6aE1FOuIyYZ6z1W2eeJu1HUwFQgg6mWluumkHZPeMgFpI8ZDfAkKNeodW%2BzsgFqnQ7uZ4wkNgmeCinZIZlVH3vUaqJzileCw5YHDdQD9RyhUmzT4jZ2In4zL"
+],
+"alt": [
+{
+"source": "PLACE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E65919vB%2BK94zIRvjBVCSw%3D%3D",
+"num": "PLACE-582026114800"
+}
+]
 },
 {
 "num": "COAVN-20262066ES",
@@ -64169,5 +64195,68 @@
 ],
 "desc": "Abierto · Servicios · CPV 79710000",
 "first_seen": "2026-12-31"
+},
+{
+"num": "PLACE-2595/2026",
+"title": "Licitació del servei d'elaboració del catàleg de Masies",
+"buyer": "Ajuntament de Dosrius",
+"country": "ESP",
+"pub": "2026-12-31",
+"deadline": "2027-01-15 23:59",
+"place": "",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/a1006c54-61b0-4e28-b868-77279516e534/300986413",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "33250",
+"cur": "EUR",
+"docs": [
+"https://contractaciopublica.cat/portal-api/descarrega-document/302967799/2D137968A39B65E6BE3BA5CACEA366A7",
+"https://contractaciopublica.cat/portal-api/descarrega-document/302967800/48E792DA1AE6260B6E4259ED4D4A9EC0"
+],
+"desc": "Abierto simplificado · Servicios · CPV 71410000",
+"first_seen": "2027-01-01"
+},
+{
+"num": "PLACE-BBAAB 20/2026",
+"title": "Servicios de transporte de obras de arte, fabricación de embalajes y coordinación de correos para la exposición “Las soledades de Góngora y la retórica del paisaje en el Siglo de Oro”",
+"buyer": "Fundación Museo de Bellas Artes de Bilbao-Director",
+"country": "ESP",
+"pub": "2026-12-31",
+"deadline": "2027-02-01 23:59",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777211/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "283600",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14327944&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14327943&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 60000000",
+"first_seen": "2027-01-01"
+},
+{
+"num": "PLACE-SC102612.001",
+"title": "Redacción de proyecto y dirección de obra del nuevo edificio de la policía local de Barakaldo.",
+"buyer": "Ayuntamiento de Barakaldo-Alcalde",
+"country": "ESP",
+"pub": "2026-12-31",
+"deadline": "2027-01-28 13:00",
+"place": "",
+"url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772338/es_doc/index.html",
+"source": "PLACE (CCAA)",
+"proc": "abierto",
+"kind": "licitación",
+"value": "534000",
+"cur": "EUR",
+"docs": [
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14327847&R01HNoPortal=true",
+"https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14327852&R01HNoPortal=true"
+],
+"desc": "Abierto · Servicios · CPV 71242000",
+"first_seen": "2027-01-01"
 }
 ]
