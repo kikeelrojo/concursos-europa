@@ -21670,8 +21670,8 @@
 "title": "Servicio para la adopción de medidas especiales de regulación y ordenación para incrementar la capacidad y la seguridad Vial en las carreteras de la zona de influencia del Centro Nacional de Gestión del Tráfico y de los ",
 "buyer": "Dirección General de Tráfico",
 "country": "ESP",
-"pub": "2026-10-10",
-"deadline": "",
+"pub": "2027-01-01",
+"deadline": "2027-01-25 13:00",
 "place": "Extra-Regio NUTS 1",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7TONuB6bDvBVkTabT%2FRM8A%3D%3D",
 "source": "PLACE",
@@ -21679,7 +21679,11 @@
 "kind": "licitación",
 "value": "9421398",
 "cur": "EUR",
-"docs": [],
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0gijwjDX0iFzx5Zc0Ak%2BE5zORVR15neZH6NFHm7V5A2aISjrmRcrtFicUNzEjpY/CytQ3mU915dpcH/rGXIQOb3lRM8bosfXJIgUoFH%2BYzfDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NNyVxpM2na%2BGfdVJfPHKnRdAnvHukx/ma7vss65JiVrlkPYj/MFgf%2BkCXR9zhol9L%2BkJ%2B0uqw0OOp/Jri7ZNG0GXyNW/cRDu81XWNmceofXDdQD9RyhUmzT4jZ2In4zL",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6NGfnYs9X5dCyElpLojcJ/KZCwgnP%2BBNyx1jQfmSG0bo9WSZ8x1QdIJh5FYXAnZEtuPfK7iYfywOYm84MtUcvfiVRh96L0opLLeTtdxjQyW1aXEvq3KHa/AEHgtDrQw0"
+],
 "desc": "Abierto · Servicios · CPV 50230000",
 "first_seen": "2026-10-10"
 },
@@ -64159,7 +64163,7 @@
 "title": "Contratación del servicio para la elaboración del proyecto de ejecución, el proyecto de instalaciones, la dirección de obra, la dirección de la ejecución de la obra, la coordinación de seguridad y salud, la redacción del",
 "buyer": "Alcaldía del Ayuntamiento de San Antonio de Benagéber",
 "country": "ESP",
-"pub": "2026-12-31",
+"pub": "2027-01-01",
 "deadline": "2027-01-14 23:59",
 "place": "Valencia/València",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A%2ButgZOzpOF70UvEyYJSGw%3D%3D",
@@ -64172,7 +64176,7 @@
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KyaWfF6%2BQBOyyBa9ZVeQ0LbdxQ896h7Cum5tnLzEaPYe0YRhpRYAt5GMI/7gHcc/JFnu8Ty6JStFEYq1O50ohjVGyl5Tpie074eYJS4ouIv3GVhXrFFqN7yFncy7YfRK",
 "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=L7XrJgJlZ9x46vobYuGORdLmijzl%2BlBA1pRHpUV67YT1HDITAPZMOj60I3Di1Xryvd1H379QYNHO8ovy6emhoBSBZ6iLnp%2BebjB2tpIcpjhJOVDbGCDM%2BMigrvuVS7Rv"
 ],
-"desc": "Abierto · Servicios · CPV 71220000, 71247000, 71317200",
+"desc": "Abierto · Servicios · CPV 71220000, 71317200, 71247000",
 "first_seen": "2026-12-31"
 },
 {
@@ -64257,6 +64261,27 @@
 "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14327852&R01HNoPortal=true"
 ],
 "desc": "Abierto · Servicios · CPV 71242000",
+"first_seen": "2027-01-01"
+},
+{
+"num": "PLACE-SER/2026/0000245123",
+"title": "Redaccion del proyecto de construccion Falso Tunel en la Carretera GM-1 de Agulo.",
+"buyer": "Dirección General de Infraestructura Viaria del Gobierno de Canarias",
+"country": "ESP",
+"pub": "2027-01-01",
+"deadline": "2027-02-15 19:00",
+"place": "Canarias",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B%2B4UmTPieQ9rSd8H4b2soA%3D%3D",
+"source": "PLACE",
+"proc": "abierto",
+"kind": "licitación",
+"value": "268432",
+"cur": "EUR",
+"docs": [
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7RFcWWWqgRXsvqpoxm4kBojGg2OX/JcCs22FGQoMiypLXFa5bj%2BTI2MmQVasnRdEx746FNI7joDBCrTZzcUPD4hZsyJ/PgrvzekQSmId1076CYyL7SIrUOBFfNf52ZqA",
+"https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GuYX22Eql9YDQIkOykb01wKwbTfV%2BUziGjnCZSo69vU6Lq9Hjg19%2BsVDKK3OFR1IRgeciHpiJxuw8RPGEBNMjMbRss3oZ05Wu7i%2BWljUdqOCx2e6p7hqtlp2aFupgHMr"
+],
+"desc": "Abierto · Servicios · CPV 71311210",
 "first_seen": "2027-01-01"
 }
 ]
